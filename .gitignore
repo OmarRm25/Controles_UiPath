@@ -1,0 +1,8 @@
+# Ignorar carpetas .local, .objects y .storage para todos los proyectos (en cualquier nivel)
+**/.local/
+**/.objects/
+**/.storage/
+
+# Archivos MS Office temporales
+~$*.xlsx
+~$*.docx

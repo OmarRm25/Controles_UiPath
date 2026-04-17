@@ -1,0 +1,6 @@
+{
+  "Name": "ID24Control3.1",
+  "ProjectType": "Process",
+  "Description": "Proceso en blanco",
+  "MainFile": "Main.xaml"
+}

@@ -1,0 +1,10 @@
+{
+  "Tags": [
+    {
+      "Key": "ROBOTS_CONTROLES_FINANCIEROS"
+    }
+  ],
+  "SeparateRuntimeDependencies": true,
+  "IncludeSources": true,
+  "ConnectorKeys": []
+}

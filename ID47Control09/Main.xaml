@@ -1,0 +1,1213 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:njl="clr-namespace:Newtonsoft.Json.Linq;assembly=Newtonsoft.Json" xmlns:p="http://schemas.uipath.com/workflow/activities/ftp" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:sc="clr-namespace:System.ComponentModel;assembly=System.ComponentModel.TypeConverter" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ss="clr-namespace:System.Security;assembly=System.Private.CoreLib" xmlns:ue="clr-namespace:UiPath.Excel;assembly=UiPath.Excel.Activities" xmlns:ueab="clr-namespace:UiPath.Excel.Activities.Business;assembly=UiPath.Excel.Activities" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:umae="clr-namespace:UiPath.Mail.Activities.Enums;assembly=UiPath.Mail.Activities" xmlns:usau="clr-namespace:UiPath.Shared.Activities.Utils;assembly=UiPath.Mail.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Excel.Activities.Business</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.CSV</x:String>
+      <x:String>UiPath.CSV.Activities</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+      <x:String>UiPath.Excel.Activities</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.Platform</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.Excel.Model</x:String>
+      <x:String>System.Globalization</x:String>
+      <x:String>UiPath.Shared.Activities.Business</x:String>
+      <x:String>UiPath.FTP</x:String>
+      <x:String>UiPath.FTP.Enums</x:String>
+      <x:String>UiPath.FTP.Activities</x:String>
+      <x:String>Newtonsoft.Json.Linq</x:String>
+      <x:String>Newtonsoft.Json</x:String>
+      <x:String>System.Dynamic</x:String>
+      <x:String>System.Collections.Specialized</x:String>
+      <x:String>UiPath.Web</x:String>
+      <x:String>UiPath.Web.Activities</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+      <x:String>System.Net</x:String>
+      <x:String>UiPath.Mail</x:String>
+      <x:String>UiPath.Mail.Activities.Enums</x:String>
+      <x:String>UiPath.Shared.Activities.Utils</x:String>
+      <x:String>UiPath.Mail.Outlook.Activities</x:String>
+      <x:String>UiPath.Mail.Activities</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>Microsoft.Extensions.DependencyModel</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.CodeDom</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+      <AssemblyReference>UiPath.CodedWorkflows</AssemblyReference>
+      <AssemblyReference>UiPath.FTP</AssemblyReference>
+      <AssemblyReference>UiPath.FTP.Activities</AssemblyReference>
+      <AssemblyReference>Newtonsoft.Json</AssemblyReference>
+      <AssemblyReference>System.Collections.Specialized</AssemblyReference>
+      <AssemblyReference>UiPath.Web</AssemblyReference>
+      <AssemblyReference>UiPath.Web.Activities</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.Watcher</AssemblyReference>
+      <AssemblyReference>System.IO.Packaging</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.AccessControl</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.DriveInfo</AssemblyReference>
+      <AssemblyReference>System.Net.Primitives</AssemblyReference>
+      <AssemblyReference>System.Net.HttpListener</AssemblyReference>
+      <AssemblyReference>System.Net.WebProxy</AssemblyReference>
+      <AssemblyReference>System.Net.NameResolution</AssemblyReference>
+      <AssemblyReference>System.Net.WebClient</AssemblyReference>
+      <AssemblyReference>System.Net.Requests</AssemblyReference>
+      <AssemblyReference>System.Net.ServicePoint</AssemblyReference>
+      <AssemblyReference>System.Net.WebHeaderCollection</AssemblyReference>
+      <AssemblyReference>ID47Control09.Core</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1282,3074" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="sd:DataTable" Name="sapTable" />
+      <Variable x:TypeArguments="x:String" Name="name_reporte" />
+      <Variable x:TypeArguments="x:Int32" Default="0" Name="índice" />
+      <Variable x:TypeArguments="s:DateTime" Name="fechaActual" />
+      <Variable x:TypeArguments="x:String" Name="nameMes" />
+      <Variable x:TypeArguments="x:String" Name="nameMesCapital" />
+      <Variable x:TypeArguments="x:String" Name="name_doc_excel" />
+      <Variable x:TypeArguments="sd:DataTable" Name="sapTableFilter" />
+      <Variable x:TypeArguments="x:Boolean" Name="flagFtpSuccess" />
+      <Variable x:TypeArguments="x:String" Name="userFTP" />
+      <Variable x:TypeArguments="ss:SecureString" Name="passFTP" />
+      <Variable x:TypeArguments="x:String" Name="plainPassFTP" />
+      <Variable x:TypeArguments="x:String" Name="userSAP" />
+      <Variable x:TypeArguments="ss:SecureString" Name="passSAP" />
+      <Variable x:TypeArguments="x:String" Name="userSAIMAS" />
+      <Variable x:TypeArguments="x:String" Name="plainPassSaimas" />
+      <Variable x:TypeArguments="x:Int32" Name="intentos" />
+      <Variable x:TypeArguments="x:Int32" Name="maxIntentos" />
+      <Variable x:TypeArguments="s:DateTime" Name="fechaAnterior" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Sequence DisplayName="Credenciales Orquestador" sap:VirtualizedContainerService.HintSize="542,57" sap2010:WorkflowViewState.IdRef="Sequence_50">
+      <Sequence.Variables>
+        <Variable x:TypeArguments="ss:SecureString" Name="passSAIMAS" />
+      </Sequence.Variables>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <ui:GetRobotCredential TimeoutMS="{x:Null}" AssetName="FTP PROD 66 ID 47, 48, 49" CacheStrategy="None" DisplayName="Credenciales FTP" sap:VirtualizedContainerService.HintSize="434,175" sap2010:WorkflowViewState.IdRef="GetRobotCredential_1" Password="[passFTP]" Username="[userFTP]" />
+      <Assign sap:VirtualizedContainerService.HintSize="434,114" sap2010:WorkflowViewState.IdRef="Assign_19">
+        <Assign.To>
+          <OutArgument x:TypeArguments="x:String">[plainPassFTP]</OutArgument>
+        </Assign.To>
+        <Assign.Value>
+          <InArgument x:TypeArguments="x:String">[New System.Net.NetworkCredential("", passFTP).Password]</InArgument>
+        </Assign.Value>
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </Assign>
+      <ui:GetRobotCredential TimeoutMS="{x:Null}" AssetName="SAP ID 47" CacheStrategy="None" DisplayName="Credenciales SAP" sap:VirtualizedContainerService.HintSize="434,175" sap2010:WorkflowViewState.IdRef="GetRobotCredential_2" Password="[passSAP]" Username="[userSAP]" />
+      <ui:GetRobotCredential TimeoutMS="{x:Null}" AssetName="SAIMAS WS" CacheStrategy="None" DisplayName="Credenciales SAIMAS" sap:VirtualizedContainerService.HintSize="434,175" sap2010:WorkflowViewState.IdRef="GetRobotCredential_3" Password="[passSAIMAS]" Username="[userSAIMAS]" />
+      <Assign sap:VirtualizedContainerService.HintSize="434,105" sap2010:WorkflowViewState.IdRef="Assign_18">
+        <Assign.To>
+          <OutArgument x:TypeArguments="x:String">[plainPassSaimas]</OutArgument>
+        </Assign.To>
+        <Assign.Value>
+          <InArgument x:TypeArguments="x:String">[New System.Net.NetworkCredential("", passSAIMAS).Password]</InArgument>
+        </Assign.Value>
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </Assign>
+    </Sequence>
+    <ui:MultipleAssign DisplayName="VARIABLES INTERNAS" sap:VirtualizedContainerService.HintSize="542,365" sap2010:WorkflowViewState.IdRef="MultipleAssign_1">
+      <ui:MultipleAssign.AssignOperations>
+        <scg:List x:TypeArguments="ui:AssignOperation" Capacity="16">
+          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_8">
+            <ui:AssignOperation.To>
+              <OutArgument x:TypeArguments="s:DateTime">[fechaActual]</OutArgument>
+            </ui:AssignOperation.To>
+            <ui:AssignOperation.Value>
+              <InArgument x:TypeArguments="s:DateTime">[DateTime.Now]</InArgument>
+            </ui:AssignOperation.Value>
+          </ui:AssignOperation>
+          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_7">
+            <ui:AssignOperation.To>
+              <OutArgument x:TypeArguments="s:DateTime">[fechaAnterior]</OutArgument>
+            </ui:AssignOperation.To>
+            <ui:AssignOperation.Value>
+              <InArgument x:TypeArguments="s:DateTime">[fechaActual.AddMonths(-1)]</InArgument>
+            </ui:AssignOperation.Value>
+          </ui:AssignOperation>
+          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_6">
+            <ui:AssignOperation.To>
+              <OutArgument x:TypeArguments="x:String">[nameMes]</OutArgument>
+            </ui:AssignOperation.To>
+            <ui:AssignOperation.Value>
+              <InArgument x:TypeArguments="x:String">[fechaAnterior.ToString("MMMM", New System.Globalization.CultureInfo("es-ES"))]</InArgument>
+            </ui:AssignOperation.Value>
+          </ui:AssignOperation>
+          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_5">
+            <ui:AssignOperation.To>
+              <OutArgument x:TypeArguments="x:String">[nameMesCapital]</OutArgument>
+            </ui:AssignOperation.To>
+            <ui:AssignOperation.Value>
+              <InArgument x:TypeArguments="x:String">[Char.ToUpper(nameMes(0)) + nameMes.Substring(1)]</InArgument>
+            </ui:AssignOperation.Value>
+          </ui:AssignOperation>
+          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_4">
+            <ui:AssignOperation.To>
+              <OutArgument x:TypeArguments="x:String">[name_doc_excel]</OutArgument>
+            </ui:AssignOperation.To>
+            <ui:AssignOperation.Value>
+              <InArgument x:TypeArguments="x:String">["Bitacora "+nameMesCapital+" "+fechaAnterior.Year.ToString+" codigos Uninet.xlsx"]</InArgument>
+            </ui:AssignOperation.Value>
+          </ui:AssignOperation>
+          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_3">
+            <ui:AssignOperation.To>
+              <OutArgument x:TypeArguments="x:Boolean">[flagFtpSuccess]</OutArgument>
+            </ui:AssignOperation.To>
+            <ui:AssignOperation.Value>
+              <InArgument x:TypeArguments="x:Boolean">False</InArgument>
+            </ui:AssignOperation.Value>
+          </ui:AssignOperation>
+          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_1">
+            <ui:AssignOperation.To>
+              <OutArgument x:TypeArguments="x:Int32">[intentos]</OutArgument>
+            </ui:AssignOperation.To>
+            <ui:AssignOperation.Value>
+              <InArgument x:TypeArguments="x:Int32">0</InArgument>
+            </ui:AssignOperation.Value>
+          </ui:AssignOperation>
+          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_2">
+            <ui:AssignOperation.To>
+              <OutArgument x:TypeArguments="x:Int32">[maxIntentos]</OutArgument>
+            </ui:AssignOperation.To>
+            <ui:AssignOperation.Value>
+              <InArgument x:TypeArguments="x:Int32">3</InArgument>
+            </ui:AssignOperation.Value>
+          </ui:AssignOperation>
+        </scg:List>
+      </ui:MultipleAssign.AssignOperations>
+    </ui:MultipleAssign>
+    <ui:InterruptibleWhile CurrentIndex="{x:Null}" DisplayName="Ciclo de escalación FTP" sap:VirtualizedContainerService.HintSize="542,2027" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_1">
+      <ui:InterruptibleWhile.Body>
+        <Sequence DisplayName="Cuerpo" sap:VirtualizedContainerService.HintSize="540,1897" sap2010:WorkflowViewState.IdRef="Sequence_51">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <p:WithFtpSession ClientCertificatePassword="{x:Null}" ClientCertificatePath="{x:Null}" ClientCertificateSecurePassword="{x:Null}" SecurePassword="{x:Null}" CertificatePasswordInputModeSwitch="Password" ContinueOnError="False" DisplayName="Use FTP connection" sap:VirtualizedContainerService.HintSize="506,1837" Host="10.94.194.66" sap2010:WorkflowViewState.IdRef="WithFtpSession_1" Password="[plainPassFTP]" PasswordInputModeSwitch="Password" Port="22" UseSftp="True" Username="[userFTP]">
+            <p:WithFtpSession.Body>
+              <ActivityAction x:TypeArguments="p:IFtpSession">
+                <ActivityAction.Argument>
+                  <DelegateInArgument x:TypeArguments="p:IFtpSession" Name="FtpSession" />
+                </ActivityAction.Argument>
+                <Sequence DisplayName="Hacer" sap:VirtualizedContainerService.HintSize="504,1614" sap2010:WorkflowViewState.IdRef="Sequence_36">
+                  <Sequence.Variables>
+                    <Variable x:TypeArguments="x:Boolean" Name="fileExcelExist" />
+                    <Variable x:TypeArguments="x:String" Name="ftpNameExcel" />
+                  </Sequence.Variables>
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <Assign sap:VirtualizedContainerService.HintSize="470,114" sap2010:WorkflowViewState.IdRef="Assign_14">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:String">[ftpNameExcel]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:String">["/software1/telmex/AUTOCONTROL/Controles SOX/ID-47/"+name_doc_excel]</InArgument>
+                    </Assign.Value>
+                  </Assign>
+                  <p:FileExists ContinueOnError="False" DisplayName="File Exists" Exists="[fileExcelExist]" sap:VirtualizedContainerService.HintSize="470,122" sap2010:WorkflowViewState.IdRef="FileExists_1" RemotePath="[ftpNameExcel]" />
+                  <If Condition="[fileExcelExist]" sap:VirtualizedContainerService.HintSize="470,1318" sap2010:WorkflowViewState.IdRef="If_3">
+                    <If.Then>
+                      <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="468,341" sap2010:WorkflowViewState.IdRef="Sequence_37">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <Assign sap:VirtualizedContainerService.HintSize="434,115" sap2010:WorkflowViewState.IdRef="Assign_20">
+                          <Assign.To>
+                            <OutArgument x:TypeArguments="x:Boolean">[flagFtpSuccess]</OutArgument>
+                          </Assign.To>
+                          <Assign.Value>
+                            <InArgument x:TypeArguments="x:Boolean">True</InArgument>
+                          </Assign.Value>
+                        </Assign>
+                        <p:DownloadFiles ContinueOnError="False" Create="False" DisplayName="Download files" sap:VirtualizedContainerService.HintSize="434,166" sap2010:WorkflowViewState.IdRef="DownloadFiles_1" LocalPath="[Environment.CurrentDirectory+&quot;\&quot;]" Overwrite="True" Recursive="False" RemotePath="[ftpNameExcel]" />
+                      </Sequence>
+                    </If.Then>
+                    <If.Else>
+                      <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="468,848" sap2010:WorkflowViewState.IdRef="Sequence_38">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <ui:IfElseIfV2 Condition="[intentos = 0]" DisplayName="Else If" sap:VirtualizedContainerService.HintSize="434,447" sap2010:WorkflowViewState.IdRef="IfElseIfV2_1">
+                          <ui:IfElseIfV2.Else>
+                            <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,108" sap2010:WorkflowViewState.IdRef="Sequence_55">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <ui:Break sap:VirtualizedContainerService.HintSize="382,48" sap2010:WorkflowViewState.IdRef="Break_1" />
+                            </Sequence>
+                          </ui:IfElseIfV2.Else>
+                          <ui:IfElseIfV2.ElseIfs>
+                            <sc:BindingList x:TypeArguments="ui:IfElseIfBlock" AllowEdit="True" AllowNew="True" AllowRemove="True" RaiseListChangedEvents="True">
+                              <ui:IfElseIfBlock BlockType="ElseIf" Condition="[intentos = 1]" DisplayName="If else if block" sap:VirtualizedContainerService.HintSize="333.99999999999994,25" sap2010:WorkflowViewState.IdRef="IfElseIfBlock_1">
+                                <ui:IfElseIfBlock.Then>
+                                  <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="416,25" sap2010:WorkflowViewState.IdRef="Sequence_53">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <ui:SendOutlookMail ContinueOnError="{x:Null}" MailMessage="{x:Null}" ReplyTo="{x:Null}" TimeoutMS="{x:Null}" UseRichTextEditor="{x:Null}" Account="ROBOT@telmex.com" Bcc="IMPLANTA@telmex.com" Body="[&quot;Estimado usuario,&quot; + Environment.NewLine + Environment.NewLine +&#xA;&quot;Este es el segundo recordatorio: La carpeta de archivos del servidor FTP del robot sigue sin recibir los insumos solicitados.&quot;+ Environment.NewLine + Environment.NewLine +&#xA;&quot;De no cargarlos en el tiempo establecido, el proceso no podrá ejecutarse, lo que generará retrasos e impacto en los entregables asociados.&quot;]" Cc="JPZARCO@telmexomsasi.com" ConnectionMode="LegacyConfiguration" DisplayName="Send Outlook Desktop Mail Message" sap:VirtualizedContainerService.HintSize="382,48" sap2010:WorkflowViewState.IdRef="SendOutlookMail_2" Importance="Normal" IsBodyHtml="False" IsDraft="False" Sensitivity="Normal" Subject="ID-47: Ausencia de insumo para ejecución de proceso - Segundo aviso" To="JLDAMIAN@uninet.com.mx" UseISConnection="False">
+                                      <ui:SendOutlookMail.ConnectionDetailsBackupSlot>
+                                        <usau:BackupSlot x:TypeArguments="umae:ConnectionDetails" StoredValue="{x:Null}">
+                                          <usau:BackupSlot.BackupValues>
+                                            <scg:Dictionary x:TypeArguments="umae:ConnectionDetails, scg:List(x:Object)" />
+                                          </usau:BackupSlot.BackupValues>
+                                        </usau:BackupSlot>
+                                      </ui:SendOutlookMail.ConnectionDetailsBackupSlot>
+                                      <ui:SendOutlookMail.Files>
+                                        <scg:List x:TypeArguments="InArgument(x:String)" Capacity="0" />
+                                      </ui:SendOutlookMail.Files>
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </ui:SendOutlookMail>
+                                  </Sequence>
+                                </ui:IfElseIfBlock.Then>
+                              </ui:IfElseIfBlock>
+                              <ui:IfElseIfBlock BlockType="ElseIf" Condition="[intentos = 2]" DisplayName="If else if block" sap:VirtualizedContainerService.HintSize="333.99999999999994,25" sap2010:WorkflowViewState.IdRef="IfElseIfBlock_2">
+                                <ui:IfElseIfBlock.Then>
+                                  <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="416,25" sap2010:WorkflowViewState.IdRef="Sequence_52">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <ui:SendOutlookMail ContinueOnError="{x:Null}" MailMessage="{x:Null}" ReplyTo="{x:Null}" TimeoutMS="{x:Null}" UseRichTextEditor="{x:Null}" Account="ROBOT@telmex.com" Bcc="IMPLANTA@telmex.com" Body="[&quot;Estimado usuario,&quot;+ Environment.NewLine + Environment.NewLine +&#xA;&quot;Este es el tercer y último aviso: La carpeta de archivos del servidor FTP del robot no ha recibido los insumos requeridos.&quot;+ Environment.NewLine + Environment.NewLine +&#xA;&quot;De no cargarlos de inmediato, el proceso quedará sin ejecución, y el área usuaria será responsable de los impactos y retrasos que se generen.&quot;]" Cc="JPZARCO@telmexomsasi.com; DBERNAL@telmex.com; CRMIAJA@telmex.com; FMMATA@telmex.com" ConnectionMode="LegacyConfiguration" DisplayName="Send Outlook Desktop Mail Message" sap:VirtualizedContainerService.HintSize="382,48" sap2010:WorkflowViewState.IdRef="SendOutlookMail_3" Importance="Normal" IsBodyHtml="False" IsDraft="False" Sensitivity="Normal" Subject="ID-47: Ausencia de insumo para ejecución de proceso - Tercer aviso" To="JLDAMIAN@uninet.com.mx" UseISConnection="False">
+                                      <ui:SendOutlookMail.ConnectionDetailsBackupSlot>
+                                        <usau:BackupSlot x:TypeArguments="umae:ConnectionDetails" StoredValue="{x:Null}">
+                                          <usau:BackupSlot.BackupValues>
+                                            <scg:Dictionary x:TypeArguments="umae:ConnectionDetails, scg:List(x:Object)" />
+                                          </usau:BackupSlot.BackupValues>
+                                        </usau:BackupSlot>
+                                      </ui:SendOutlookMail.ConnectionDetailsBackupSlot>
+                                      <ui:SendOutlookMail.Files>
+                                        <scg:List x:TypeArguments="InArgument(x:String)" Capacity="0" />
+                                      </ui:SendOutlookMail.Files>
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </ui:SendOutlookMail>
+                                  </Sequence>
+                                </ui:IfElseIfBlock.Then>
+                              </ui:IfElseIfBlock>
+                            </sc:BindingList>
+                          </ui:IfElseIfV2.ElseIfs>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <ui:IfElseIfV2.Then>
+                            <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="416,25" sap2010:WorkflowViewState.IdRef="Sequence_54">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <ui:SendOutlookMail Cc="{x:Null}" ContinueOnError="{x:Null}" MailMessage="{x:Null}" ReplyTo="{x:Null}" TimeoutMS="{x:Null}" UseRichTextEditor="{x:Null}" Account="ROBOT@telmex.com" Bcc="IMPLANTA@telmex.com" Body="[&quot;Estimado usuario,&quot; + Environment.NewLine + Environment.NewLine +&#xA;&quot;La carpeta de archivos del servidor FTP del robot no ha recibido los insumos requeridos para ejecutar el proceso.&quot; + Environment.NewLine + Environment.NewLine +&#xA;&quot;Por favor, cargue la información correspondiente a la brevedad para evitar retrasos en la operación.&quot;]" ConnectionMode="LegacyConfiguration" DisplayName="Send Outlook Desktop Mail Message" sap:VirtualizedContainerService.HintSize="382,48" sap2010:WorkflowViewState.IdRef="SendOutlookMail_4" Importance="Normal" IsBodyHtml="False" IsDraft="False" Sensitivity="Normal" Subject="ID-47: Ausencia de insumo para ejecución de proceso - Primer aviso" To="JLDAMIAN@uninet.com.mx" UseISConnection="False">
+                                <ui:SendOutlookMail.ConnectionDetailsBackupSlot>
+                                  <usau:BackupSlot x:TypeArguments="umae:ConnectionDetails" StoredValue="{x:Null}">
+                                    <usau:BackupSlot.BackupValues>
+                                      <scg:Dictionary x:TypeArguments="umae:ConnectionDetails, scg:List(x:Object)" />
+                                    </usau:BackupSlot.BackupValues>
+                                  </usau:BackupSlot>
+                                </ui:SendOutlookMail.ConnectionDetailsBackupSlot>
+                                <ui:SendOutlookMail.Files>
+                                  <scg:List x:TypeArguments="InArgument(x:String)" Capacity="0" />
+                                </ui:SendOutlookMail.Files>
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </ui:SendOutlookMail>
+                            </Sequence>
+                          </ui:IfElseIfV2.Then>
+                        </ui:IfElseIfV2>
+                        <Assign sap:VirtualizedContainerService.HintSize="434,114" sap2010:WorkflowViewState.IdRef="Assign_16">
+                          <Assign.To>
+                            <OutArgument x:TypeArguments="x:Boolean">[flagFtpSuccess]</OutArgument>
+                          </Assign.To>
+                          <Assign.Value>
+                            <InArgument x:TypeArguments="x:Boolean">False</InArgument>
+                          </Assign.Value>
+                        </Assign>
+                        <Delay Duration="00:07:00" sap:VirtualizedContainerService.HintSize="434,122" sap2010:WorkflowViewState.IdRef="Delay_2" />
+                        <Assign sap:VirtualizedContainerService.HintSize="434,105" sap2010:WorkflowViewState.IdRef="Assign_21">
+                          <Assign.To>
+                            <OutArgument x:TypeArguments="x:Int32">[intentos]</OutArgument>
+                          </Assign.To>
+                          <Assign.Value>
+                            <InArgument x:TypeArguments="x:Int32">[intentos + 1]</InArgument>
+                          </Assign.Value>
+                        </Assign>
+                      </Sequence>
+                    </If.Else>
+                  </If>
+                </Sequence>
+              </ActivityAction>
+            </p:WithFtpSession.Body>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </p:WithFtpSession>
+        </Sequence>
+      </ui:InterruptibleWhile.Body>
+      <ui:InterruptibleWhile.Condition>
+        <VisualBasicValue x:TypeArguments="x:Boolean" ExpressionText="intentos &lt; maxIntentos AND flagFtpSuccess = False" sap2010:WorkflowViewState.IdRef="VisualBasicValue`1_1" />
+      </ui:InterruptibleWhile.Condition>
+    </ui:InterruptibleWhile>
+    <If Condition="[flagFtpSuccess]" sap:VirtualizedContainerService.HintSize="542,387" sap2010:WorkflowViewState.IdRef="If_4">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <If.Then>
+        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="844,7310" sap2010:WorkflowViewState.IdRef="Sequence_40">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ueab:ExcelProcessScopeX DisplayAlerts="{x:Null}" ExistingProcessAction="{x:Null}" FileConflictResolution="{x:Null}" LaunchMethod="{x:Null}" LaunchTimeout="{x:Null}" MacroSettings="{x:Null}" ProcessMode="{x:Null}" ShowExcelWindow="{x:Null}" DisplayName="Excel Process Scope" sap:VirtualizedContainerService.HintSize="810,5598" sap2010:WorkflowViewState.IdRef="ExcelProcessScopeX_2">
+            <ueab:ExcelProcessScopeX.Body>
+              <ActivityAction x:TypeArguments="ui:IExcelProcess">
+                <ActivityAction.Argument>
+                  <DelegateInArgument x:TypeArguments="ui:IExcelProcess" Name="ExcelProcessScopeTag" />
+                </ActivityAction.Argument>
+                <ueab:ExcelApplicationCard Password="{x:Null}" ReadFormatting="{x:Null}" SensitivityLabel="{x:Null}" DisplayName="Use Excel File" sap:VirtualizedContainerService.HintSize="776,5479" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_2" ResizeWindow="None" SensitivityOperation="None" TemplatePath="Bitacora Julio 2025 codigos Uninet.xlsx" WorkbookPath="[name_doc_excel]">
+                  <ueab:ExcelApplicationCard.Body>
+                    <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
+                      <ActivityAction.Argument>
+                        <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="Excel" />
+                      </ActivityAction.Argument>
+                      <Sequence DisplayName="Hacer" sap:VirtualizedContainerService.HintSize="742,5170" sap2010:WorkflowViewState.IdRef="Sequence_21">
+                        <Sequence.Variables>
+                          <Variable x:TypeArguments="sd:DataTable" Name="busqueda_sap" />
+                          <Variable x:TypeArguments="x:Boolean" Name="portaPapeles" />
+                        </Sequence.Variables>
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <ueab:ReadRangeX DisplayName="Lectura para busqueda en sap" sap:VirtualizedContainerService.HintSize="708,201" sap2010:WorkflowViewState.IdRef="ReadRangeX_1" Range="[Excel.Sheet(nameMesCapital).Range(&quot;E3:E384&quot;)]" SaveTo="[busqueda_sap]">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </ueab:ReadRangeX>
+                        <Assign DisplayName="se pasa lectura de busqueda de sap a porta_papeles" sap:VirtualizedContainerService.HintSize="708,114" sap2010:WorkflowViewState.IdRef="Assign_11">
+                          <Assign.To>
+                            <OutArgument x:TypeArguments="x:Boolean">[portaPapeles]</OutArgument>
+                          </Assign.To>
+                          <Assign.Value>
+                            <InArgument x:TypeArguments="x:Boolean">[UtilCustom.Utils.CopyDataTableToClipboard(busqueda_sap)]</InArgument>
+                          </Assign.Value>
+                        </Assign>
+                        <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Always" DisplayName="CONSULTA SAP" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="708,3568" sap2010:WorkflowViewState.IdRef="NApplicationCard_3" ScopeGuid="e77e25fd-a438-49d7-bba5-2078776264bc" Version="V2">
+                          <uix:NApplicationCard.Body>
+                            <ActivityAction x:TypeArguments="x:Object">
+                              <ActivityAction.Argument>
+                                <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                              </ActivityAction.Argument>
+                              <Sequence DisplayName="Hacer" sap:VirtualizedContainerService.HintSize="674,3269" sap2010:WorkflowViewState.IdRef="Sequence_22">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <uix:NSAPLogon AttachMode="ByInstance" DisplayName="SAP Logon" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="640,3207" sap2010:WorkflowViewState.IdRef="NSAPLogon_1" IsDisplayNameAuto="True" ScopeGuid="15e7f9c9-4785-411a-bd61-f0bb30b56af1" Version="V2">
+                                  <uix:NSAPLogon.Body>
+                                    <ActivityAction x:TypeArguments="x:Object">
+                                      <ActivityAction.Argument>
+                                        <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                                      </ActivityAction.Argument>
+                                      <Sequence DisplayName="Hacer" sap:VirtualizedContainerService.HintSize="606,2955" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                        <uix:NSAPLogin Client="250" DisplayName="SAP Login" sap:VirtualizedContainerService.HintSize="572,349" sap2010:WorkflowViewState.IdRef="NSAPLogin_1" IsSecure="True" Language="ES" Option="Single" SecurePassword="[passSAP]" Username="[userSAP]" Version="V5">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </uix:NSAPLogin>
+                                        <uix:NSAPCallTransaction DisplayName="Call Transaction" sap:VirtualizedContainerService.HintSize="572,57" sap2010:WorkflowViewState.IdRef="NSAPCallTransaction_1" Prefix="/n" Transaction="ZRUMM09T001" Version="V5">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </uix:NSAPCallTransaction>
+                                        <uix:NCheck Action="Check" DisplayName="Check/Uncheck 'Maestro de Materiales'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="572,189" sap2010:WorkflowViewState.IdRef="NCheck_2" ScopeIdentifier="15e7f9c9-4785-411a-bd61-f0bb30b56af1" Version="V5">
+                                          <uix:NCheck.Target>
+                                            <uix:TargetAnchorable ContentHash="G8eTFjevzEuzjy4BUqzGUA" DesignTimeRectangle="35, 178, 255, 24" ElementType="CheckBox" FullSelectorArgument="&lt;sap id='usr/chkP_MATMAS' /&gt;" Guid="64b27d2a-c0c1-4e33-ae97-7f1d0ac97b95" InformativeScreenshot="3d10f103f5bc0fcf29ed5657bbc9db94.png" Reference="9Nsj1C_2d0uMovZZepckqw/Nqd7sdhf_Eu7p_Qt8ium9g" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Reportar Transacciones' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive">
+                                              <uix:TargetAnchorable.WaitForReadyArgument>
+                                                <InArgument x:TypeArguments="uix:NWaitForReady">
+                                                  <Literal x:TypeArguments="uix:NWaitForReady" sap2010:WorkflowViewState.IdRef="Literal`1_2" Value="Interactive" />
+                                                </InArgument>
+                                              </uix:TargetAnchorable.WaitForReadyArgument>
+                                            </uix:TargetAnchorable>
+                                          </uix:NCheck.Target>
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </uix:NCheck>
+                                        <uix:NCheck Action="Check" DisplayName="Check/Uncheck 'Precio de Compra'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="572,189" sap2010:WorkflowViewState.IdRef="NCheck_1" ScopeIdentifier="15e7f9c9-4785-411a-bd61-f0bb30b56af1" Version="V5">
+                                          <uix:NCheck.Target>
+                                            <uix:TargetAnchorable ContentHash="2ZWyJCVp80ucsvXLFhkCpg" DesignTimeRectangle="35, 205, 255, 24" ElementType="CheckBox" FullSelectorArgument="&lt;sap id='usr/chkP_ZINFO' /&gt;" Guid="e09aa7bc-e7c4-469e-b535-a783598090af" InformativeScreenshot="ece47e8509815a4310abb2e4f96e06c7.png" Reference="9Nsj1C_2d0uMovZZepckqw/AZ503NsGaESwLt_nQqsG_A" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Reportar Transacciones' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                                          </uix:NCheck.Target>
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </uix:NCheck>
+                                        <uix:NCheck Action="Check" DisplayName="Check/Uncheck 'Precio de Venta'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="572,189" sap2010:WorkflowViewState.IdRef="NCheck_3" ScopeIdentifier="15e7f9c9-4785-411a-bd61-f0bb30b56af1" Version="V5">
+                                          <uix:NCheck.Target>
+                                            <uix:TargetAnchorable ContentHash="kX5t56gXMkC6SkcxyVz6Mw" DesignTimeRectangle="35, 232, 255, 24" ElementType="CheckBox" FullSelectorArgument="&lt;sap id='usr/chkP_ZSLPR' /&gt;" Guid="d6ca2e1a-1e9d-4645-9503-c193962da3ec" InformativeScreenshot="c7fa612df8a7e77bda4d97d28e21ec50.png" Reference="9Nsj1C_2d0uMovZZepckqw/kppvjdMhbUWzAkIDtn619g" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Reportar Transacciones' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                                          </uix:NCheck.Target>
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </uix:NCheck>
+                                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Button Selección múltip…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="572,189" sap2010:WorkflowViewState.IdRef="NClick_6" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="15e7f9c9-4785-411a-bd61-f0bb30b56af1" Version="V5">
+                                          <uix:NClick.Target>
+                                            <uix:TargetAnchorable ContentHash="CMnf6tebV0Oefj4aVleHzA" DesignTimeRectangle="635, 331, 32, 26" ElementType="Button" FullSelectorArgument="&lt;sap id='usr/btn%_S_MATNR_%_APP_%-VALU_PUSH' /&gt;" Guid="8e14d805-53da-4b80-9123-c4ede4610456" InformativeScreenshot="d9abbbe7a7efbd6b7fbcb4bf963755c4.png" Reference="9Nsj1C_2d0uMovZZepckqw/4XOU2VKt_U69VU9G-nhkvA" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Reportar Transacciones' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                                          </uix:NClick.Target>
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </uix:NClick>
+                                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Button Importar de fich…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="572,189" sap2010:WorkflowViewState.IdRef="NClick_7" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="15e7f9c9-4785-411a-bd61-f0bb30b56af1" Version="V5">
+                                          <uix:NClick.Target>
+                                            <uix:TargetAnchorable ContentHash="uCLrzhrCpU6E6nJq_8__Yg" DesignTimeRectangle="631, 485, 24, 24" ElementType="Button" FullSelectorArgument="&lt;sap id='tbar[0]/btn[23]' /&gt;" Guid="0ab13fe4-a319-4f1f-911e-0af65a62d8e9" InformativeScreenshot="eefe101378a1f7106e16ffb1ddc02954.png" Reference="9Nsj1C_2d0uMovZZepckqw/IbayNLaQQkiCn7vMQeQ-hA" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' title='Selección múltiple para Número de Material:' idx='*' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                                          </uix:NClick.Target>
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </uix:NClick>
+                                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Button Upload del porta…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="572,189" sap2010:WorkflowViewState.IdRef="NClick_8" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="15e7f9c9-4785-411a-bd61-f0bb30b56af1" Version="V5">
+                                          <uix:NClick.Target>
+                                            <uix:TargetAnchorable ContentHash="cHXLwYvCNEqga0cNeY8z4Q" DesignTimeRectangle="631, 215, 24, 24" ElementType="Button" FullSelectorArgument="&lt;sap id='tbar[0]/btn[37]' /&gt;" Guid="921d56cc-8352-4736-a2f1-7486f88d6ab6" InformativeScreenshot="91b3fdb5e73a7229e84959e2cf0c3dbb.png" Reference="9Nsj1C_2d0uMovZZepckqw/zekkihVjRki_4u6DzGhACA" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' title='Leer  de fichero local' idx='*' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                                          </uix:NClick.Target>
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </uix:NClick>
+                                        <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="572,211" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_1" Shortcuts="[d(hk)][k(f8)][u(hk)]" Version="V5">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </uix:NKeyboardShortcuts>
+                                        <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="572,211" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_2" Shortcuts="[d(hk)][k(f8)][u(hk)]" Version="V5">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </uix:NKeyboardShortcuts>
+                                        <uix:NCheckState DelayBefore="3" DisplayName="Comprobar el estado de la aplicación 'Animated Gif'" EnableIfNotExists="False" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="572,931" sap2010:WorkflowViewState.IdRef="NCheckState_1" Mode="WaitDisappear" ScopeIdentifier="15e7f9c9-4785-411a-bd61-f0bb30b56af1" Timeout="300" Version="V5">
+                                          <uix:NCheckState.IfExists>
+                                            <Sequence DisplayName="El objetivo desaparece." sap:VirtualizedContainerService.HintSize="528,689" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                                              <sap:WorkflowViewStateService.ViewState>
+                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                </scg:Dictionary>
+                                              </sap:WorkflowViewStateService.ViewState>
+                                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Información Distribuida'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="494,189" sap2010:WorkflowViewState.IdRef="NClick_1" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="15e7f9c9-4785-411a-bd61-f0bb30b56af1" Version="V5">
+                                                <uix:NClick.Target>
+                                                  <uix:TargetAnchorable Accuracy="1" ContentHash="r_bafHdsBkO8exJKOzB8eA" DesignTimeRectangle="348, 179, 31, 24" Guid="a82fd444-3d79-4317-a181-4ed16eaa2052" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAB8AAAAYCAYAAAACqyaBAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEwSURBVEhLY/j+/fv/gcIMX75+/z9x0+X/VuWb/wtELv7PEbKAphhkB8gukJ0MbvU7/oPw0esv/3//9ec/rQHIjpM3X4HtBFs+UIAB5OOBAgzIQd29/hLWeELGSmmroKopBwxQGgwK55z4H969H8rDDkAOoBYg2XJqAqIst63cghH86Bikl1RAlOWgeF5x+C6UhwlAaYWcEKNKsNPcclDQgzA2QBefg4IeW1Yj1fJTt16D9eC1HFdCA2lEBqRYDrIYZgZdfQ6zmGTLQYopiXNki8myHBcgZDm6xVgtBwmgKyAG4LMcm8Uws1EsxwXILWRwWQzCRFtOTvEKcgw2dTAMtpwerRdcgAHUpBkowBDUvgfKpD8At+FADjh7583/33/+QYVpB0B2XLz/9n9kz/7/ABp2dGEDfeqEAAAAAElFTkSuQmCC" InformativeScreenshot="43a2f316ae4ef33f2f93ec3bd962dd04.png" Reference="9Nsj1C_2d0uMovZZepckqw/loRKy63mlUWKZaNHNT1OzQ" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Reportar Transacciones' /&gt;" SearchSteps="Image" TargetType="ImageBased" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+                                                    <uix:TargetAnchorable.Anchors>
+                                                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                        <uix:Target CVScreenId="1ae64bcd-3514-4b17-84c5-38e6490f05ad" DesignTimeRectangle="174, 217, 152, 26" FullSelectorArgument="&lt;sap colName='MESTYP' id='usr/cntlCC_01/shellcont/shell' /&gt;" Guid="afcf0b96-cbf4-4e65-9d96-6df80b6761d5" SearchSteps="Selector" />
+                                                      </scg:List>
+                                                    </uix:TargetAnchorable.Anchors>
+                                                  </uix:TargetAnchorable>
+                                                </uix:NClick.Target>
+                                                <sap:WorkflowViewStateService.ViewState>
+                                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                  </scg:Dictionary>
+                                                </sap:WorkflowViewStateService.ViewState>
+                                              </uix:NClick>
+                                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Enviar'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="494,57" sap2010:WorkflowViewState.IdRef="NClick_2" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="15e7f9c9-4785-411a-bd61-f0bb30b56af1" Version="V5">
+                                                <uix:NClick.Target>
+                                                  <uix:TargetAnchorable CVScreenId="2c0a67c9-4884-49b7-95ad-9411be416aa5" ContentHash="CP6aOJpc1EySblNTcTgALQ" CvTextArea="33, 76, 61, 13" CvTextArgument="Fich.local" CvType="Text" DesignTimeRectangle="3, 67, 230, 32" FullSelectorArgument="&lt;ctrl name='Context' role='popup menu' /&gt;&lt;ctrl automationid='3' /&gt;" Guid="6f4018e8-42d7-4cd3-bfa3-980420de2ac1" InformativeScreenshot="3ea26be71abd5c1e321b42af93cea551.png" Reference="9Nsj1C_2d0uMovZZepckqw/qA3j5i24G0izWcwSlfndTA" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32768' idx='*' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+                                                    <uix:TargetAnchorable.Anchors>
+                                                      <scg:List x:TypeArguments="uix:ITarget" Capacity="2">
+                                                        <uix:Target CVScreenId="2c0a67c9-4884-49b7-95ad-9411be416aa5" CvTextArea="33, 108, 38, 13" CvTextArgument="Enviar" CvType="Text" DesignTimeRectangle="3, 99, 230, 32" FuzzySelectorArgument="&lt;ctrl name='Context' role='popup menu' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl automationid='4' role='menu item' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Enviar' /&gt;" Guid="73bf3e69-0417-4b6e-a06d-335d573182cf" SearchSteps="FuzzySelector, CV" />
+                                                        <uix:Target CVScreenId="2c0a67c9-4884-49b7-95ad-9411be416aa5" CvTextArea="32, 44, 84, 13" CvTextArgument="Tratam.textos" CvType="Text" DesignTimeRectangle="3, 35, 230, 32" FuzzySelectorArgument="&lt;ctrl name='Context' role='popup menu' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl automationid='2' role='menu item' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Tratam.textos' /&gt;" Guid="a3e0389b-88d8-4c03-a01d-bd3382e2677d" SearchSteps="FuzzySelector, CV" />
+                                                      </scg:List>
+                                                    </uix:TargetAnchorable.Anchors>
+                                                  </uix:TargetAnchorable>
+                                                </uix:NClick.Target>
+                                                <sap:WorkflowViewStateService.ViewState>
+                                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                  </scg:Dictionary>
+                                                </sap:WorkflowViewStateService.ViewState>
+                                              </uix:NClick>
+                                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Hoja cálculo'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="494,57" sap2010:WorkflowViewState.IdRef="NClick_3" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="15e7f9c9-4785-411a-bd61-f0bb30b56af1" Version="V5">
+                                                <uix:NClick.Target>
+                                                  <uix:TargetAnchorable ContentHash="ApAMhrNo7EqxjLHEiERO1w" DesignTimeRectangle="44, 180, 143, 24" FullSelectorArgument="&lt;sap id='usr/sub:SAPLSPO5:0101/radSPOPLI-SELFLAG[1,0]' /&gt;" Guid="f794475f-051d-4623-983f-595e05279b01" InformativeScreenshot="131b61b6b253ebfdf0270c84f80ae084.png" Reference="9Nsj1C_2d0uMovZZepckqw/w6O67y_WtkmFMXAgPTzdhg" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' title='Grabar lista en fichero...' idx='*' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                                                </uix:NClick.Target>
+                                                <sap:WorkflowViewStateService.ViewState>
+                                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                  </scg:Dictionary>
+                                                </sap:WorkflowViewStateService.ViewState>
+                                              </uix:NClick>
+                                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Button Continuar (Intro)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="494,57" sap2010:WorkflowViewState.IdRef="NClick_5" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="15e7f9c9-4785-411a-bd61-f0bb30b56af1" Version="V5">
+                                                <uix:NClick.Target>
+                                                  <uix:TargetAnchorable ContentHash="m2Vmh-kgR0KLIhLqXtMLCg" DesignTimeRectangle="255, 323, 24, 24" ElementType="Toolbar" FullSelectorArgument="&lt;sap id='tbar[0]/btn[0]' /&gt;" Guid="8ca90abd-7dfd-47d1-b5b4-ff9f9a91ebf1" InformativeScreenshot="8e3b862882a029a40da9ef241d11b748.png" Reference="9Nsj1C_2d0uMovZZepckqw/WrxiBUG590CgoVrQZ6uE0g" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' title='Grabar lista en fichero...' idx='*' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                                                </uix:NClick.Target>
+                                                <sap:WorkflowViewStateService.ViewState>
+                                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                  </scg:Dictionary>
+                                                </sap:WorkflowViewStateService.ViewState>
+                                              </uix:NClick>
+                                              <uix:NCheckState DisplayName="Comprobar el estado de la aplicación 'Transferir DAT a ficher…'" EnableIfNotExists="False" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="494,267" sap2010:WorkflowViewState.IdRef="NCheckState_3" ScopeIdentifier="15e7f9c9-4785-411a-bd61-f0bb30b56af1" Timeout="300" Version="V5">
+                                                <uix:NCheckState.IfExists>
+                                                  <Sequence DisplayName="El objetivo aparece." sap:VirtualizedContainerService.HintSize="450,25" sap2010:WorkflowViewState.IdRef="Sequence_14">
+                                                    <sap:WorkflowViewStateService.ViewState>
+                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                      </scg:Dictionary>
+                                                    </sap:WorkflowViewStateService.ViewState>
+                                                    <Assign sap:VirtualizedContainerService.HintSize="434,114" sap2010:WorkflowViewState.IdRef="Assign_2">
+                                                      <Assign.To>
+                                                        <OutArgument x:TypeArguments="x:String">[name_reporte]</OutArgument>
+                                                      </Assign.To>
+                                                      <Assign.Value>
+                                                        <InArgument x:TypeArguments="x:String">["ID47"+Now.ToString("dd/MM/yyyy").Replace("/","")]</InArgument>
+                                                      </Assign.Value>
+                                                    </Assign>
+                                                    <uix:NSetText DisplayName="Set Text 'CUsersuser_pruebasD…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="434,194" sap2010:WorkflowViewState.IdRef="NSetText_2" ScopeIdentifier="15e7f9c9-4785-411a-bd61-f0bb30b56af1" Text="[Environment.CurrentDirectory+&quot;\&quot;+name_reporte]" Version="V5">
+                                                      <uix:NSetText.Target>
+                                                        <uix:TargetAnchorable ContentHash="rq1ej3X-9Euo5hjSbc_F4g" DesignTimeRectangle="140, 72, 487, 24" ElementType="InputBox" FullSelectorArgument="&lt;sap id='usr/ctxtRLGRAP-FILENAME' text='C:\*' /&gt;" Guid="da560e6a-99f6-4224-9de3-5f0a203d5213" ImageBase64="" InformativeScreenshot="370614ef1903caebc9992c6d9dbaa7fb.png" Reference="9Nsj1C_2d0uMovZZepckqw/k5dlPSzWaU6oMy3dG0QVsg" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' title='Transferir DAT a fichero local' idx='*' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="None" />
+                                                      </uix:NSetText.Target>
+                                                    </uix:NSetText>
+                                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Transferir'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="434,182" sap2010:WorkflowViewState.IdRef="NClick_4" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="15e7f9c9-4785-411a-bd61-f0bb30b56af1" Version="V5">
+                                                      <uix:NClick.Target>
+                                                        <uix:TargetAnchorable ContentHash="9V8R2NZTXkqfugIlO6616g" DesignTimeRectangle="569, 188, 86, 24" ElementType="Toolbar" FullSelectorArgument="&lt;sap id='tbar[0]/btn[0]' /&gt;" Guid="2fb7f274-7bbe-4998-a316-fcbad17ff365" InformativeScreenshot="f9af5d523f31d5d9a00bfdf900dbda0f.png" Reference="9Nsj1C_2d0uMovZZepckqw/8l_X5GPIMU-feAsa6hucVQ" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' title='Transferir DAT a fichero local' idx='*' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                                                      </uix:NClick.Target>
+                                                    </uix:NClick>
+                                                  </Sequence>
+                                                </uix:NCheckState.IfExists>
+                                                <uix:NCheckState.IfNotExists>
+                                                  <Sequence DisplayName="El objetivo no aparece." sap:VirtualizedContainerService.HintSize="450,92" sap2010:WorkflowViewState.IdRef="Sequence_15">
+                                                    <sap:WorkflowViewStateService.ViewState>
+                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                      </scg:Dictionary>
+                                                    </sap:WorkflowViewStateService.ViewState>
+                                                  </Sequence>
+                                                </uix:NCheckState.IfNotExists>
+                                                <uix:NCheckState.Target>
+                                                  <uix:TargetAnchorable ContentHash="zZb3hQR8MEydKmoCeeB1Ag" DesignTimeRectangle="0, 0, 696, 221" ElementType="Toolbar" Guid="57b00b0b-6214-4e46-a43f-679cd4603e5d" InformativeScreenshot="bc20369753203a849b4b245a495ace6c.png" Reference="9Nsj1C_2d0uMovZZepckqw/6j1QD3gOSk-UEP9_h0BcRQ" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' title='Transferir DAT a fichero local' idx='*' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                                                </uix:NCheckState.Target>
+                                                <sap:WorkflowViewStateService.ViewState>
+                                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                  </scg:Dictionary>
+                                                </sap:WorkflowViewStateService.ViewState>
+                                              </uix:NCheckState>
+                                            </Sequence>
+                                          </uix:NCheckState.IfExists>
+                                          <uix:NCheckState.IfNotExists>
+                                            <Sequence DisplayName="El objetivo no desaparece." sap:VirtualizedContainerService.HintSize="450,91" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                                              <sap:WorkflowViewStateService.ViewState>
+                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                </scg:Dictionary>
+                                              </sap:WorkflowViewStateService.ViewState>
+                                            </Sequence>
+                                          </uix:NCheckState.IfNotExists>
+                                          <uix:NCheckState.Target>
+                                            <uix:TargetAnchorable CVScreenId="1995590d-2f78-48d1-a4bc-c4c7c6e7d0a1" ContentHash="O_LSeB57TUSXNYKVW_6N2A" DesignTimeRectangle="0, 0, 200, 200" Guid="f116aae1-342b-4e7e-bf38-f34542e7b643" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAMgAAADICAYAAACtWK6eAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAOWSURBVHhe7dqxjlzlHYdh30NKOnIp3AGUdKHkAijoaOko00RKOucKTDooKHIFKFVEhVyhLSk2/vzzSmvnzXoxniKaZ6VHWr0z3786Z+Y758yTF3+3wP+UEZiMwGQEJiMwGYHJCExGYDICkxGYjMBkBCYjMBmByQhMRmAyApMRmIzAZAQmIzAZgckITEZgMgKTEZiMwGQEJiMwGYHJCExGYDICkxGYjMBkBCYjMBmByQhMRmAyApMRmIzAZAQmIzAZgckITEZgMgKTEZiMwGQEJiMwGYHJCExGYDICkxGYjMBkBCYjMBmByQhMRmAyApMRmIzAZAQmIzAZgckITEZgMgKTEZiMwGQEJiMwGYHJCExGYDICkxGYjMBkBCYjMBmByQhMRmAyApMRmIzAZAQmI2+4ufn19s/Pfrz97Jvvbj/68tuXzv+nPb+5yTWPcam5vDcZuefv3/90+8FnT2//8Onf0h8/f/ryPbX2IZeae985yf75r+cvOeHeSUZe+eIvP+TBW857a0a51Nw754T4+Ktn/zXrk6//8fK1WkPKyAt/fbHNefMAe5uzNapZ911q7p23fTOd137vN9MVyXj1zrXB2eLUAfaQs+asrZnHpebeOd8OD50cd857fJM8Ssardz6x68B6jIc+7S81987ZQtXact5bM3hNxqt37iTVQfUYZ23NPC419zgX4bXuIS7c3yrj1Tu3W+uAeoyztmYel5p7nC1TrXuIbdZbZbx6ThBeyXj1bLF4JePVu4aL9POcpGbwmoxX7+bXC93mvdDcO2fL5Dbve5WRF97lgd5ZU7Puu9TcO+chYM2440Hhb5KRV/5ff2ry759/8VOT9yMj95xP74e2RR/+6emjrg/edKm5952L8HNCHC7I30lG3nD2/+dgPXeSzu3W4/x/2rmuqDWPcam5vDcZgckITEZgMgKTEZiMwGQEJiMwGYHJCExGYDICkxGYjMBkBCYjMBmByQhMRmAyApMRmIzAZAQmIzAZgckITEZgMgKTEZiMwGQEJiMwGYHJCExGYDICkxGYjMBkBCYjMBmByQhMRmAyApMRmIzAZAQmIzAZgckITEZgMgKTEZiMwGQEJiMwGYHJCExGYDICkxGYjMBkBCYjMBmByQhMRmAyApMRmIzAZAQmIzAZgckITEZgMgKTEZiMwGQEJiMwGYHJCExGYDICkxGYjMBkBCYjMBmByQhMRmAyAk+e3P4Hg7uiDuV8OhAAAAAASUVORK5CYII=" InformativeScreenshot="df4ccb617aa72c8af11fe180c9e24c9f.png" Reference="9Nsj1C_2d0uMovZZepckqw/ysLlh4dvME6RCtCt1BN3uQ" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='Afx:*' title='Animated Gif' /&gt;" SearchSteps="Selector, Image" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                                          </uix:NCheckState.Target>
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </uix:NCheckState>
+                                      </Sequence>
+                                    </ActivityAction>
+                                  </uix:NSAPLogon.Body>
+                                  <uix:NSAPLogon.TargetApp>
+                                    <uix:TargetApp Area="0, 0, 0, 0" Arguments="PRD" FilePath="C:\Program Files (x86)\SAP\FrontEnd\SAPGUI\saplogon.exe" Version="V2" />
+                                  </uix:NSAPLogon.TargetApp>
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                </uix:NSAPLogon>
+                              </Sequence>
+                            </ActivityAction>
+                          </uix:NApplicationCard.Body>
+                          <uix:NApplicationCard.TargetApp>
+                            <uix:TargetApp Area="1294, 275, 1087, 728" ContentHash="qST1ozRoTkiKESbVF2Zz7A" FilePath="C:\Program Files (x86)\SAP\FrontEnd\SAPGUI\saplogon.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGnSURBVFhH7ZPNS8JgHMf3Bxh06LwRdQhU6O3W218SVGRg1yCwTpUV+Ta9dOhSl05CCEFBVDii0YvlraCoIDdhZpjaC2jya49u84Eyp5N52Qe+t22f7/PdRhgYGDQdAGgV09akmIiTuzQzf/DM6ZmFwxh3L3xFCwWwEJuscEP6rkGvdPijQDPxWPbze6D4CvQs0CnKPWE+kf6Q5Ai9CiC5N8zHhXRuWFKXkAtQ3ghMBjbATvs0hoaR1R0gPReKHM3uY3hOnH1Q0paRC7S7WHja7oK3oElT9gP90D2zDpTrTJF7GF5IvWOz45QLnMKjhgKpYIso7wWz3QXkcliUX5VmZ/h4IpMbknS/aUQBJN+l+8CqyKvMjtOIAnv+HrBOOYF0HhdPLs/+ms3/L0doKYBOjuRmmxOopSN8dv4lk688O45cgHKfw9jiLNjmRsHmUJcJxzhYpt2KHJ1clFefHUcugB5ArrFArjDie1QZdC26B5s9qWZ2nHKB+iPNztUsR2gtIM3O1zQ7jpYC8uyqP7i/uHzIhrZY4baehKLJiKpfzcDAwKAiBPEDVQBq73EKmcIAAAAASUVORK5CYII=" InformativeScreenshot="0e20a5f19c003b22188abea229ba5ef1.png" Reference="9Nsj1C_2d0uMovZZepckqw/nJjZQ7IP_UubrYydb-_Whw" Selector="&lt;wnd app='saplogon.exe' cls='#32770' title='SAP Logon 800' /&gt;" Version="V2" />
+                          </uix:NApplicationCard.TargetApp>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </uix:NApplicationCard>
+                        <Delay Duration="00:00:10" sap:VirtualizedContainerService.HintSize="708,57" sap2010:WorkflowViewState.IdRef="Delay_1">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </Delay>
+                        <ui:ReadCsvFile FilePath="{x:Null}" DataTable="[sapTable]" Delimitator="Comma" DelimitatorForViewModel="Comma" DisplayName="LECTURA REPORTE SAP" sap:VirtualizedContainerService.HintSize="708,57" sap2010:WorkflowViewState.IdRef="ReadCsvFile_1" IncludeColumnNames="False" PathResource="[LocalResource.FromPath(Environment.CurrentDirectory+&quot;\&quot;+name_reporte)]">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </ui:ReadCsvFile>
+                        <ui:DeleteFileX DisplayName="Delete File" sap:VirtualizedContainerService.HintSize="708,57" sap2010:WorkflowViewState.IdRef="DeleteFileX_1" Path="[Environment.CurrentDirectory+&quot;\&quot;+name_reporte]">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </ui:DeleteFileX>
+                        <Assign sap:VirtualizedContainerService.HintSize="708,114" sap2010:WorkflowViewState.IdRef="Assign_1">
+                          <Assign.To>
+                            <OutArgument x:TypeArguments="sd:DataTable">[sapTable]</OutArgument>
+                          </Assign.To>
+                          <Assign.Value>
+                            <InArgument x:TypeArguments="sd:DataTable">[UtilCustom.Utils.HomologarDataTable(sapTable)]</InArgument>
+                          </Assign.Value>
+                        </Assign>
+                        <ueab:WriteRangeX Append="True" Destination="[Excel.Sheet(&quot;SAP_REPORTE&quot;)]" DisplayName="ESCRIBE REPORTE SAP SIN TRATAMIENTO DE DATOS" sap:VirtualizedContainerService.HintSize="708,191" sap2010:WorkflowViewState.IdRef="WriteRangeX_1" IgnoreEmptySource="False" Source="[sapTable]" />
+                        <Assign DisplayName="FILTRA 'MAESTRO MATERIAL',FECHA. ---AGRUPA MATERIAL" sap:VirtualizedContainerService.HintSize="708,114" sap2010:WorkflowViewState.IdRef="Assign_3">
+                          <Assign.To>
+                            <OutArgument x:TypeArguments="sd:DataTable">[sapTableFilter]</OutArgument>
+                          </Assign.To>
+                          <Assign.Value>
+                            <InArgument x:TypeArguments="sd:DataTable">[UtilCustom.Utils.FiltrarContenidoSap(sapTable)]</InArgument>
+                          </Assign.Value>
+                        </Assign>
+                        <ueab:DeleteRowsX RowPositions="{x:Null}" DeleteRowsOption="Visible" DisplayName="Delete Rows" HasHeaders="True" sap:VirtualizedContainerService.HintSize="708,170" sap2010:WorkflowViewState.IdRef="DeleteRowsX_1" Range="[Excel.Sheet(nameMesCapital).Range(&quot;H2:J2000&quot;)]" />
+                        <If Condition="[sapTableFilter.Rows.Count &gt; 0]" sap:VirtualizedContainerService.HintSize="708,467" sap2010:WorkflowViewState.IdRef="If_7">
+                          <If.Then>
+                            <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="416,165" sap2010:WorkflowViewState.IdRef="Sequence_48">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <ueab:WriteRangeX Append="True" Destination="[Excel.Sheet(nameMesCapital).Range(&quot;H2&quot;)]" DisplayName="ESCRIBE EL REPORTE SAP YA CON TRATAMIENTO DE DATOS" ExcludeHeaders="True" sap:VirtualizedContainerService.HintSize="382,57" sap2010:WorkflowViewState.IdRef="WriteRangeX_2" IgnoreEmptySource="False" Source="[sapTableFilter]">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </ueab:WriteRangeX>
+                              <ueab:ExcelForEachRowX DisplayName="PROCESO DE CONCILIACION MATERIAL SAP -- EXCEL" EmptyRowBehavior="Stop" HasHeaders="True" sap:VirtualizedContainerService.HintSize="382,48" sap2010:WorkflowViewState.IdRef="ExcelForEachRowX_1" Range="[Excel.Sheet(nameMesCapital).Range(&quot;B2:F2000&quot;)]" SaveAfterEachRow="False">
+                                <ueab:ExcelForEachRowX.Body>
+                                  <ActivityAction x:TypeArguments="ue:CurrentRowQuickHandle, x:Int32">
+                                    <ActivityAction.Argument1>
+                                      <DelegateInArgument x:TypeArguments="ue:CurrentRowQuickHandle" Name="CurrentRow" />
+                                    </ActivityAction.Argument1>
+                                    <ActivityAction.Argument2>
+                                      <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentIndex" />
+                                    </ActivityAction.Argument2>
+                                    <Sequence DisplayName="Hacer" sap:VirtualizedContainerService.HintSize="540,425" sap2010:WorkflowViewState.IdRef="Sequence_31">
+                                      <Sequence.Variables>
+                                        <Variable x:TypeArguments="x:String" Name="material_excel" />
+                                      </Sequence.Variables>
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                      <ueab:ReadCellValueX Cell="[CurrentRow.ByField(&quot;Materiales solicitados&quot;)]" DisplayName="Leer valor de celda" GetFormattedText="True" sap:VirtualizedContainerService.HintSize="444,191" sap2010:WorkflowViewState.IdRef="ReadCellValueX_1">
+                                        <ueab:ReadCellValueX.SaveTo>
+                                          <OutArgument x:TypeArguments="x:String">[material_excel]</OutArgument>
+                                        </ueab:ReadCellValueX.SaveTo>
+                                      </ueab:ReadCellValueX>
+                                      <If Condition="[Not String.IsNullOrWhiteSpace(material_excel)]" sap:VirtualizedContainerService.HintSize="444,173" sap2010:WorkflowViewState.IdRef="If_1">
+                                        <If.Then>
+                                          <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="504,723" sap2010:WorkflowViewState.IdRef="Sequence_32">
+                                            <Sequence.Variables>
+                                              <Variable x:TypeArguments="x:String" Name="conciliacion" />
+                                            </Sequence.Variables>
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                            <Assign sap:VirtualizedContainerService.HintSize="470,115" sap2010:WorkflowViewState.IdRef="Assign_13">
+                                              <Assign.To>
+                                                <OutArgument x:TypeArguments="x:String">[conciliacion]</OutArgument>
+                                              </Assign.To>
+                                              <Assign.Value>
+                                                <InArgument x:TypeArguments="x:String">[UtilCustom.Utils.VerificarConciliacionMaterial(sapTableFilter,material_excel)]</InArgument>
+                                              </Assign.Value>
+                                            </Assign>
+                                            <If Condition="[Not String.IsNullOrWhiteSpace(conciliacion)]" sap:VirtualizedContainerService.HintSize="470,548" sap2010:WorkflowViewState.IdRef="If_2">
+                                              <If.Then>
+                                                <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="468,244" sap2010:WorkflowViewState.IdRef="Sequence_34">
+                                                  <sap:WorkflowViewStateService.ViewState>
+                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                    </scg:Dictionary>
+                                                  </sap:WorkflowViewStateService.ViewState>
+                                                  <ueab:WriteCellX Cell="[CurrentRow.ByField(&quot;Observación&quot;)]" DisplayName="Write Cell" sap:VirtualizedContainerService.HintSize="434,184" sap2010:WorkflowViewState.IdRef="WriteCellX_1" Value="[conciliacion]" />
+                                                </Sequence>
+                                              </If.Then>
+                                              <If.Else>
+                                                <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="468,174" sap2010:WorkflowViewState.IdRef="Sequence_35">
+                                                  <sap:WorkflowViewStateService.ViewState>
+                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                    </scg:Dictionary>
+                                                  </sap:WorkflowViewStateService.ViewState>
+                                                  <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="434,114" sap2010:WorkflowViewState.IdRef="WriteLine_3" Text="[&quot;SE ENCONTRO CONCILIACION DEL MATERIAL :&quot;+material_excel]" />
+                                                </Sequence>
+                                              </If.Else>
+                                            </If>
+                                          </Sequence>
+                                        </If.Then>
+                                        <If.Else>
+                                          <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="504,174" sap2010:WorkflowViewState.IdRef="Sequence_33">
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                            <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="470,114" sap2010:WorkflowViewState.IdRef="WriteLine_2" Text="[&quot;CAMPO MATERIAL SAOLICITADO VACIO EN EL INDEX : &quot;+ índice.ToString()]" />
+                                          </Sequence>
+                                        </If.Else>
+                                      </If>
+                                    </Sequence>
+                                  </ActivityAction>
+                                </ueab:ExcelForEachRowX.Body>
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </ueab:ExcelForEachRowX>
+                            </Sequence>
+                          </If.Then>
+                          <If.Else>
+                            <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,173" sap2010:WorkflowViewState.IdRef="Sequence_49">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="382,113" sap2010:WorkflowViewState.IdRef="WriteLine_5" Text="No se encontraron registros" />
+                            </Sequence>
+                          </If.Else>
+                        </If>
+                      </Sequence>
+                    </ActivityAction>
+                  </ueab:ExcelApplicationCard.Body>
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </ueab:ExcelApplicationCard>
+              </ActivityAction>
+            </ueab:ExcelProcessScopeX.Body>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </ueab:ExcelProcessScopeX>
+          <TryCatch DisplayName="Servicio saimas documento" sap:VirtualizedContainerService.HintSize="810,1549" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <TryCatch.Try>
+              <Sequence DisplayName="Intentar" sap:VirtualizedContainerService.HintSize="488,1126" sap2010:WorkflowViewState.IdRef="Sequence_41">
+                <Sequence.Variables>
+                  <Variable x:TypeArguments="njl:JObject" Name="jsonRequest" />
+                  <Variable x:TypeArguments="x:String" Name="response_service" />
+                  <Variable x:TypeArguments="x:Int32" Name="state_response" />
+                </Sequence.Variables>
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <ui:DeserializeJson x:TypeArguments="njl:JObject" JsonSample="{x:Null}" DisplayName="Deserialize JSON" sap:VirtualizedContainerService.HintSize="454,122" sap2010:WorkflowViewState.IdRef="DeserializeJson`1_1" JsonObject="[jsonRequest]" JsonString="[&quot;{&quot; &amp; _&#xA;&#x9;&quot;'RequerimientoGenerico': {&quot; &amp; _&#xA;    &#x9;&quot;'Solicitud': {&quot; &amp; _&#xA;      &#x9;&#x9;&quot;'Movimiento': 'Crear Registro Cerrado', &quot; &amp; _&#xA;&#x9;&#x9;&#x9;&quot;'NotificadoPor': 'Correo electrónico', &quot; &amp; _&#xA;&#x9;&#x9;&#x9;&quot;'IdExpediente': '26924631', &quot; &amp; _ &#xA;&#x9;&#x9;&#x9;&quot;'NombreCompleto': 'ALMA NELLY RIVERA GARCIA', &quot; &amp; _ &#xA;&#x9;&#x9;&#x9;&quot;'SistemaOrigen': 'BOT', &quot; &amp; _&#xA;&#x9;&#x9;&#x9;&quot;'IdSintoma': '32649', &quot; &amp; _ &#xA;&#x9;&#x9;&#x9;&quot;'ServicioAfectado': 'CONTROLES AUDITORIA', &quot; &amp; _&#xA;&#x9;&#x9;&#x9;&quot;'Titulo': 'ID 47-Control 09-Evidencias', &quot; &amp; _&#xA;&#x9;&#x9;&#x9;&quot;'Descripcion': 'REPORTE DE EJECUCION CONTROL 09', &quot; &amp; _&#xA;&#x9;&#x9;&#x9;&quot;'GrupoAsignacion': 'CONTROLES ROBOT', &quot; &amp; _ &#xA;&#x9;&#x9;&#x9;&quot;'ListaVerificacion': 'RESGUARDAR EVIDENCIA DEL CONTROL CON SU RESPECTIVA IPE.', &quot; &amp; _&#xA;&#x9;&#x9;&#x9;&quot;'Adjuntos': [&quot; &amp; _&#xA;&#x9;&#x9;&#x9;&#x9;&quot;{&quot; &amp; _&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&quot;'Nombre': '&quot;+name_doc_excel+&quot;', &quot; &amp; _&#xA;&#x9;&#x9;          &#x9;&quot;'Mime': 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', &quot; &amp; _&#xA;&#x9;&#x9;          &#x9;&quot;'Binario': '&quot; &amp; Convert.ToBase64String(System.IO.File.ReadAllBytes(Environment.CurrentDirectory+&quot;\&quot;+name_doc_excel)) &amp; &quot;'&quot; &amp; _&#xA;&#x9;&#x9;&#x9;&#x9;&quot;}&quot; &amp; _&#xA;&#x9;&#x9;&#x9;&quot;]&quot; &amp; _&#xA;&#x9;&#x9;&quot;}&quot; &amp; _&#xA;&#x9;&quot;}&quot; &amp; _&#xA;&quot;}&quot;]">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </ui:DeserializeJson>
+                <ui:HttpClient ClientCertificate="{x:Null}" ClientCertificatePassword="{x:Null}" ConsumerKey="{x:Null}" ConsumerSecret="{x:Null}" ContinueOnError="{x:Null}" FileAttachments="{x:Null}" OAuth1Token="{x:Null}" OAuth1TokenSecret="{x:Null}" OAuth2Token="{x:Null}" ResourcePath="{x:Null}" ResponseAttachment="{x:Null}" ResponseHeaders="{x:Null}" SecureClientCertificatePassword="{x:Null}" SecurePassword="{x:Null}" AcceptFormat="JSON" AuthenticationType="None" Body="[jsonRequest.ToString]" BodyFormat="application/json" DisplayName="Http client" EnableSSLVerification="True" EndPoint="https://nmalsasr01vo.intranet.telmex.com:8443/InterfazSAIMASTelmex/API" sap:VirtualizedContainerService.HintSize="454,102" sap2010:WorkflowViewState.IdRef="HttpClient_1" Method="POST" Password="[plainPassSaimas]" Result="[response_service]" StatusCode="[state_response]" TimeoutMS="12000" Username="[userSAIMAS]">
+                  <ui:HttpClient.Attachments>
+                    <scg:Dictionary x:TypeArguments="x:String, InArgument(x:String)" />
+                  </ui:HttpClient.Attachments>
+                  <ui:HttpClient.Cookies>
+                    <scg:Dictionary x:TypeArguments="x:String, InArgument(x:String)" />
+                  </ui:HttpClient.Cookies>
+                  <ui:HttpClient.Headers>
+                    <scg:Dictionary x:TypeArguments="x:String, InArgument(x:String)" />
+                  </ui:HttpClient.Headers>
+                  <ui:HttpClient.Parameters>
+                    <scg:Dictionary x:TypeArguments="x:String, InArgument(x:String)" />
+                  </ui:HttpClient.Parameters>
+                  <ui:HttpClient.UrlSegments>
+                    <scg:Dictionary x:TypeArguments="x:String, InArgument(x:String)" />
+                  </ui:HttpClient.UrlSegments>
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </ui:HttpClient>
+                <If Condition="[state_response.ToString.Equals(&quot;200&quot;)]" sap:VirtualizedContainerService.HintSize="454,842" sap2010:WorkflowViewState.IdRef="If_5">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <If.Then>
+                    <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="452,624" sap2010:WorkflowViewState.IdRef="Sequence_43">
+                      <Sequence.Variables>
+                        <Variable x:TypeArguments="njl:JObject" Name="jsonResponse" />
+                      </Sequence.Variables>
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <ui:DeserializeJson x:TypeArguments="njl:JObject" JsonSample="{x:Null}" DisplayName="Deserialize JSON" sap:VirtualizedContainerService.HintSize="418,122" sap2010:WorkflowViewState.IdRef="DeserializeJson`1_2" JsonObject="[jsonResponse]" JsonString="[response_service]">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </ui:DeserializeJson>
+                      <If Condition="[jsonResponse(&quot;CodigoDeRespuesta&quot;).ToString.Equals(&quot;10000&quot;)]" sap:VirtualizedContainerService.HintSize="418,442" sap2010:WorkflowViewState.IdRef="If_6">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <If.Then>
+                          <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="416,224" sap2010:WorkflowViewState.IdRef="Sequence_46">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="382,164" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info" Message="[&quot;Id generado :&quot;+jsonResponse(&quot;IdGenerado&quot;).ToString]">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                            </ui:LogMessage>
+                          </Sequence>
+                        </If.Then>
+                        <If.Else>
+                          <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,89" sap2010:WorkflowViewState.IdRef="Sequence_47">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                          </Sequence>
+                        </If.Else>
+                      </If>
+                    </Sequence>
+                  </If.Then>
+                  <If.Else>
+                    <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="452,89" sap2010:WorkflowViewState.IdRef="Sequence_44">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                    </Sequence>
+                  </If.Else>
+                </If>
+              </Sequence>
+            </TryCatch.Try>
+            <TryCatch.Catches>
+              <Catch x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="Catch`1_1">
+                <ActivityAction x:TypeArguments="s:Exception">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="488,224" sap2010:WorkflowViewState.IdRef="Sequence_45">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="454,164" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Error" Message="[&quot;Error en el servicio saimas : &quot;+exception.Message]">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                    </ui:LogMessage>
+                  </Sequence>
+                </ActivityAction>
+              </Catch>
+            </TryCatch.Catches>
+            <TryCatch.Finally>
+              <Sequence DisplayName="Finalmente" sap:VirtualizedContainerService.HintSize="488,25" sap2010:WorkflowViewState.IdRef="Sequence_42">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+              </Sequence>
+            </TryCatch.Finally>
+          </TryCatch>
+          <ui:DeleteFileX DisplayName="Delete File" sap:VirtualizedContainerService.HintSize="810,103" sap2010:WorkflowViewState.IdRef="DeleteFileX_2" Path="[Environment.CurrentDirectory+&quot;\&quot;+name_doc_excel]" />
+        </Sequence>
+      </If.Then>
+      <If.Else>
+        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,224" sap2010:WorkflowViewState.IdRef="Sequence_39">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="382,164" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;No existe archivo correspondiente al mes &quot; + nameMes + &quot;en el servidor FTP para ser procesado.&quot;]" />
+        </Sequence>
+      </If.Else>
+    </If>
+    <ui:SendOutlookMail Bcc="{x:Null}" Cc="{x:Null}" ContinueOnError="{x:Null}" MailMessage="{x:Null}" ReplyTo="{x:Null}" TimeoutMS="{x:Null}" UseRichTextEditor="{x:Null}" Account="ROBOT@telmex.com" Body="La ejecución del control 9S finalizó con éxito" ConnectionMode="LegacyConfiguration" DisplayName="Correo Implantación" sap:VirtualizedContainerService.HintSize="542,215" sap2010:WorkflowViewState.IdRef="SendOutlookMail_1" Importance="Normal" IsBodyHtml="False" IsDraft="False" Sensitivity="Normal" Subject="ID-47 Control 9S - Ejecución terminada con éxito" To="IMPLANTA@telmex.com" UseISConnection="False">
+      <ui:SendOutlookMail.ConnectionDetailsBackupSlot>
+        <usau:BackupSlot x:TypeArguments="umae:ConnectionDetails" StoredValue="{x:Null}">
+          <usau:BackupSlot.BackupValues>
+            <scg:Dictionary x:TypeArguments="umae:ConnectionDetails, scg:List(x:Object)" />
+          </usau:BackupSlot.BackupValues>
+        </usau:BackupSlot>
+      </ui:SendOutlookMail.ConnectionDetailsBackupSlot>
+      <ui:SendOutlookMail.Files>
+        <scg:List x:TypeArguments="InArgument(x:String)" Capacity="0" />
+      </ui:SendOutlookMail.Files>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:SendOutlookMail>
+  </Sequence>
+</Activity>

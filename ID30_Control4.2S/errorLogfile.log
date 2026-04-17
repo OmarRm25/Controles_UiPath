@@ -1,0 +1,12 @@
+[2025-06-07 02:15:31.523829  ac20][ERROR ] no such column: unused1:
+SELECT unused1 FROM "user";
+[2025-06-07 02:15:31.530832  ac20][ERROR ] no such column: softkeyboardSet:
+SELECT softkeyboardSet FROM profile;
+[2025-06-07 02:15:32.445620  ac20][ERROR ] no such column: password:
+SELECT password FROM cert;
+[2025-07-28 18:08:35.256141  142c][ERROR ] no such column: unused1:
+SELECT unused1 FROM "user";
+[2025-07-28 18:08:35.273166  142c][ERROR ] no such column: softkeyboardSet:
+SELECT softkeyboardSet FROM profile;
+[2025-07-28 18:08:36.600551  142c][ERROR ] no such column: password:
+SELECT password FROM cert;

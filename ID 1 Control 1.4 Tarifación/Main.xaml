@@ -1,0 +1,1141 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:njl="clr-namespace:Newtonsoft.Json.Linq;assembly=Newtonsoft.Json" xmlns:p="http://schemas.uipath.com/workflow/activities/cv" xmlns:p1="http://schemas.uipath.com/workflow/activities/ocr" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ss="clr-namespace:System.Security;assembly=System.Private.CoreLib" xmlns:uc="clr-namespace:UiPath.CV;assembly=UiPath.CV" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:umae="clr-namespace:UiPath.Mail.Activities.Enums;assembly=UiPath.Mail.Activities" xmlns:usau="clr-namespace:UiPath.Shared.Activities.Utils;assembly=UiPath.Mail.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.Terminal</x:String>
+      <x:String>UiPath.Terminal.Service</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.Terminal.Activities</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>UiPath.Terminal.Enums</x:String>
+      <x:String>UiPath.Terminal.Advanced.Activities</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Mail.Models</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Models</x:String>
+      <x:String>UiPath.Shared.Services.Graph.Mail.Models</x:String>
+      <x:String>UiPath.Shared.Activities.Utils</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Mail.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Mail</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Mail.Filters</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Mail.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Filters</x:String>
+      <x:String>UiPath.Shared.Activities.ConnectionService.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities</x:String>
+      <x:String>UiPath.Shared.Activities.Business</x:String>
+      <x:String>UiPath.Mail.Activities.Business</x:String>
+      <x:String>UiPath.Mail</x:String>
+      <x:String>UiPath.Mail.Activities</x:String>
+      <x:String>UiPath.Mail.Activities.Utils</x:String>
+      <x:String>UiPath.Mail.Activities.Business.HtmlEditor</x:String>
+      <x:String>UiPath.CV</x:String>
+      <x:String>UiPath.CV.Activities</x:String>
+      <x:String>UiPath.CV.Activities.Interfaces</x:String>
+      <x:String>Newtonsoft.Json.Linq</x:String>
+      <x:String>Newtonsoft.Json</x:String>
+      <x:String>System.Dynamic</x:String>
+      <x:String>System.Collections.Specialized</x:String>
+      <x:String>UiPath.Web</x:String>
+      <x:String>UiPath.Web.Activities</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+      <x:String>System.Net</x:String>
+      <x:String>UiPath.Mail.Activities.Enums</x:String>
+      <x:String>UiPath.Mail.Outlook.Activities</x:String>
+      <x:String>UiPath.Vision.OCR</x:String>
+      <x:String>UiPath.OCR.Contracts</x:String>
+      <x:String>UiPath.OCR.Activities</x:String>
+      <x:String>UiPath.OCR.Contracts.Activities</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.Terminal.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Terminal</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>UiPath.Terminal.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.MetadataLoadContext</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Parallel</AssemblyReference>
+      <AssemblyReference>System.Collections.Immutable</AssemblyReference>
+      <AssemblyReference>System.Linq.Queryable</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>UiPath.CV</AssemblyReference>
+      <AssemblyReference>UiPath.CV.Activities</AssemblyReference>
+      <AssemblyReference>Newtonsoft.Json</AssemblyReference>
+      <AssemblyReference>System.Collections.Specialized</AssemblyReference>
+      <AssemblyReference>UiPath.Web</AssemblyReference>
+      <AssemblyReference>UiPath.Web.Activities</AssemblyReference>
+      <AssemblyReference>System.Net.Primitives</AssemblyReference>
+      <AssemblyReference>System.Net.HttpListener</AssemblyReference>
+      <AssemblyReference>System.Net.WebProxy</AssemblyReference>
+      <AssemblyReference>System.Net.NameResolution</AssemblyReference>
+      <AssemblyReference>System.Net.WebClient</AssemblyReference>
+      <AssemblyReference>System.Net.Requests</AssemblyReference>
+      <AssemblyReference>System.Net.ServicePoint</AssemblyReference>
+      <AssemblyReference>System.Net.WebHeaderCollection</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Core</AssemblyReference>
+      <AssemblyReference>UiPath.Vision.Core</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Contracts</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1662,5122" sap2010:WorkflowViewState.IdRef="Sequence_17">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Name="totalDif" />
+      <Variable x:TypeArguments="x:String" Name="userRMOT" />
+      <Variable x:TypeArguments="ss:SecureString" Name="passRMOT" />
+      <Variable x:TypeArguments="x:String" Name="userSAIMAS" />
+      <Variable x:TypeArguments="ss:SecureString" Name="passSAIMAS" />
+      <Variable x:TypeArguments="x:String" Name="plainPassSAIMAS" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Sequence DisplayName="Credenciales Orquestador" sap:VirtualizedContainerService.HintSize="1662,57" sap2010:WorkflowViewState.IdRef="Sequence_43">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <ui:GetRobotCredential TimeoutMS="{x:Null}" AssetName="RMOT ID 1 ID 30" CacheStrategy="None" DisplayName="Credenciales RMOT" sap:VirtualizedContainerService.HintSize="434,176" sap2010:WorkflowViewState.IdRef="GetRobotCredential_1" Password="[passRMOT]" Username="[userRMOT]" />
+      <ui:GetRobotCredential TimeoutMS="{x:Null}" AssetName="SAIMAS WS" CacheStrategy="None" DisplayName="Get Credential" sap:VirtualizedContainerService.HintSize="434,176" sap2010:WorkflowViewState.IdRef="GetRobotCredential_2" Password="[passSAIMAS]" Username="[userSAIMAS]" />
+      <Assign sap:VirtualizedContainerService.HintSize="434,106" sap2010:WorkflowViewState.IdRef="Assign_2">
+        <Assign.To>
+          <OutArgument x:TypeArguments="x:String">[plainPassSAIMAS]</OutArgument>
+        </Assign.To>
+        <Assign.Value>
+          <InArgument x:TypeArguments="x:String">[New System.Net.NetworkCredential("", passSAIMAS).Password]</InArgument>
+        </Assign.Value>
+      </Assign>
+    </Sequence>
+    <Sequence DisplayName="RMOT" sap:VirtualizedContainerService.HintSize="1662,5085" sap2010:WorkflowViewState.IdRef="Sequence_2">
+      <Sequence.Variables>
+        <Variable x:TypeArguments="x:String" Name="nombreArchivo" />
+      </Sequence.Variables>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="PuTTY Configuration" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="1628,57" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" ScopeGuid="3dd1d02a-17ad-4622-a282-26bb46489f45" Version="V2">
+        <uix:NApplicationCard.Body>
+          <ActivityAction x:TypeArguments="x:Object">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="Hacer" sap:VirtualizedContainerService.HintSize="450,570" sap2010:WorkflowViewState.IdRef="Sequence_5">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Host &amp;Name (or IP addre…'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,288" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="3dd1d02a-17ad-4622-a282-26bb46489f45" Text="10.94.232.22" Version="V4">
+                <uix:NTypeInto.Target>
+                  <uix:TargetAnchorable CVScreenId="7cc5dced-e18c-46ce-9531-5de3d5da4b06" ContentHash="NXDZGRQOQ0iKmpocPq8Fbg" CvElementArea="174, 110, 197, 21" CvType="InputBox" DesignTimeRectangle="173, 111, 198, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FullSelectorArgument="&lt;wnd cls='Edit' /&gt;" FuzzySelectorArgument="&lt;wnd cls='Edit' /&gt;" Guid="0d7af2dd-a637-4844-933c-3d31ea3505df" InformativeScreenshot="13364d91646372ba1e60b5da0086946e.png" IsResponsive="True" Reference="4gAtspiA6EGEH9mSaUhIyg/tFovSlnpOUCGLYBAhQnVcQ" ScopeSelectorArgument="&lt;wnd app='putty.exe' cls='PuTTYConfigBox' title='PuTTY Configuration' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V5" Visibility="Interactive">
+                    <uix:TargetAnchorable.Anchors>
+                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                        <uix:Target CVScreenId="7cc5dced-e18c-46ce-9531-5de3d5da4b06" CvTextArea="172, 96, 125, 13" CvTextArgument="Host Name (or IP address)" CvType="Text" DesignTimeRectangle="173, 96, 198, 13" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Host Name (or IP address)' cls='Static' title='Host &amp;amp;Name (or IP address)' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Host Name (or IP address)' cls='Static' title='Host &amp;amp;Name (or IP address)' check:text='Host &amp;amp;Name (or IP address)' /&gt;" Guid="567ca155-0f34-446d-9f96-d6d93e5e9d75" SearchSteps="Selector, FuzzySelector, CV" />
+                      </scg:List>
+                    </uix:TargetAnchorable.Anchors>
+                  </uix:TargetAnchorable>
+                </uix:NTypeInto.Target>
+                <uix:NTypeInto.VerifyOptions>
+                  <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                    <uix:VerifyExecutionTypeIntoOptions.Retry>
+                      <InArgument x:TypeArguments="x:Boolean" />
+                    </uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                      <InArgument x:TypeArguments="x:Double" />
+                    </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                  </uix:VerifyExecutionTypeIntoOptions>
+                </uix:NTypeInto.VerifyOptions>
+              </uix:NTypeInto>
+              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click '&amp;Open'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,220" sap2010:WorkflowViewState.IdRef="NClick_1" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="3dd1d02a-17ad-4622-a282-26bb46489f45" Version="V4">
+                <uix:NClick.Target>
+                  <uix:TargetAnchorable CVScreenId="7cc5dced-e18c-46ce-9531-5de3d5da4b06" ContentHash="TenmvuXib0O3djo4_NIXuQ" CvElementArea="279, 414, 82, 22" CvTextArea="304, 418, 28, 13" CvTextArgument="Open" CvType="Button" DesignTimeRectangle="278, 413, 83, 23" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;wnd aaname='Open' cls='Button' title='&amp;amp;Open' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Open' cls='Button' title='&amp;amp;Open' check:text='&amp;amp;Open' /&gt;" Guid="4e0a72cc-825e-4bba-86f9-dbf3018e5a5d" InformativeScreenshot="a072450a1f3591872f36655a31e0e4e6.png" Reference="4gAtspiA6EGEH9mSaUhIyg/I_zmyUwWgkaYqJIdmXBjZw" ScopeSelectorArgument="&lt;wnd app='putty.exe' cls='PuTTYConfigBox' title='PuTTY Configuration' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V5" Visibility="Interactive">
+                    <uix:TargetAnchorable.Anchors>
+                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                        <uix:Target CVScreenId="7cc5dced-e18c-46ce-9531-5de3d5da4b06" CvElementArea="366, 413, 83, 23" CvTextArea="388, 418, 35, 12" CvTextArgument="Cancel" CvType="Button" DesignTimeRectangle="365, 413, 84, 23" ElementType="Button" FullSelectorArgument="&lt;wnd aaname='Cancel' cls='Button' title='&amp;amp;Cancel' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Cancel' cls='Button' title='&amp;amp;Cancel' check:text='&amp;amp;Cancel' /&gt;" Guid="50e5d9b5-23d6-4718-8b82-33438404006a" SearchSteps="Selector, FuzzySelector, CV" />
+                      </scg:List>
+                    </uix:TargetAnchorable.Anchors>
+                  </uix:TargetAnchorable>
+                </uix:NClick.Target>
+                <uix:NClick.VerifyOptions>
+                  <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                    <uix:VerifyExecutionOptions.Retry>
+                      <InArgument x:TypeArguments="x:Boolean" />
+                    </uix:VerifyExecutionOptions.Retry>
+                    <uix:VerifyExecutionOptions.Timeout>
+                      <InArgument x:TypeArguments="x:Double" />
+                    </uix:VerifyExecutionOptions.Timeout>
+                  </uix:VerifyExecutionOptions>
+                </uix:NClick.VerifyOptions>
+              </uix:NClick>
+            </Sequence>
+          </ActivityAction>
+        </uix:NApplicationCard.Body>
+        <uix:NApplicationCard.TargetApp>
+          <uix:TargetApp Area="455, 164, 456, 439" ContentHash="wPX7lS054EiHy1VbjcxVGw" FilePath="C:\Users\uirobot\Desktop\putty.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGgSURBVFhHrZULjoMwDEQ5OkfjZtQTd8Bx7dQJjDQb4u+TaLvbCzonXVal4TyOo+x938sQ53mq8fy1l+Rr4vIpgH1XOxCrNnzbMHTsFQDoH4QBwJm7ChAlFwFYq/cKwLUIzxpq6gBcXu5Y4AFsncamAO7m3+UmB8ldIheA5u4axNTlVxAttEaNljZJTKINwNcgfnsKYAJC7hJpp80h1rsKAF0Q3lhAo462sUwBAB2qJbnYPnsI+8wFI6MOMBDv4lS2QBpiiBnb5RUArxTC3u9YrPIH0puDRxCsxZLMXD4CCBsRpzMI1prhpqf2P0GG/RfqMgguGBl1WBYJ8yWJosx2WQxRcCoZQgCc3vLHLRpALEkGyIgQADk1nu27fhNCmqX9B6Ab2mL+A/UWhDRioQWwwxiLf17fgJAmLOgB1Lyrk6/UYwjsl2ILEHvwnX4Egf0lRa/ga2gJohXYwRWzB+Idw3DOQLQhOGdtlzsAqASB/kcKXodVB4G7hm9dQ1bN5QkA1ABw6rVXCcAMv4wYc4PlVJrrhqwac3TcmjjgiRe0bR+HzVb/8ToD/wAAAABJRU5ErkJggg==" sap2010:WorkflowViewState.IdRef="TargetApp_1" InformativeScreenshot="15934f3c7b5aa8f9eb8120c3842453f6.png" Selector="&lt;wnd app='putty.exe' cls='PuTTYConfigBox' title='PuTTY Configuration' /&gt;" Version="V2" />
+        </uix:NApplicationCard.TargetApp>
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </uix:NApplicationCard>
+      <uix:NCheckState DisplayName="Comprobar el estado de la aplicación '10.94.232.22 - PuTTY'" sap:VirtualizedContainerService.HintSize="1628,4968" sap2010:WorkflowViewState.IdRef="NCheckState_2" Version="V4">
+        <uix:NCheckState.IfExists>
+          <Sequence DisplayName="Abre Conexión" sap:VirtualizedContainerService.HintSize="1124,4726" sap2010:WorkflowViewState.IdRef="Sequence_8">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NApplicationCard AttachMode="ByInstance" DisplayName="10.94.232.22 - PuTTY" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="1090,4664" sap2010:WorkflowViewState.IdRef="NApplicationCard_3" ScopeGuid="40e6cd6c-aae8-4fee-97ff-e4988ee792ea" Version="V2">
+              <uix:NApplicationCard.Body>
+                <ActivityAction x:TypeArguments="x:Object">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Hacer" sap:VirtualizedContainerService.HintSize="1056,4330" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                    <Sequence.Variables>
+                      <Variable x:TypeArguments="x:String" Name="shellStatus" />
+                      <Variable x:TypeArguments="x:Boolean" Name="existeOK" />
+                    </Sequence.Variables>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="None" DisplayName="Type Into '10.94.232.22 - PuTTY(1)'" EmptyFieldMode="None" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="1022,251" sap2010:WorkflowViewState.IdRef="NTypeInto_3" ScopeIdentifier="40e6cd6c-aae8-4fee-97ff-e4988ee792ea" Text="[userRMOT + &quot;[k(Enter)]&quot;]" Version="V4">
+                      <uix:NTypeInto.Target>
+                        <uix:TargetAnchorable ContentHash="Ic99Ov0UKU-ETBw9X5opPQ" DesignTimeRectangle="8, 31, 642, 386" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;ctrl name='10.94.232.22 - PuTTY' role='client' /&gt;" FuzzySelectorArgument="&lt;ctrl name='10.94.232.22 - PuTTY' role='client' automationid='' check:text='10.94.232.22 - PuTTY' /&gt;" Guid="50abfb5d-a302-44df-b1ba-7a35afc169c7" InformativeScreenshot="91738957f19ccbcbda7fa9b1df3adc42.png" Reference="4gAtspiA6EGEH9mSaUhIyg/477EI1-khkqBzpVIoN8tTQ" ScopeSelectorArgument="&lt;wnd app='putty.exe' cls='PuTTY' title='10.94.232.22 - PuTTY' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V5" Visibility="Interactive">
+                          <uix:TargetAnchorable.Anchors>
+                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                              <uix:Target CVScreenId="cd5d93f2-30db-49bc-abe5-916dc60ab350" CvElementArea="635, 6, 19, 18" CvType="CloseButton" DesignTimeRectangle="621, 1, 47, 30" ElementType="Button" FullSelectorArgument="&lt;ctrl name='Close' role='push button' /&gt;" FuzzySelectorArgument="&lt;ctrl name='Close' role='push button' automationid='' check:text='Close' /&gt;" Guid="e8177df1-4661-4a4a-884f-4389ba099672" SearchSteps="Selector, FuzzySelector, CV" />
+                            </scg:List>
+                          </uix:TargetAnchorable.Anchors>
+                        </uix:TargetAnchorable>
+                      </uix:NTypeInto.Target>
+                    </uix:NTypeInto>
+                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="None" DisplayName="Type Into '10.94.232.22 - PuTTY(1)'" EmptyFieldMode="None" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="1022,251" sap2010:WorkflowViewState.IdRef="NTypeInto_4" ScopeIdentifier="40e6cd6c-aae8-4fee-97ff-e4988ee792ea" SecureText="[passRMOT]" Version="V4">
+                      <uix:NTypeInto.Target>
+                        <uix:TargetAnchorable ContentHash="Ic99Ov0UKU-ETBw9X5opPQ" DesignTimeRectangle="8, 31, 642, 386" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;ctrl name='10.94.232.22 - PuTTY' role='client' /&gt;" FuzzySelectorArgument="&lt;ctrl name='10.94.232.22 - PuTTY' role='client' automationid='' check:text='10.94.232.22 - PuTTY' /&gt;" Guid="50abfb5d-a302-44df-b1ba-7a35afc169c7" InformativeScreenshot="91738957f19ccbcbda7fa9b1df3adc42.png" Reference="4gAtspiA6EGEH9mSaUhIyg/477EI1-khkqBzpVIoN8tTQ" ScopeSelectorArgument="&lt;wnd app='putty.exe' cls='PuTTY' title='10.94.232.22 - PuTTY' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V5" Visibility="Interactive">
+                          <uix:TargetAnchorable.Anchors>
+                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                              <uix:Target CVScreenId="cd5d93f2-30db-49bc-abe5-916dc60ab350" CvElementArea="635, 6, 19, 18" CvType="CloseButton" DesignTimeRectangle="621, 1, 47, 30" ElementType="Button" FullSelectorArgument="&lt;ctrl name='Close' role='push button' /&gt;" FuzzySelectorArgument="&lt;ctrl name='Close' role='push button' automationid='' check:text='Close' /&gt;" Guid="e8177df1-4661-4a4a-884f-4389ba099672" SearchSteps="Selector, FuzzySelector, CV" />
+                            </scg:List>
+                          </uix:TargetAnchorable.Anchors>
+                        </uix:TargetAnchorable>
+                      </uix:NTypeInto.Target>
+                    </uix:NTypeInto>
+                    <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="1022,249" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_1" Shortcuts="[d(hk)][k(enter)][u(hk)]" Version="V4">
+                      <uix:NKeyboardShortcuts.VerifyOptions>
+                        <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                          <uix:VerifyExecutionOptions.Retry>
+                            <InArgument x:TypeArguments="x:Boolean" />
+                          </uix:VerifyExecutionOptions.Retry>
+                          <uix:VerifyExecutionOptions.Timeout>
+                            <InArgument x:TypeArguments="x:Double" />
+                          </uix:VerifyExecutionOptions.Timeout>
+                        </uix:VerifyExecutionOptions>
+                      </uix:NKeyboardShortcuts.VerifyOptions>
+                    </uix:NKeyboardShortcuts>
+                    <Delay Duration="00:01:10" sap:VirtualizedContainerService.HintSize="1022,123" sap2010:WorkflowViewState.IdRef="Delay_1" />
+                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="None" DisplayName="Type Into '10.94.232.22 - PuTTY(4)'" EmptyFieldMode="None" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="1022,251" sap2010:WorkflowViewState.IdRef="NTypeInto_5" ScopeIdentifier="40e6cd6c-aae8-4fee-97ff-e4988ee792ea" Text="[&quot;cd ../../&quot; + &quot;[k(Enter)]&quot;]" Version="V4">
+                      <uix:NTypeInto.Target>
+                        <uix:TargetAnchorable ContentHash="3UjLNUoJhUuDivvRVEFoRw" DesignTimeRectangle="8, 31, 642, 386" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;ctrl name='10.94.232.22 - PuTTY' role='client' /&gt;" FuzzySelectorArgument="&lt;ctrl name='10.94.232.22 - PuTTY' role='client' automationid='' check:text='10.94.232.22 - PuTTY' /&gt;" Guid="0edd5a6b-2936-4a4f-bdb0-72595c4bfac3" InformativeScreenshot="0e1b271f84d4ceef5b987f6eede855f5.png" Reference="4gAtspiA6EGEH9mSaUhIyg/HiZu8Nhxu0u7OTfJUQuf2Q" ScopeSelectorArgument="&lt;wnd app='putty.exe' cls='PuTTY' title='10.94.232.22 - PuTTY' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V5" Visibility="Interactive">
+                          <uix:TargetAnchorable.Anchors>
+                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                              <uix:Target CVScreenId="63c79dcc-5b7e-4a11-8c6c-ec8ccb952e46" CvElementArea="635, 6, 18, 17" CvType="CloseButton" DesignTimeRectangle="621, 1, 47, 30" ElementType="Button" FullSelectorArgument="&lt;ctrl name='Close' role='push button' /&gt;" FuzzySelectorArgument="&lt;ctrl name='Close' role='push button' automationid='' check:text='Close' /&gt;" Guid="2d8e7332-125c-4fae-9325-142749cbae96" SearchSteps="Selector, FuzzySelector, CV" />
+                            </scg:List>
+                          </uix:TargetAnchorable.Anchors>
+                        </uix:TargetAnchorable>
+                      </uix:NTypeInto.Target>
+                    </uix:NTypeInto>
+                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="None" DisplayName="Type Into '10.94.232.22 - PuTTY(4)'" EmptyFieldMode="None" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="1022,251" sap2010:WorkflowViewState.IdRef="NTypeInto_7" ScopeIdentifier="40e6cd6c-aae8-4fee-97ff-e4988ee792ea" Text="[&quot;cd opt/MYRTEST_mnt10&quot; + &quot;[k(Enter)]&quot;]" Version="V4">
+                      <uix:NTypeInto.Target>
+                        <uix:TargetAnchorable ContentHash="3UjLNUoJhUuDivvRVEFoRw" DesignTimeRectangle="8, 31, 642, 386" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;ctrl name='10.94.232.22 - PuTTY' role='client' /&gt;" FuzzySelectorArgument="&lt;ctrl name='10.94.232.22 - PuTTY' role='client' automationid='' check:text='10.94.232.22 - PuTTY' /&gt;" Guid="0edd5a6b-2936-4a4f-bdb0-72595c4bfac3" InformativeScreenshot="0e1b271f84d4ceef5b987f6eede855f5.png" Reference="4gAtspiA6EGEH9mSaUhIyg/HiZu8Nhxu0u7OTfJUQuf2Q" ScopeSelectorArgument="&lt;wnd app='putty.exe' cls='PuTTY' title='10.94.232.22 - PuTTY' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V5" Visibility="Interactive">
+                          <uix:TargetAnchorable.Anchors>
+                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                              <uix:Target CVScreenId="63c79dcc-5b7e-4a11-8c6c-ec8ccb952e46" CvElementArea="635, 6, 18, 17" CvType="CloseButton" DesignTimeRectangle="621, 1, 47, 30" ElementType="Button" FullSelectorArgument="&lt;ctrl name='Close' role='push button' /&gt;" FuzzySelectorArgument="&lt;ctrl name='Close' role='push button' automationid='' check:text='Close' /&gt;" Guid="2d8e7332-125c-4fae-9325-142749cbae96" SearchSteps="Selector, FuzzySelector, CV" />
+                            </scg:List>
+                          </uix:TargetAnchorable.Anchors>
+                        </uix:TargetAnchorable>
+                      </uix:NTypeInto.Target>
+                    </uix:NTypeInto>
+                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="None" DisplayName="Type Into '10.94.232.22 - PuTTY(4)'" EmptyFieldMode="None" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="1022,251" sap2010:WorkflowViewState.IdRef="NTypeInto_8" ScopeIdentifier="40e6cd6c-aae8-4fee-97ff-e4988ee792ea" Text="[&quot;cd cifprod&quot; + &quot;[k(Enter)]&quot;]" Version="V4">
+                      <uix:NTypeInto.Target>
+                        <uix:TargetAnchorable ContentHash="3UjLNUoJhUuDivvRVEFoRw" DesignTimeRectangle="8, 31, 642, 386" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;ctrl name='10.94.232.22 - PuTTY' role='client' /&gt;" FuzzySelectorArgument="&lt;ctrl name='10.94.232.22 - PuTTY' role='client' automationid='' check:text='10.94.232.22 - PuTTY' /&gt;" Guid="0edd5a6b-2936-4a4f-bdb0-72595c4bfac3" InformativeScreenshot="0e1b271f84d4ceef5b987f6eede855f5.png" Reference="4gAtspiA6EGEH9mSaUhIyg/HiZu8Nhxu0u7OTfJUQuf2Q" ScopeSelectorArgument="&lt;wnd app='putty.exe' cls='PuTTY' title='10.94.232.22 - PuTTY' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V5" Visibility="Interactive">
+                          <uix:TargetAnchorable.Anchors>
+                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                              <uix:Target CVScreenId="63c79dcc-5b7e-4a11-8c6c-ec8ccb952e46" CvElementArea="635, 6, 18, 17" CvType="CloseButton" DesignTimeRectangle="621, 1, 47, 30" ElementType="Button" FullSelectorArgument="&lt;ctrl name='Close' role='push button' /&gt;" FuzzySelectorArgument="&lt;ctrl name='Close' role='push button' automationid='' check:text='Close' /&gt;" Guid="2d8e7332-125c-4fae-9325-142749cbae96" SearchSteps="Selector, FuzzySelector, CV" />
+                            </scg:List>
+                          </uix:TargetAnchorable.Anchors>
+                        </uix:TargetAnchorable>
+                      </uix:NTypeInto.Target>
+                    </uix:NTypeInto>
+                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="None" DisplayName="Type Into '10.94.232.22 - PuTTY(4)'" EmptyFieldMode="None" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="1022,251" sap2010:WorkflowViewState.IdRef="NTypeInto_9" ScopeIdentifier="40e6cd6c-aae8-4fee-97ff-e4988ee792ea" Text="[&quot;cd COMANDOS/SH&quot; + &quot;[k(Enter)]&quot;]" Version="V4">
+                      <uix:NTypeInto.Target>
+                        <uix:TargetAnchorable ContentHash="3UjLNUoJhUuDivvRVEFoRw" DesignTimeRectangle="8, 31, 642, 386" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;ctrl name='10.94.232.22 - PuTTY' role='client' /&gt;" FuzzySelectorArgument="&lt;ctrl name='10.94.232.22 - PuTTY' role='client' automationid='' check:text='10.94.232.22 - PuTTY' /&gt;" Guid="0edd5a6b-2936-4a4f-bdb0-72595c4bfac3" InformativeScreenshot="0e1b271f84d4ceef5b987f6eede855f5.png" Reference="4gAtspiA6EGEH9mSaUhIyg/HiZu8Nhxu0u7OTfJUQuf2Q" ScopeSelectorArgument="&lt;wnd app='putty.exe' cls='PuTTY' title='10.94.232.22 - PuTTY' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V5" Visibility="Interactive">
+                          <uix:TargetAnchorable.Anchors>
+                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                              <uix:Target CVScreenId="63c79dcc-5b7e-4a11-8c6c-ec8ccb952e46" CvElementArea="635, 6, 18, 17" CvType="CloseButton" DesignTimeRectangle="621, 1, 47, 30" ElementType="Button" FullSelectorArgument="&lt;ctrl name='Close' role='push button' /&gt;" FuzzySelectorArgument="&lt;ctrl name='Close' role='push button' automationid='' check:text='Close' /&gt;" Guid="2d8e7332-125c-4fae-9325-142749cbae96" SearchSteps="Selector, FuzzySelector, CV" />
+                            </scg:List>
+                          </uix:TargetAnchorable.Anchors>
+                        </uix:TargetAnchorable>
+                      </uix:NTypeInto.Target>
+                    </uix:NTypeInto>
+                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="None" DisplayName="Type Into '10.94.232.22 - PuTTY(4)'" EmptyFieldMode="None" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="1022,251" sap2010:WorkflowViewState.IdRef="NTypeInto_10" ScopeIdentifier="40e6cd6c-aae8-4fee-97ff-e4988ee792ea" Text="[&quot;cat comp_gvsac_&quot;+ DateTime.Now.toString(&quot;MMMyy&quot;) +&quot;.csv&quot; + &quot;[k(Enter)]&quot;]" Version="V4">
+                      <uix:NTypeInto.Target>
+                        <uix:TargetAnchorable ContentHash="3UjLNUoJhUuDivvRVEFoRw" DesignTimeRectangle="8, 31, 642, 386" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;ctrl name='10.94.232.22 - PuTTY' role='client' /&gt;" FuzzySelectorArgument="&lt;ctrl name='10.94.232.22 - PuTTY' role='client' automationid='' check:text='10.94.232.22 - PuTTY' /&gt;" Guid="0edd5a6b-2936-4a4f-bdb0-72595c4bfac3" InformativeScreenshot="0e1b271f84d4ceef5b987f6eede855f5.png" Reference="4gAtspiA6EGEH9mSaUhIyg/HiZu8Nhxu0u7OTfJUQuf2Q" ScopeSelectorArgument="&lt;wnd app='putty.exe' cls='PuTTY' title='10.94.232.22 - PuTTY' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V5" Visibility="Interactive">
+                          <uix:TargetAnchorable.Anchors>
+                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                              <uix:Target CVScreenId="63c79dcc-5b7e-4a11-8c6c-ec8ccb952e46" CvElementArea="635, 6, 18, 17" CvType="CloseButton" DesignTimeRectangle="621, 1, 47, 30" ElementType="Button" FullSelectorArgument="&lt;ctrl name='Close' role='push button' /&gt;" FuzzySelectorArgument="&lt;ctrl name='Close' role='push button' automationid='' check:text='Close' /&gt;" Guid="2d8e7332-125c-4fae-9325-142749cbae96" SearchSteps="Selector, FuzzySelector, CV" />
+                            </scg:List>
+                          </uix:TargetAnchorable.Anchors>
+                        </uix:TargetAnchorable>
+                      </uix:NTypeInto.Target>
+                    </uix:NTypeInto>
+                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="None" DisplayName="Type Into '10.94.232.22 - PuTTY(4)'" EmptyFieldMode="None" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="1022,251" sap2010:WorkflowViewState.IdRef="NTypeInto_11" ScopeIdentifier="40e6cd6c-aae8-4fee-97ff-e4988ee792ea" Text="[&quot;compgv_bitdv2e.sh &quot; + DateTime.Now.AddDays(-1).toString(&quot;dd/MM/yyyy&quot;)  + &quot;[k(Enter)]&quot;]" Version="V4">
+                      <uix:NTypeInto.Target>
+                        <uix:TargetAnchorable ContentHash="3UjLNUoJhUuDivvRVEFoRw" DesignTimeRectangle="8, 31, 642, 386" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;ctrl name='10.94.232.22 - PuTTY' role='client' /&gt;" FuzzySelectorArgument="&lt;ctrl name='10.94.232.22 - PuTTY' role='client' automationid='' check:text='10.94.232.22 - PuTTY' /&gt;" Guid="0edd5a6b-2936-4a4f-bdb0-72595c4bfac3" InformativeScreenshot="0e1b271f84d4ceef5b987f6eede855f5.png" Reference="4gAtspiA6EGEH9mSaUhIyg/HiZu8Nhxu0u7OTfJUQuf2Q" ScopeSelectorArgument="&lt;wnd app='putty.exe' cls='PuTTY' title='10.94.232.22 - PuTTY' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V5" Visibility="Interactive">
+                          <uix:TargetAnchorable.Anchors>
+                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                              <uix:Target CVScreenId="63c79dcc-5b7e-4a11-8c6c-ec8ccb952e46" CvElementArea="635, 6, 18, 17" CvType="CloseButton" DesignTimeRectangle="621, 1, 47, 30" ElementType="Button" FullSelectorArgument="&lt;ctrl name='Close' role='push button' /&gt;" FuzzySelectorArgument="&lt;ctrl name='Close' role='push button' automationid='' check:text='Close' /&gt;" Guid="2d8e7332-125c-4fae-9325-142749cbae96" SearchSteps="Selector, FuzzySelector, CV" />
+                            </scg:List>
+                          </uix:TargetAnchorable.Anchors>
+                        </uix:TargetAnchorable>
+                      </uix:NTypeInto.Target>
+                    </uix:NTypeInto>
+                    <Delay Duration="00:03:20" sap:VirtualizedContainerService.HintSize="1022,123" sap2010:WorkflowViewState.IdRef="Delay_4" />
+                    <uix:NCheckState DisplayName="Comprobar el estado de la aplicación 'Todo estuvo Ok!!'" Exists="[existeOK]" sap:VirtualizedContainerService.HintSize="1022,1464" sap2010:WorkflowViewState.IdRef="NCheckState_4" ScopeIdentifier="40e6cd6c-aae8-4fee-97ff-e4988ee792ea" Version="V4">
+                      <uix:NCheckState.IfExists>
+                        <Sequence DisplayName="El objetivo aparece." sap:VirtualizedContainerService.HintSize="450,232" sap2010:WorkflowViewState.IdRef="Sequence_13">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,170" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;Todo estuvo OK &quot; + DateTime.Now.ToString(&quot;dd/MM/yyyy hh:mm:ss&quot;)]" />
+                        </Sequence>
+                      </uix:NCheckState.IfExists>
+                      <uix:NCheckState.IfNotExists>
+                        <Sequence sap:VirtualizedContainerService.HintSize="518,1213" sap2010:WorkflowViewState.IdRef="Sequence_16">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <Sequence DisplayName="El objetivo no aparece." sap:VirtualizedContainerService.HintSize="484,1151" sap2010:WorkflowViewState.IdRef="Sequence_14">
+                            <Sequence.Variables>
+                              <Variable x:TypeArguments="x:Int32" Name="totalDifInt" />
+                              <Variable x:TypeArguments="x:String" Name="mesDia" />
+                              <Variable x:TypeArguments="x:String" Name="faltantes" />
+                              <Variable x:TypeArguments="x:String" Name="salidaTail" />
+                            </Sequence.Variables>
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:03" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="450,118" sap2010:WorkflowViewState.IdRef="MessageBox_2" Text="[&quot;Hubo diferencia&quot;]" />
+                            <p:CVScope ContinueOnError="{x:Null}" DelayBefore="{x:Null}" ScopeId="{x:Null}" ScrollOffset="{x:Null}" ApiKey="ve0PtfihPmThgO4Nov6CkinGagzO6zWQZVcG/Q8eHFOQ7FRC1obgpjJC0sxshKjGo016173qMT1XQLqhpDzjsw==" CvMethod="ElementDetection, OCR" DesignTimeCacheId="2163e253-c9aa-401a-8d85-bad5b53a9b64" DisplayName="CV Screen Scope 'client 10.94.232.22'" sap:VirtualizedContainerService.HintSize="450,596" sap2010:WorkflowViewState.IdRef="CVScope_2" SendOnPremData="False" Server="https://cv.uipath.com" UseLocalServer="False" Version="V6">
+                              <p:CVScope.Body>
+                                <ActivityAction x:TypeArguments="x:Object">
+                                  <ActivityAction.Argument>
+                                    <DelegateInArgument x:TypeArguments="x:Object" Name="CVSessionData" />
+                                  </ActivityAction.Argument>
+                                  <Sequence DisplayName="Hacer" sap:VirtualizedContainerService.HintSize="450,306" sap2010:WorkflowViewState.IdRef="Sequence_37">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <p:CvGetTextWithDescriptor DelayScreenshotAfterScroll="{x:Null}" ScrollOffset="{x:Null}" Descriptor="[&quot;Target: AnyText (368,291,33,11)&quot; +&#xA;&quot;Anchor: Text 'Hubo diferencias, revisar despues de la linea' (0,291,361,13)&quot;]" DesignTimeCacheId="f1821253-949f-4433-8af5-33bf4b63927d" DesignTimeScaleFactor="1" DisplayName="CV Get Text - Any Text" sap:VirtualizedContainerService.HintSize="400,246" sap2010:WorkflowViewState.IdRef="CvGetTextWithDescriptor_1" InformativeScreenshot="72d0e3c879703446903baf0ce9c6c744" NumberOfScrolls="2" RefreshBefore="True" Result="[totalDif]" ScrollDirection="None" Version="V6">
+                                      <p:CvGetTextWithDescriptor.DesignTimeDescriptor>
+                                        <uc:CvDescriptor Id="5ea697dd-3377-4050-85bf-68ab1a591c1b">
+                                          <uc:CvDescriptor.Anchors>
+                                            <x:Array Type="uc:CvElementDescriptor">
+                                              <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="0, 291, 361, 13" ElementType="Text" Text="Hubo diferencias, revisar despues de la linea" />
+                                            </x:Array>
+                                          </uc:CvDescriptor.Anchors>
+                                          <uc:CvDescriptor.Target>
+                                            <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="368, 291, 33, 11" ElementType="AnyText" />
+                                          </uc:CvDescriptor.Target>
+                                        </uc:CvDescriptor>
+                                      </p:CvGetTextWithDescriptor.DesignTimeDescriptor>
+                                    </p:CvGetTextWithDescriptor>
+                                  </Sequence>
+                                </ActivityAction>
+                              </p:CVScope.Body>
+                              <p:CVScope.DesignTimeCache>
+                                <uc:CVCache CvUiElements="{x:Null}" OcrTexts="{x:Null}" DataSent="False" />
+                              </p:CVScope.DesignTimeCache>
+                              <p:CVScope.DesignTimeCacheContainer>
+                                <uc:CvCacheContainer>
+                                  <uc:CvCacheContainer.Caches>
+                                    <scg:List x:TypeArguments="uc:CVCache" Capacity="2">
+                                      <uc:CVCache DataSent="False" DisplayName="Pantalla CV Get Text - '' (Principal)" Id="2163e253-c9aa-401a-8d85-bad5b53a9b64" InformativeScreenshot="14848523f4375250f1bcd7c8d384cda9" LogicalPosition="86, 109" OcrText="Q82502181-APDCXLTRD3N.FQ82502182-APDCXLTRD3N.FQ82502183-APDCXLTRD3N.FQ82502184 APDCXLTRD3N.FQ82502185-APDCXLTRD3N.FQ82502186-APDCXLTRD3N.FQ82502187-APDCXLTRD3 N.FQ82502188-APDCXLTRD3N.FQ82502189-APDCXLTRD3N.FQ82502190-APDCXLTRD3N.FQ82502 T.FQ82502195-APDCXLTRD3N.FQ82502196-APDCXLTRD3N.FQ82502197-APDCXLTRD3N.FQ82502 N.FQ82502330-APDCXLTRD3N.FQ82502331-APDCXLTRD3N.FQ82502332-APDCXLTRD3N.FQ8250 ID3N.FQ82502337-APDCXLTRD3N.FQ82502338-APDCXLTRD3N.FQ82502339-APDCXLTRD3N.FQ825C RD3N.FQ82502344-APDCXLTRD3N.FQ82502345-APDCXLTRD3N.FQ82502346-APDCXLTRD3N.FQ825 TRD3N.FQ82502351-APDCXLTRD3N.FQ82502352-APDCXLTRD3N.FQ82502353-APDCXLTRD3N.FQ82 LTRD3N.FQ82502358-APDCXLTRD3N.FQ82502359-APDCXLTRD3N.FQ82502360-APDCXLTRD3N.FQ 502361-APDCXLTRD3N.FQ82502362-APDCXLTRD3N.FQ82502363-APDCXLTRD3N.FQ82502364-A XLTRD3N.FQ82502365-APDCXLTRD3N.FQ82502366-APDCXLTRD3N.FQ82502367-APDCXLTRD3N.F 2502368-APDCXLTRD3N.FQ82502369-APDCXLTRD3N.FQ82502370-APDCXLTRD3N.FQ82502371-AP XLTRD3N.FQ82502372-APDCXLTRD3N.FQ82502373-APDCXLTRD3N.FQ82502374-APDCXLTRD3N.E 282502375-APDCXLTRD3N.FQ82502376-APDCXLTRD3N.FQ82502377-APDCXLTRD3N.FQ82502378- PDCXLTRD3N.FQ82502379-APDCXLTRD3N.FQ82502380-APDCXLTRD3N.FQ82502381-APDCXLTRD3N. FQ82502382, 0, 0 ,DIFERENCIA,TOTAL, 1107,, 0, 0 $" Position="86, 109" ScreenshotGuid="0d5de3d5-5d6b-4918-a055-b101a4c592b1" ServerVersion="24.10.5.1">
+                                        <uc:CVCache.CvAnchorRelations>
+                                          <scg:List x:TypeArguments="uc:AnchorRelationInfo" Capacity="4">
+                                            <uc:AnchorRelationInfo IsTargetText="True" Target="21">
+                                              <uc:AnchorRelationInfo.Anchors>
+                                                <x:Array Type="x:Int32">
+                                                  <x:Int32>20</x:Int32>
+                                                </x:Array>
+                                              </uc:AnchorRelationInfo.Anchors>
+                                            </uc:AnchorRelationInfo>
+                                            <uc:AnchorRelationInfo IsTargetText="True" Target="17">
+                                              <uc:AnchorRelationInfo.Anchors>
+                                                <x:Array Type="x:Int32">
+                                                  <x:Int32>16</x:Int32>
+                                                </x:Array>
+                                              </uc:AnchorRelationInfo.Anchors>
+                                            </uc:AnchorRelationInfo>
+                                            <uc:AnchorRelationInfo IsTargetText="True" Target="19">
+                                              <uc:AnchorRelationInfo.Anchors>
+                                                <x:Array Type="x:Int32">
+                                                  <x:Int32>18</x:Int32>
+                                                </x:Array>
+                                              </uc:AnchorRelationInfo.Anchors>
+                                            </uc:AnchorRelationInfo>
+                                          </scg:List>
+                                        </uc:CVCache.CvAnchorRelations>
+                                        <uc:CVCache.CvUiElements>
+                                          <scg:List x:TypeArguments="uc:CvElementInfo" Capacity="4">
+                                            <uc:CvElementInfo Description="{x:Null}" Category="InputBox" Confidence="Runtime" Region="1, 368, 25, 18" />
+                                            <uc:CvElementInfo Description="{x:Null}" Category="InputBox" Confidence="Runtime" Region="7, 223, 634, 163" />
+                                          </scg:List>
+                                        </uc:CVCache.CvUiElements>
+                                        <uc:CVCache.OcrTexts>
+                                          <scg:List x:TypeArguments="uc:OcrTextInfo" Capacity="23">
+                                            <uc:OcrTextInfo Region="15, 4, 621, 12" Text="Q82502181-APDCXLTRD3N.FQ82502182-APDCXLTRD3N.FQ82502183-APDCXLTRD3N.FQ82502184" />
+                                            <uc:OcrTextInfo Region="8, 18, 634, 14" Text="APDCXLTRD3N.FQ82502185-APDCXLTRD3N.FQ82502186-APDCXLTRD3N.FQ82502187-APDCXLTRD3" />
+                                            <uc:OcrTextInfo Region="3, 34, 622, 13" Text="N.FQ82502188-APDCXLTRD3N.FQ82502189-APDCXLTRD3N.FQ82502190-APDCXLTRD3N.FQ82502" />
+                                            <uc:OcrTextInfo Region="12, 66, 620, 14" Text="T.FQ82502195-APDCXLTRD3N.FQ82502196-APDCXLTRD3N.FQ82502197-APDCXLTRD3N.FQ82502" />
+                                            <uc:OcrTextInfo Region="18, 98, 612, 13" Text="N.FQ82502330-APDCXLTRD3N.FQ82502331-APDCXLTRD3N.FQ82502332-APDCXLTRD3N.FQ8250" />
+                                            <uc:OcrTextInfo Region="5, 130, 632, 14" Text="ID3N.FQ82502337-APDCXLTRD3N.FQ82502338-APDCXLTRD3N.FQ82502339-APDCXLTRD3N.FQ825C" />
+                                            <uc:OcrTextInfo Region="9, 162, 633, 14" Text="RD3N.FQ82502344-APDCXLTRD3N.FQ82502345-APDCXLTRD3N.FQ82502346-APDCXLTRD3N.FQ825" />
+                                            <uc:OcrTextInfo Region="9, 194, 633, 13" Text="TRD3N.FQ82502351-APDCXLTRD3N.FQ82502352-APDCXLTRD3N.FQ82502353-APDCXLTRD3N.FQ82" />
+                                            <uc:OcrTextInfo Region="8, 226, 627, 13" Text="LTRD3N.FQ82502358-APDCXLTRD3N.FQ82502359-APDCXLTRD3N.FQ82502360-APDCXLTRD3N.FQ" />
+                                            <uc:OcrTextInfo Region="9, 243, 617, 13" Text="502361-APDCXLTRD3N.FQ82502362-APDCXLTRD3N.FQ82502363-APDCXLTRD3N.FQ82502364-A" />
+                                            <uc:OcrTextInfo Region="7, 258, 627, 13" Text="XLTRD3N.FQ82502365-APDCXLTRD3N.FQ82502366-APDCXLTRD3N.FQ82502367-APDCXLTRD3N.F" />
+                                            <uc:OcrTextInfo Region="6, 274, 633, 13" Text="2502368-APDCXLTRD3N.FQ82502369-APDCXLTRD3N.FQ82502370-APDCXLTRD3N.FQ82502371-AP" />
+                                            <uc:OcrTextInfo Region="13, 290, 624, 13" Text="XLTRD3N.FQ82502372-APDCXLTRD3N.FQ82502373-APDCXLTRD3N.FQ82502374-APDCXLTRD3N.E" />
+                                            <uc:OcrTextInfo Region="4, 306, 626, 13" Text="282502375-APDCXLTRD3N.FQ82502376-APDCXLTRD3N.FQ82502377-APDCXLTRD3N.FQ82502378-" />
+                                            <uc:OcrTextInfo Region="0, 322, 642, 13" Text="PDCXLTRD3N.FQ82502379-APDCXLTRD3N.FQ82502380-APDCXLTRD3N.FQ82502381-APDCXLTRD3N." />
+                                            <uc:OcrTextInfo Region="1, 338, 86, 14" Text="FQ82502382," />
+                                            <uc:OcrTextInfo Region="176, 339, 15, 13" Text="0," />
+                                            <uc:OcrTextInfo Region="280, 338, 9, 12" Text="0" />
+                                            <uc:OcrTextInfo Region="2, 354, 141, 13" Text=",DIFERENCIA,TOTAL," />
+                                            <uc:OcrTextInfo Region="207, 354, 48, 14" Text="1107,," />
+                                            <uc:OcrTextInfo Region="344, 355, 15, 13" Text="0," />
+                                            <uc:OcrTextInfo Region="448, 354, 10, 12" Text="0" />
+                                            <uc:OcrTextInfo Region="1, 370, 8, 13" Text="$" />
+                                          </scg:List>
+                                        </uc:CVCache.OcrTexts>
+                                      </uc:CVCache>
+                                      <uc:CVCache DataSent="False" DisplayName="Screen CV Get Text - ''" Id="f1821253-949f-4433-8af5-33bf4b63927d" InformativeScreenshot="3f8c2d7d42378d973041b5c60e0af254" LogicalPosition="86, 109" OcrText="18-Jul-25, 0, 0, 0,Todo OK, 0, 0 19-Jul-25, 0, 0, 0,Todo OK, 1, 0 20-Jul-25, 0, 0, 0,Todo OK, 299, 0 21-Jul-25, 0, 0, 0,Todo OK, 619, 0 DIFERENCIA, 0,, 923, 0 $ compgv_bitdv2e.sh 21/07/2025 Passive mode on. Todo estuvo Ok!! Passive mode on. Passive mode on. Passive mode on. Passive mode on. $ compgv_bitdv2e.sh 16/07/2025 Passive mode on. Hubo diferencias, revisar despues de la linea 5633 del archivo Faltantes0716.csv Passive mode on. Passive mode on. Passive mode on. Passive mode on. $" Position="86, 109" ScreenshotGuid="c795de2d-f41f-415e-95c6-ba2bbe188bf2" ServerVersion="24.10.5.1">
+                                        <uc:CVCache.CvAnchorRelations>
+                                          <scg:List x:TypeArguments="uc:AnchorRelationInfo" Capacity="16">
+                                            <uc:AnchorRelationInfo IsTargetText="True" Target="5">
+                                              <uc:AnchorRelationInfo.Anchors>
+                                                <x:Array Type="x:Int32">
+                                                  <x:Int32>3</x:Int32>
+                                                  <x:Int32>4</x:Int32>
+                                                </x:Array>
+                                              </uc:AnchorRelationInfo.Anchors>
+                                            </uc:AnchorRelationInfo>
+                                            <uc:AnchorRelationInfo IsTargetText="True" Target="12">
+                                              <uc:AnchorRelationInfo.Anchors>
+                                                <x:Array Type="x:Int32">
+                                                  <x:Int32>11</x:Int32>
+                                                </x:Array>
+                                              </uc:AnchorRelationInfo.Anchors>
+                                            </uc:AnchorRelationInfo>
+                                            <uc:AnchorRelationInfo IsTargetText="True" Target="26">
+                                              <uc:AnchorRelationInfo.Anchors>
+                                                <x:Array Type="x:Int32">
+                                                  <x:Int32>25</x:Int32>
+                                                </x:Array>
+                                              </uc:AnchorRelationInfo.Anchors>
+                                            </uc:AnchorRelationInfo>
+                                            <uc:AnchorRelationInfo IsTargetText="True" Target="19">
+                                              <uc:AnchorRelationInfo.Anchors>
+                                                <x:Array Type="x:Int32">
+                                                  <x:Int32>18</x:Int32>
+                                                </x:Array>
+                                              </uc:AnchorRelationInfo.Anchors>
+                                            </uc:AnchorRelationInfo>
+                                            <uc:AnchorRelationInfo IsTargetText="True" Target="31">
+                                              <uc:AnchorRelationInfo.Anchors>
+                                                <x:Array Type="x:Int32">
+                                                  <x:Int32>30</x:Int32>
+                                                </x:Array>
+                                              </uc:AnchorRelationInfo.Anchors>
+                                            </uc:AnchorRelationInfo>
+                                            <uc:AnchorRelationInfo IsTargetText="True" Target="66">
+                                              <uc:AnchorRelationInfo.Anchors>
+                                                <x:Array Type="x:Int32">
+                                                  <x:Int32>59</x:Int32>
+                                                  <x:Int32>60</x:Int32>
+                                                  <x:Int32>61</x:Int32>
+                                                  <x:Int32>62</x:Int32>
+                                                  <x:Int32>63</x:Int32>
+                                                  <x:Int32>64</x:Int32>
+                                                  <x:Int32>65</x:Int32>
+                                                  <x:Int32>66</x:Int32>
+                                                  <x:Int32>67</x:Int32>
+                                                  <x:Int32>68</x:Int32>
+                                                  <x:Int32>69</x:Int32>
+                                                </x:Array>
+                                              </uc:AnchorRelationInfo.Anchors>
+                                            </uc:AnchorRelationInfo>
+                                            <uc:AnchorRelationInfo IsTargetText="True" Target="29">
+                                              <uc:AnchorRelationInfo.Anchors>
+                                                <x:Array Type="x:Int32">
+                                                  <x:Int32>28</x:Int32>
+                                                </x:Array>
+                                              </uc:AnchorRelationInfo.Anchors>
+                                            </uc:AnchorRelationInfo>
+                                            <uc:AnchorRelationInfo IsTargetText="True" Target="8">
+                                              <uc:AnchorRelationInfo.Anchors>
+                                                <x:Array Type="x:Int32">
+                                                  <x:Int32>7</x:Int32>
+                                                </x:Array>
+                                              </uc:AnchorRelationInfo.Anchors>
+                                            </uc:AnchorRelationInfo>
+                                            <uc:AnchorRelationInfo IsTargetText="True" Target="55">
+                                              <uc:AnchorRelationInfo.Anchors>
+                                                <x:Array Type="x:Int32">
+                                                  <x:Int32>53</x:Int32>
+                                                  <x:Int32>54</x:Int32>
+                                                  <x:Int32>55</x:Int32>
+                                                </x:Array>
+                                              </uc:AnchorRelationInfo.Anchors>
+                                            </uc:AnchorRelationInfo>
+                                            <uc:AnchorRelationInfo IsTargetText="True" Target="34">
+                                              <uc:AnchorRelationInfo.Anchors>
+                                                <x:Array Type="x:Int32">
+                                                  <x:Int32>32</x:Int32>
+                                                  <x:Int32>33</x:Int32>
+                                                  <x:Int32>34</x:Int32>
+                                                </x:Array>
+                                              </uc:AnchorRelationInfo.Anchors>
+                                            </uc:AnchorRelationInfo>
+                                            <uc:AnchorRelationInfo IsTargetText="True" Target="40">
+                                              <uc:AnchorRelationInfo.Anchors>
+                                                <x:Array Type="x:Int32">
+                                                  <x:Int32>38</x:Int32>
+                                                  <x:Int32>39</x:Int32>
+                                                  <x:Int32>40</x:Int32>
+                                                </x:Array>
+                                              </uc:AnchorRelationInfo.Anchors>
+                                            </uc:AnchorRelationInfo>
+                                            <uc:AnchorRelationInfo IsTargetText="True" Target="82">
+                                              <uc:AnchorRelationInfo.Anchors>
+                                                <x:Array Type="x:Int32">
+                                                  <x:Int32>79</x:Int32>
+                                                  <x:Int32>80</x:Int32>
+                                                  <x:Int32>81</x:Int32>
+                                                </x:Array>
+                                              </uc:AnchorRelationInfo.Anchors>
+                                            </uc:AnchorRelationInfo>
+                                          </scg:List>
+                                        </uc:CVCache.CvAnchorRelations>
+                                        <uc:CVCache.CvTables>
+                                          <x:Array Type="uc:CvTableInfo">
+                                            <uc:CvTableInfo>
+                                              <uc:CvTableInfo.Columns>
+                                                <x:Array Type="x:Int32">
+                                                  <x:Int32>2</x:Int32>
+                                                  <x:Int32>160</x:Int32>
+                                                  <x:Int32>267</x:Int32>
+                                                  <x:Int32>335</x:Int32>
+                                                  <x:Int32>363</x:Int32>
+                                                  <x:Int32>371</x:Int32>
+                                                  <x:Int32>425</x:Int32>
+                                                  <x:Int32>621</x:Int32>
+                                                </x:Array>
+                                              </uc:CvTableInfo.Columns>
+                                              <uc:CvTableInfo.Rows>
+                                                <x:Array Type="x:Int32">
+                                                  <x:Int32>0</x:Int32>
+                                                  <x:Int32>18</x:Int32>
+                                                  <x:Int32>30</x:Int32>
+                                                  <x:Int32>47</x:Int32>
+                                                  <x:Int32>61</x:Int32>
+                                                  <x:Int32>79</x:Int32>
+                                                  <x:Int32>93</x:Int32>
+                                                  <x:Int32>114</x:Int32>
+                                                </x:Array>
+                                              </uc:CvTableInfo.Rows>
+                                            </uc:CvTableInfo>
+                                          </x:Array>
+                                        </uc:CVCache.CvTables>
+                                        <uc:CVCache.CvUiElements>
+                                          <scg:List x:TypeArguments="uc:CvElementInfo" Capacity="64">
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="2, 0, 158, 18" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="2, 18, 158, 12" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="2, 30, 158, 17" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="2, 47, 158, 14" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="2, 61, 158, 18" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="2, 79, 158, 14" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="2, 93, 158, 21" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="160, 0, 107, 18" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="160, 18, 107, 12" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="160, 30, 107, 17" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="160, 47, 107, 14" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="160, 61, 107, 18" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="160, 79, 107, 14" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="160, 93, 107, 21" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="267, 0, 68, 18" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="267, 18, 68, 12" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="267, 30, 68, 17" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="267, 47, 68, 14" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="267, 61, 68, 18" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="267, 79, 68, 14" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="267, 93, 68, 21" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="335, 0, 28, 18" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="335, 18, 28, 12" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="335, 30, 28, 17" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="335, 47, 28, 14" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="335, 61, 28, 18" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="335, 79, 28, 14" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="335, 93, 28, 21" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="363, 0, 8, 18" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="363, 18, 8, 12" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="363, 30, 8, 17" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="363, 47, 8, 14" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="363, 61, 8, 18" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="363, 79, 8, 14" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="363, 93, 8, 21" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="371, 0, 54, 18" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="371, 18, 54, 12" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="371, 30, 54, 17" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="371, 47, 54, 14" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="371, 61, 54, 18" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="371, 79, 54, 14" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="371, 93, 54, 21" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="425, 0, 196, 18" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="425, 18, 196, 12" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="425, 30, 196, 17" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="425, 47, 196, 14" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="425, 61, 196, 18" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="425, 79, 196, 14" />
+                                            <uc:CvElementInfo Category="Cell" Description="Cell" Region="425, 93, 196, 21" />
+                                            <uc:CvElementInfo Description="{x:Null}" Category="InputBox" Confidence="Runtime" Region="1, 368, 24, 18" />
+                                            <uc:CvElementInfo Description="{x:Null}" Category="InputBox" Confidence="Runtime" Region="14, 368, 13, 18" />
+                                            <uc:CvElementInfo Description="{x:Null}" Category="InputBox" Confidence="Runtime" Region="0, 146, 640, 240" />
+                                            <uc:CvElementInfo Description="{x:Null}" Category="Icon" Confidence="Runtime" Region="0, 367, 27, 19" />
+                                          </scg:List>
+                                        </uc:CVCache.CvUiElements>
+                                        <uc:CVCache.OcrTexts>
+                                          <scg:List x:TypeArguments="uc:OcrTextInfo" Capacity="83">
+                                            <uc:OcrTextInfo Region="1, 3, 78, 13" Text="18-Jul-25," />
+                                            <uc:OcrTextInfo Region="168, 3, 15, 13" Text="0," />
+                                            <uc:OcrTextInfo Region="272, 3, 15, 13" Text="0," />
+                                            <uc:OcrTextInfo Region="376, 3, 50, 13" Text="0,Todo" />
+                                            <uc:OcrTextInfo Region="432, 3, 23, 13" Text="OK," />
+                                            <uc:OcrTextInfo Region="544, 3, 14, 13" Text="0," />
+                                            <uc:OcrTextInfo Region="8, 19, 9, 11" Text="0" />
+                                            <uc:OcrTextInfo Region="0, 34, 79, 14" Text="19-Jul-25," />
+                                            <uc:OcrTextInfo Region="168, 35, 15, 13" Text="0," />
+                                            <uc:OcrTextInfo Region="272, 35, 15, 13" Text="0," />
+                                            <uc:OcrTextInfo Region="376, 35, 49, 13" Text="0,Todo" />
+                                            <uc:OcrTextInfo Region="432, 35, 23, 13" Text="OK," />
+                                            <uc:OcrTextInfo Region="544, 35, 15, 13" Text="1," />
+                                            <uc:OcrTextInfo Region="8, 51, 9, 11" Text="0" />
+                                            <uc:OcrTextInfo Region="0, 66, 79, 14" Text="20-Jul-25," />
+                                            <uc:OcrTextInfo Region="168, 67, 15, 13" Text="0," />
+                                            <uc:OcrTextInfo Region="272, 67, 15, 13" Text="0," />
+                                            <uc:OcrTextInfo Region="376, 67, 49, 13" Text="0,Todo" />
+                                            <uc:OcrTextInfo Region="431, 67, 24, 13" Text="OK," />
+                                            <uc:OcrTextInfo Region="527, 67, 32, 13" Text="299," />
+                                            <uc:OcrTextInfo Region="8, 83, 9, 11" Text="0" />
+                                            <uc:OcrTextInfo Region="0, 99, 79, 13" Text="21-Jul-25," />
+                                            <uc:OcrTextInfo Region="168, 99, 15, 13" Text="0," />
+                                            <uc:OcrTextInfo Region="272, 99, 15, 13" Text="0," />
+                                            <uc:OcrTextInfo Region="376, 99, 49, 13" Text="0,Todo" />
+                                            <uc:OcrTextInfo Region="431, 99, 24, 13" Text="OK," />
+                                            <uc:OcrTextInfo Region="528, 99, 31, 13" Text="619," />
+                                            <uc:OcrTextInfo Region="8, 115, 9, 11" Text="0" />
+                                            <uc:OcrTextInfo Region="5, 131, 90, 13" Text="DIFERENCIA," />
+                                            <uc:OcrTextInfo Region="232, 131, 23, 13" Text="0,," />
+                                            <uc:OcrTextInfo Region="328, 131, 31, 13" Text="923," />
+                                            <uc:OcrTextInfo Region="448, 131, 9, 11" Text="0" />
+                                            <uc:OcrTextInfo Region="1, 146, 8, 13" Text="$" />
+                                            <uc:OcrTextInfo Region="14, 146, 141, 15" Text="compgv_bitdv2e.sh" />
+                                            <uc:OcrTextInfo Region="159, 146, 82, 13" Text="21/07/2025" />
+                                            <uc:OcrTextInfo Region="1, 163, 57, 11" Text="Passive" />
+                                            <uc:OcrTextInfo Region="63, 163, 34, 11" Text="mode" />
+                                            <uc:OcrTextInfo Region="104, 165, 23, 9" Text="on." />
+                                            <uc:OcrTextInfo Region="0, 179, 33, 11" Text="Todo" />
+                                            <uc:OcrTextInfo Region="40, 180, 50, 10" Text="estuvo" />
+                                            <uc:OcrTextInfo Region="95, 179, 33, 11" Text="Ok!!" />
+                                            <uc:OcrTextInfo Region="1, 195, 57, 11" Text="Passive" />
+                                            <uc:OcrTextInfo Region="63, 195, 35, 11" Text="mode" />
+                                            <uc:OcrTextInfo Region="103, 196, 24, 10" Text="on." />
+                                            <uc:OcrTextInfo Region="1, 211, 57, 11" Text="Passive" />
+                                            <uc:OcrTextInfo Region="63, 211, 34, 11" Text="mode" />
+                                            <uc:OcrTextInfo Region="104, 212, 23, 10" Text="on." />
+                                            <uc:OcrTextInfo Region="1, 227, 57, 11" Text="Passive" />
+                                            <uc:OcrTextInfo Region="63, 227, 34, 11" Text="mode" />
+                                            <uc:OcrTextInfo Region="104, 228, 23, 10" Text="on." />
+                                            <uc:OcrTextInfo Region="1, 243, 57, 11" Text="Passive" />
+                                            <uc:OcrTextInfo Region="63, 243, 35, 11" Text="mode" />
+                                            <uc:OcrTextInfo Region="104, 244, 23, 10" Text="on." />
+                                            <uc:OcrTextInfo Region="1, 258, 8, 13" Text="$" />
+                                            <uc:OcrTextInfo Region="15, 258, 140, 15" Text="compgv_bitdv2e.sh" />
+                                            <uc:OcrTextInfo Region="159, 258, 82, 13" Text="16/07/2025" />
+                                            <uc:OcrTextInfo Region="1, 275, 57, 11" Text="Passive" />
+                                            <uc:OcrTextInfo Region="63, 275, 34, 11" Text="mode" />
+                                            <uc:OcrTextInfo Region="103, 276, 24, 10" Text="on." />
+                                            <uc:OcrTextInfo Region="0, 291, 33, 11" Text="Hubo" />
+                                            <uc:OcrTextInfo Region="39, 291, 96, 13" Text="diferencias," />
+                                            <uc:OcrTextInfo Region="144, 291, 57, 11" Text="revisar" />
+                                            <uc:OcrTextInfo Region="207, 291, 58, 13" Text="despues" />
+                                            <uc:OcrTextInfo Region="271, 291, 19, 11" Text="de" />
+                                            <uc:OcrTextInfo Region="296, 291, 17, 11" Text="la" />
+                                            <uc:OcrTextInfo Region="319, 291, 42, 11" Text="linea" />
+                                            <uc:OcrTextInfo Region="368, 291, 33, 11" Text="5633" />
+                                            <uc:OcrTextInfo Region="407, 291, 26, 11" Text="del" />
+                                            <uc:OcrTextInfo Region="440, 291, 57, 11" Text="archivo" />
+                                            <uc:OcrTextInfo Region="504, 291, 138, 11" Text="Faltantes0716.csv" />
+                                            <uc:OcrTextInfo Region="1, 307, 57, 11" Text="Passive" />
+                                            <uc:OcrTextInfo Region="63, 307, 34, 11" Text="mode" />
+                                            <uc:OcrTextInfo Region="103, 308, 24, 10" Text="on." />
+                                            <uc:OcrTextInfo Region="1, 323, 57, 11" Text="Passive" />
+                                            <uc:OcrTextInfo Region="63, 323, 34, 11" Text="mode" />
+                                            <uc:OcrTextInfo Region="103, 324, 24, 10" Text="on." />
+                                            <uc:OcrTextInfo Region="1, 339, 57, 11" Text="Passive" />
+                                            <uc:OcrTextInfo Region="63, 339, 34, 11" Text="mode" />
+                                            <uc:OcrTextInfo Region="104, 341, 23, 9" Text="on." />
+                                            <uc:OcrTextInfo Region="1, 355, 56, 11" Text="Passive" />
+                                            <uc:OcrTextInfo Region="63, 355, 34, 11" Text="mode" />
+                                            <uc:OcrTextInfo Region="104, 357, 23, 9" Text="on." />
+                                            <uc:OcrTextInfo Region="1, 370, 8, 13" Text="$" />
+                                          </scg:List>
+                                        </uc:CVCache.OcrTexts>
+                                      </uc:CVCache>
+                                    </scg:List>
+                                  </uc:CvCacheContainer.Caches>
+                                </uc:CvCacheContainer>
+                              </p:CVScope.DesignTimeCacheContainer>
+                              <p:CVScope.OCREngine>
+                                <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                                  <ActivityFunc.Argument>
+                                    <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                                  </ActivityFunc.Argument>
+                                  <p1:UiPathScreenOCR Endpoint="{x:Null}" Output="{x:Null}" PredictionId="{x:Null}" Text="{x:Null}" UseAccents="{x:Null}" ApiKey="ve0PtfihPmThgO4Nov6CkinGagzO6zWQZVcG/Q8eHFOQ7FRC1obgpjJC0sxshKjGo016173qMT1XQLqhpDzjsw==" ComputeSkewAngle="False" ExtractWords="True" sap:VirtualizedContainerService.HintSize="400,25" sap2010:WorkflowViewState.IdRef="UiPathScreenOCR_1" Image="[Image]" Language="en" NoopExecution="False" Profile="Screen" Scale="1" Timeout="100000" UseLocalServer="False" />
+                                </ActivityFunc>
+                              </p:CVScope.OCREngine>
+                              <p:CVScope.Target>
+                                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="0f22ef5f-d217-4a29-9f22-6ffd64757312" InformativeScreenshot="a0523bea8bfff767311623edb7fa045a" Selector="&lt;ctrl name='10.94.232.22 - PuTTY' role='client' /&gt;" WaitForReady="INTERACTIVE">
+                                  <ui:Target.TimeoutMS>
+                                    <InArgument x:TypeArguments="x:Int32" />
+                                  </ui:Target.TimeoutMS>
+                                </ui:Target>
+                              </p:CVScope.Target>
+                            </p:CVScope>
+                            <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="450,123" sap2010:WorkflowViewState.IdRef="Delay_5" />
+                            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="450,177" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Trace" Message="[&quot;Diferencia total encontrada: &quot; + totalDif]" />
+                            <Sequence DisplayName="Flujo SAIMAS Reporte" sap:VirtualizedContainerService.HintSize="450,50" sap2010:WorkflowViewState.IdRef="Sequence_50">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <TryCatch DisplayName="Petición Web Service SAI+" sap:VirtualizedContainerService.HintSize="454,1348" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+                                <TryCatch.Variables>
+                                  <Variable x:TypeArguments="njl:JObject" Name="jsonControl" />
+                                  <Variable x:TypeArguments="x:String" Name="responseWS" />
+                                  <Variable x:TypeArguments="x:Int32" Name="statusResp" />
+                                </TryCatch.Variables>
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <TryCatch.Try>
+                                  <Sequence DisplayName="Intentar" sap:VirtualizedContainerService.HintSize="452,865" sap2010:WorkflowViewState.IdRef="Sequence_38">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <ui:DeserializeJson x:TypeArguments="njl:JObject" JsonSample="{x:Null}" DisplayName="Deserialize JSON" sap:VirtualizedContainerService.HintSize="418,122" sap2010:WorkflowViewState.IdRef="DeserializeJson`1_1" JsonObject="[jsonControl]" JsonString="[&quot;{&quot; &amp; _&#xD;&#xA;    &quot;&quot;&quot;RequerimientoGenerico&quot;&quot;: {&quot; &amp; _&#xD;&#xA;        &quot;&quot;&quot;Solicitud&quot;&quot;: {&quot; &amp; _&#xD;&#xA;            &quot;&quot;&quot;Movimiento&quot;&quot;: &quot;&quot;Crear Registro Cerrado&quot;&quot;,&quot; &amp; _&#xD;&#xA;            &quot;&quot;&quot;SistemaOrigen&quot;&quot;: &quot;&quot;BOT&quot;&quot;,&quot; &amp; _&#xD;&#xA;            &quot;&quot;&quot;Descripcion&quot;&quot;: &quot;&quot;TARIFACION- REPORTE DE EJECUCIÓN CONTROL 1.4 DIFERENCIAS ENCONTRADAS: &quot; &amp; totalDif &amp; &quot;.&quot;&quot;,&quot; &amp; _&#xD;&#xA;            &quot;&quot;&quot;GrupoAsignacion&quot;&quot;: &quot;&quot;CONTROLES ROBOT&quot;&quot;,&quot; &amp; _&#xD;&#xA;            &quot;&quot;&quot;IdExpediente&quot;&quot;: &quot;&quot;11304553&quot;&quot;,&quot; &amp; _&#xD;&#xA;            &quot;&quot;&quot;IdSintoma&quot;&quot;: &quot;&quot;32623&quot;&quot;,&quot; &amp; _&#xD;&#xA;            &quot;&quot;&quot;ListaVerificacion&quot;&quot;: &quot;&quot;RESGUARDAR EVIDENCIA DEL CONTROL CON SU RESPECTIVA IPE.&quot;&quot;,&quot; &amp; _&#xD;&#xA;            &quot;&quot;&quot;NombreCompleto&quot;&quot;: &quot;&quot;MARIA EUGENIA RIOS RIOS_11304553&quot;&quot;,&quot; &amp; _&#xD;&#xA;            &quot;&quot;&quot;ServicioAfectado&quot;&quot;: &quot;&quot;CONTROLES AUDITORIA&quot;&quot;,&quot; &amp; _&#xD;&#xA;            &quot;&quot;&quot;Titulo&quot;&quot;: &quot;&quot;TELMEX-INGRESOS MASIVO-REPORTE DE EJECUCIÓN CONTROL 1.4 TARIFACIÓN&quot;&quot;,&quot; &amp; _&#xD;&#xA;            &quot;&quot;&quot;NotificadoPor&quot;&quot;: &quot;&quot;Correo electrónico&quot;&quot;,&quot; &amp; _&#xD;&#xA;            &quot;&quot;&quot;Adjuntos&quot;&quot;: [ ]&quot; &amp; _&#xD;&#xA;        &quot;}&quot; &amp; _&#xD;&#xA;    &quot;}&quot; &amp; _&#xD;&#xA;&quot;}&quot;]">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </ui:DeserializeJson>
+                                    <ui:HttpClient ClientCertificate="{x:Null}" ClientCertificatePassword="{x:Null}" ConsumerKey="{x:Null}" ConsumerSecret="{x:Null}" ContinueOnError="{x:Null}" FileAttachments="{x:Null}" OAuth1Token="{x:Null}" OAuth1TokenSecret="{x:Null}" OAuth2Token="{x:Null}" ResourcePath="{x:Null}" ResponseAttachment="{x:Null}" ResponseHeaders="{x:Null}" SecureClientCertificatePassword="{x:Null}" SecurePassword="{x:Null}" AcceptFormat="JSON" AuthenticationType="None" Body="[jsonControl.ToString]" BodyFormat="application/json" DisplayName="Petición HTTP" EnableSSLVerification="True" EndPoint="https://nmalsasr01vo.intranet.telmex.com:8443/InterfazSAIMASTelmex/API" sap:VirtualizedContainerService.HintSize="418,102" sap2010:WorkflowViewState.IdRef="HttpClient_1" Method="POST" Password="[plainPassSAIMAS]" Result="[responseWS]" StatusCode="[statusResp]" TimeoutMS="18000" Username="[userSAIMAS]">
+                                      <ui:HttpClient.Attachments>
+                                        <scg:Dictionary x:TypeArguments="x:String, InArgument(x:String)" />
+                                      </ui:HttpClient.Attachments>
+                                      <ui:HttpClient.Cookies>
+                                        <scg:Dictionary x:TypeArguments="x:String, InArgument(x:String)" />
+                                      </ui:HttpClient.Cookies>
+                                      <ui:HttpClient.Headers>
+                                        <scg:Dictionary x:TypeArguments="x:String, InArgument(x:String)" />
+                                      </ui:HttpClient.Headers>
+                                      <ui:HttpClient.Parameters>
+                                        <scg:Dictionary x:TypeArguments="x:String, InArgument(x:String)" />
+                                      </ui:HttpClient.Parameters>
+                                      <ui:HttpClient.UrlSegments>
+                                        <scg:Dictionary x:TypeArguments="x:String, InArgument(x:String)" />
+                                      </ui:HttpClient.UrlSegments>
+                                    </ui:HttpClient>
+                                    <If Condition="[statusResp.ToString.Equals(&quot;200&quot;)]" sap:VirtualizedContainerService.HintSize="418,581" sap2010:WorkflowViewState.IdRef="If_1">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                      <If.Then>
+                                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="416,224" sap2010:WorkflowViewState.IdRef="Sequence_39">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="382,164" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Info" Message="[&quot;Inserción correcta.&quot;]" />
+                                        </Sequence>
+                                      </If.Then>
+                                      <If.Else>
+                                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,228" sap2010:WorkflowViewState.IdRef="Sequence_40">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="382,168" sap2010:WorkflowViewState.IdRef="LogMessage_5" Level="Info" Message="[&quot;Ocurrio un error desconocido.&quot;]" />
+                                        </Sequence>
+                                      </If.Else>
+                                    </If>
+                                  </Sequence>
+                                </TryCatch.Try>
+                                <TryCatch.Catches>
+                                  <Catch x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="Catch`1_1">
+                                    <ActivityAction x:TypeArguments="s:Exception">
+                                      <ActivityAction.Argument>
+                                        <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                                      </ActivityAction.Argument>
+                                      <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="452,228" sap2010:WorkflowViewState.IdRef="Sequence_41">
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                        <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="418,168" sap2010:WorkflowViewState.IdRef="LogMessage_6" Level="Fatal" Message="[&quot;Excepción: &quot;+ exception.Message]" />
+                                      </Sequence>
+                                    </ActivityAction>
+                                  </Catch>
+                                </TryCatch.Catches>
+                                <TryCatch.Finally>
+                                  <Sequence DisplayName="Finalmente" sap:VirtualizedContainerService.HintSize="452,90" sap2010:WorkflowViewState.IdRef="Sequence_42">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                  </Sequence>
+                                </TryCatch.Finally>
+                              </TryCatch>
+                            </Sequence>
+                          </Sequence>
+                        </Sequence>
+                      </uix:NCheckState.IfNotExists>
+                      <uix:NCheckState.Target>
+                        <uix:TargetAnchorable DesignTimeRectangle="105, 320, 16, 16" DesignTimeScaleFactor="1" ElementType="Text" Guid="60f2b7ac-2fc5-4d16-b186-22e6b557e27d" InformativeScreenshot="ae512202235d9517ff49a8138907a569.png" NativeTextArgument="Ok" ScopeSelectorArgument="&lt;wnd app='putty.exe' cls='PuTTY' title='10.94.232.22 - PuTTY' /&gt;" SearchSteps="TextNative" TargetType="NativeTextBased" Version="V5" Visibility="Interactive">
+                          <uix:TargetAnchorable.Anchors>
+                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                              <uix:Target DesignTimeRectangle="49, 320, 48, 16" ElementType="Text" Guid="eff289c3-7c5d-4401-bf16-47c01fea5e9d" NativeTextArgument="estuvo" SearchSteps="TextNative" TargetType="NativeTextBased" />
+                            </scg:List>
+                          </uix:TargetAnchorable.Anchors>
+                        </uix:TargetAnchorable>
+                      </uix:NCheckState.Target>
+                    </uix:NCheckState>
+                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="None" DisplayName="Type Into '10.94.232.22 - PuTTY(4)'" EmptyFieldMode="None" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="1022,251" sap2010:WorkflowViewState.IdRef="NTypeInto_28" ScopeIdentifier="40e6cd6c-aae8-4fee-97ff-e4988ee792ea" Text="[&quot;exit&quot; + &quot;[k(Enter)]&quot;]" Version="V4">
+                      <uix:NTypeInto.Target>
+                        <uix:TargetAnchorable ContentHash="3UjLNUoJhUuDivvRVEFoRw" DesignTimeRectangle="8, 31, 642, 386" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;ctrl name='10.94.232.22 - PuTTY' role='client' /&gt;" FuzzySelectorArgument="&lt;ctrl name='10.94.232.22 - PuTTY' role='client' automationid='' check:text='10.94.232.22 - PuTTY' /&gt;" Guid="0edd5a6b-2936-4a4f-bdb0-72595c4bfac3" InformativeScreenshot="0e1b271f84d4ceef5b987f6eede855f5.png" Reference="4gAtspiA6EGEH9mSaUhIyg/HiZu8Nhxu0u7OTfJUQuf2Q" ScopeSelectorArgument="&lt;wnd app='putty.exe' cls='PuTTY' title='10.94.232.22 - PuTTY' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V5" Visibility="Interactive">
+                          <uix:TargetAnchorable.Anchors>
+                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                              <uix:Target CVScreenId="63c79dcc-5b7e-4a11-8c6c-ec8ccb952e46" CvElementArea="635, 6, 18, 17" CvType="CloseButton" DesignTimeRectangle="621, 1, 47, 30" ElementType="Button" FullSelectorArgument="&lt;ctrl name='Close' role='push button' /&gt;" FuzzySelectorArgument="&lt;ctrl name='Close' role='push button' automationid='' check:text='Close' /&gt;" Guid="2d8e7332-125c-4fae-9325-142749cbae96" SearchSteps="Selector, FuzzySelector, CV" />
+                            </scg:List>
+                          </uix:TargetAnchorable.Anchors>
+                        </uix:TargetAnchorable>
+                      </uix:NTypeInto.Target>
+                    </uix:NTypeInto>
+                    <TryCatch DisplayName="Petición Web Service SAI+" sap:VirtualizedContainerService.HintSize="1022,50" sap2010:WorkflowViewState.IdRef="TryCatch_2">
+                      <TryCatch.Variables>
+                        <Variable x:TypeArguments="njl:JObject" Name="jsonControl" />
+                        <Variable x:TypeArguments="x:String" Name="responseWS" />
+                        <Variable x:TypeArguments="x:Int32" Name="statusResp" />
+                      </TryCatch.Variables>
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <TryCatch.Try>
+                        <Sequence DisplayName="Intentar" sap:VirtualizedContainerService.HintSize="452,861" sap2010:WorkflowViewState.IdRef="Sequence_46">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <ui:DeserializeJson x:TypeArguments="njl:JObject" JsonSample="{x:Null}" DisplayName="Deserialize JSON" sap:VirtualizedContainerService.HintSize="418,122" sap2010:WorkflowViewState.IdRef="DeserializeJson`1_2" JsonObject="[jsonControl]" JsonString="[&quot;{&quot; &amp; _&#xD;&#xA;    &quot;&quot;&quot;RequerimientoGenerico&quot;&quot;: {&quot; &amp; _&#xD;&#xA;        &quot;&quot;&quot;Solicitud&quot;&quot;: {&quot; &amp; _&#xD;&#xA;            &quot;&quot;&quot;Movimiento&quot;&quot;: &quot;&quot;Crear Registro Cerrado&quot;&quot;,&quot; &amp; _&#xD;&#xA;            &quot;&quot;&quot;SistemaOrigen&quot;&quot;: &quot;&quot;BOT&quot;&quot;,&quot; &amp; _&#xD;&#xA;            &quot;&quot;&quot;Descripcion&quot;&quot;: &quot;&quot;REPORTE DE EJECUCIÓN CONTROL 1.4&quot;&quot;,&quot; &amp; _&#xD;&#xA;            &quot;&quot;&quot;GrupoAsignacion&quot;&quot;: &quot;&quot;CONTROLES ROBOT&quot;&quot;,&quot; &amp; _&#xD;&#xA;            &quot;&quot;&quot;IdExpediente&quot;&quot;: &quot;&quot;11304553&quot;&quot;,&quot; &amp; _&#xD;&#xA;            &quot;&quot;&quot;IdSintoma&quot;&quot;: &quot;&quot;32623&quot;&quot;,&quot; &amp; _&#xD;&#xA;            &quot;&quot;&quot;ListaVerificacion&quot;&quot;: &quot;&quot;RESGUARDAR EVIDENCIA DEL CONTROL CON SU RESPECTIVA IPE.&quot;&quot;,&quot; &amp; _&#xD;&#xA;            &quot;&quot;&quot;NombreCompleto&quot;&quot;: &quot;&quot;MARIA EUGENIA RIOS RIOS_11304553&quot;&quot;,&quot; &amp; _&#xD;&#xA;            &quot;&quot;&quot;ServicioAfectado&quot;&quot;: &quot;&quot;CONTROLES AUDITORIA&quot;&quot;,&quot; &amp; _&#xD;&#xA;            &quot;&quot;&quot;Titulo&quot;&quot;: &quot;&quot;TELMEX-INGRESOS MASIVO-REPORTE DE EJECUCIÓN CONTROL 1.4 TARIFACIÓN&quot;&quot;,&quot; &amp; _&#xD;&#xA;            &quot;&quot;&quot;NotificadoPor&quot;&quot;: &quot;&quot;Correo electrónico&quot;&quot;,&quot; &amp; _&#xD;&#xA;            &quot;&quot;&quot;Adjuntos&quot;&quot;: [ ]&quot; &amp; _&#xD;&#xA;        &quot;}&quot; &amp; _&#xD;&#xA;    &quot;}&quot; &amp; _&#xD;&#xA;&quot;}&quot;]">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                          </ui:DeserializeJson>
+                          <ui:HttpClient ClientCertificate="{x:Null}" ClientCertificatePassword="{x:Null}" ConsumerKey="{x:Null}" ConsumerSecret="{x:Null}" ContinueOnError="{x:Null}" FileAttachments="{x:Null}" OAuth1Token="{x:Null}" OAuth1TokenSecret="{x:Null}" OAuth2Token="{x:Null}" ResourcePath="{x:Null}" ResponseAttachment="{x:Null}" ResponseHeaders="{x:Null}" SecureClientCertificatePassword="{x:Null}" SecurePassword="{x:Null}" AcceptFormat="JSON" AuthenticationType="None" Body="[jsonControl.ToString]" BodyFormat="application/json" DisplayName="Petición HTTP" EnableSSLVerification="True" EndPoint="https://nmalsasr01vo.intranet.telmex.com:8443/InterfazSAIMASTelmex/API" sap:VirtualizedContainerService.HintSize="418,102" sap2010:WorkflowViewState.IdRef="HttpClient_2" Method="POST" Password="[plainPassSaimas]" Result="[responseWS]" StatusCode="[statusResp]" TimeoutMS="18000" Username="[userSaimas]">
+                            <ui:HttpClient.Attachments>
+                              <scg:Dictionary x:TypeArguments="x:String, InArgument(x:String)" />
+                            </ui:HttpClient.Attachments>
+                            <ui:HttpClient.Cookies>
+                              <scg:Dictionary x:TypeArguments="x:String, InArgument(x:String)" />
+                            </ui:HttpClient.Cookies>
+                            <ui:HttpClient.Headers>
+                              <scg:Dictionary x:TypeArguments="x:String, InArgument(x:String)" />
+                            </ui:HttpClient.Headers>
+                            <ui:HttpClient.Parameters>
+                              <scg:Dictionary x:TypeArguments="x:String, InArgument(x:String)" />
+                            </ui:HttpClient.Parameters>
+                            <ui:HttpClient.UrlSegments>
+                              <scg:Dictionary x:TypeArguments="x:String, InArgument(x:String)" />
+                            </ui:HttpClient.UrlSegments>
+                          </ui:HttpClient>
+                          <If Condition="[statusResp.ToString.Equals(&quot;200&quot;)]" sap:VirtualizedContainerService.HintSize="418,577" sap2010:WorkflowViewState.IdRef="If_2">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <If.Then>
+                              <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="416,224" sap2010:WorkflowViewState.IdRef="Sequence_44">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="382,164" sap2010:WorkflowViewState.IdRef="LogMessage_7" Level="Info" Message="[&quot;Inserción correcta.&quot;]" />
+                              </Sequence>
+                            </If.Then>
+                            <If.Else>
+                              <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,224" sap2010:WorkflowViewState.IdRef="Sequence_45">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="382,164" sap2010:WorkflowViewState.IdRef="LogMessage_8" Level="Info" Message="[&quot;Ocurrio un error desconocido.&quot;]" />
+                              </Sequence>
+                            </If.Else>
+                          </If>
+                        </Sequence>
+                      </TryCatch.Try>
+                      <TryCatch.Catches>
+                        <Catch x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="Catch`1_2">
+                          <ActivityAction x:TypeArguments="s:Exception">
+                            <ActivityAction.Argument>
+                              <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                            </ActivityAction.Argument>
+                            <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="452,224" sap2010:WorkflowViewState.IdRef="Sequence_47">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="418,164" sap2010:WorkflowViewState.IdRef="LogMessage_9" Level="Info" Message="[&quot;Excepción: &quot;+ exception.Message]" />
+                            </Sequence>
+                          </ActivityAction>
+                        </Catch>
+                      </TryCatch.Catches>
+                      <TryCatch.Finally>
+                        <Sequence DisplayName="Finalmente" sap:VirtualizedContainerService.HintSize="452,89" sap2010:WorkflowViewState.IdRef="Sequence_48">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </Sequence>
+                      </TryCatch.Finally>
+                    </TryCatch>
+                  </Sequence>
+                </ActivityAction>
+              </uix:NApplicationCard.Body>
+              <uix:NApplicationCard.TargetApp>
+                <uix:TargetApp Area="156, 156, 675, 425" ContentHash="aN0qmVq10UaQzbi8PjvUtw" FilePath="C:\Program Files\PuTTY\putty.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEfSURBVFhHxZULDsMgDEM5eo/Wm3U1kSmwgEIK1NIblI/tqZMWJugaZKqu8zzNHMcxtcRlFcOXFAgBpn02FMDY5oMCMSQ9by6A9U8KSGgdDjYUkGAtHCwugFHAHI81ywoABAOZ61IKELdu2zKcAT1wDmUgPsNsVCmY4VbycE+BeCEPbyHndFl/D9xMaEE1PIuQFgzvFVAvYr2mDufZzDyBNe51wy2Sc2U4jS3gPMI0wf/exKEWZbCTprICGGvuD+VbY47LM9QpgD0Bc8v79KhR4AkWtvzBaOFc21xAeMLB5lfwz9ICFikFXheJBrmxBd6B+AyzUUUTjKPk4d4C0eCNlNcxpGTiheFLC2TmCaxxzxsOFSZe4CN2PtHgDQ6F8ANM4Q6KORjWTgAAAABJRU5ErkJggg==" InformativeScreenshot="344ffe790a2760cb3495e9ba33fd1ffc.png" Reference="TE_R1-vnQ02aC8A6CdtDUA/OhTVatgpGEKwx0Efg6jZ2A" Selector="&lt;wnd app='putty.exe' cls='PuTTY' title='10.94.232.22 - PuTTY' /&gt;" Version="V2" />
+              </uix:NApplicationCard.TargetApp>
+            </uix:NApplicationCard>
+          </Sequence>
+        </uix:NCheckState.IfExists>
+        <uix:NCheckState.IfNotExists>
+          <Sequence DisplayName="Error" sap:VirtualizedContainerService.HintSize="450,232" sap2010:WorkflowViewState.IdRef="Sequence_9">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,170" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Trace" Message="[&quot;No se logró establecer conexión con el servicio&quot;]" />
+          </Sequence>
+        </uix:NCheckState.IfNotExists>
+        <uix:NCheckState.Target>
+          <uix:TargetAnchorable ContentHash="7CTgQbaOYkyt-AOnz5VgqA" DesignTimeRectangle="0, 0, 675, 425" DesignTimeScaleFactor="1" Guid="81c89f3e-947e-4550-9065-520308fb46e5" InformativeScreenshot="2f83936a8113e689d5ea5345f731222f.png" Reference="4gAtspiA6EGEH9mSaUhIyg/Pqvrnc8I00C6dqXa6TFxxg" ScopeSelectorArgument="&lt;wnd app='putty.exe' cls='PuTTY' title='10.94.232.22 - PuTTY' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V5" Visibility="Interactive">
+            <uix:TargetAnchorable.Anchors>
+              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                <uix:Target CVScreenId="5800b258-746c-4eba-83d9-ada4461d95c9" CvElementArea="635, 6, 19, 18" CvType="CloseButton" DesignTimeRectangle="621, 1, 47, 30" ElementType="Button" FullSelectorArgument="&lt;ctrl name='Close' role='push button' /&gt;" FuzzySelectorArgument="&lt;ctrl name='Close' role='push button' automationid='' check:text='Close' /&gt;" Guid="47c4c50b-ca1d-4feb-aaab-d02a101ab653" SearchSteps="Selector, FuzzySelector, CV" />
+              </scg:List>
+            </uix:TargetAnchorable.Anchors>
+            <uix:TargetAnchorable.FuzzySelectorArgument>
+              <InArgument x:TypeArguments="x:String">
+                <Literal x:TypeArguments="x:String" Value="" />
+              </InArgument>
+            </uix:TargetAnchorable.FuzzySelectorArgument>
+          </uix:TargetAnchorable>
+        </uix:NCheckState.Target>
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </uix:NCheckState>
+    </Sequence>
+    <ui:SendOutlookMail Bcc="{x:Null}" Cc="{x:Null}" ContinueOnError="{x:Null}" MailMessage="{x:Null}" ReplyTo="{x:Null}" TimeoutMS="{x:Null}" Account="ROBOT@telmex.com" Body="&quot;La ejecución del control 1.4 finalizó con éxito&quot;" ConnectionMode="LegacyConfiguration" DisplayName="Notifica Implantación" sap:VirtualizedContainerService.HintSize="1662,48" sap2010:WorkflowViewState.IdRef="SendOutlookMail_2" Importance="Normal" IsBodyHtml="False" IsDraft="False" Sensitivity="Normal" Subject="ID-1 Control 1.4 Tarifación - Ejecución terminada con éxito" To="IMPLANTA@telmex.com" UseISConnection="False">
+      <ui:SendOutlookMail.ConnectionDetailsBackupSlot>
+        <usau:BackupSlot x:TypeArguments="umae:ConnectionDetails" StoredValue="{x:Null}">
+          <usau:BackupSlot.BackupValues>
+            <scg:Dictionary x:TypeArguments="umae:ConnectionDetails, scg:List(x:Object)" />
+          </usau:BackupSlot.BackupValues>
+        </usau:BackupSlot>
+      </ui:SendOutlookMail.ConnectionDetailsBackupSlot>
+      <ui:SendOutlookMail.Files>
+        <scg:List x:TypeArguments="InArgument(x:String)" Capacity="0" />
+      </ui:SendOutlookMail.Files>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:SendOutlookMail>
+  </Sequence>
+</Activity>

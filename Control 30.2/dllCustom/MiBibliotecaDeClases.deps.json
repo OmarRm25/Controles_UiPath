@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "MiBibliotecaDeClases/1.0.0": {
+        "runtime": {
+          "MiBibliotecaDeClases.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MiBibliotecaDeClases/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

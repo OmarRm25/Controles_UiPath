@@ -1,0 +1,25 @@
+{
+  "Tags": [
+    {
+      "Key": "SAP"
+    },
+    {
+      "Key": "SP01-SPOOL"
+    },
+    {
+      "Key": "ZTMHRPYCFDIP001"
+    },
+    {
+      "Key": "ZTMHRPYCFDIr001"
+    },
+    {
+      "Key": "ZTMHRPYR045"
+    },
+    {
+      "Key": "ZTMHRPYR079A"
+    }
+  ],
+  "SeparateRuntimeDependencies": true,
+  "IncludeSources": true,
+  "ConnectorKeys": []
+}

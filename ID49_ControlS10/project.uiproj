@@ -1,0 +1,6 @@
+{
+  "Name": "ID49_ControlS10",
+  "ProjectType": "Process",
+  "Description": "SAP NOMINA ACUMULADA VS EGRESOS",
+  "MainFile": "Main.xaml"
+}

@@ -1,0 +1,753 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="SubirArchivoAcces" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="HOJAINFO" Type="InArgument(x:String)" />
+    <x:Property Name="DIRECTORIOACCES" Type="InArgument(x:String)">
+      <x:Property.Attributes>
+        <RequiredArgumentAttribute />
+      </x:Property.Attributes>
+    </x:Property>
+    <x:Property Name="ACCESINTERFAZ" Type="InArgument(ui:UiElement)">
+      <x:Property.Attributes>
+        <RequiredArgumentAttribute />
+      </x:Property.Attributes>
+    </x:Property>
+  </x:Members>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>SubirArchivoAcces_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Web.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Database.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.FTP.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>ID24Control3.1.Core</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="SubirArchivoAcces" sap:VirtualizedContainerService.HintSize="1282,2583" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Access - ID24  " HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="1162,2560" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InUiElement="[ACCESINTERFAZ]" OpenMode="Never" ScopeGuid="5f8367d9-30e8-4d4d-aab9-52f49284f3d4" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Hacer" sap:VirtualizedContainerService.HintSize="1160,2318" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="x:Boolean" Name="vistaInicio" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="1126,2258" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+              <TryCatch.Try>
+                <Sequence DisplayName="Intentar" sap:VirtualizedContainerService.HintSize="1124,1842" sap2010:WorkflowViewState.IdRef="Sequence_29">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Datos Externos - Origenes de datos - Archivo - Excel" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="1090,490" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_1" InteractionMode="HardwareEvents" ScopeIdentifier="5f8367d9-30e8-4d4d-aab9-52f49284f3d4" Shortcuts="[d(hk)][d(alt)]x[u(alt)][u(hk)][d(hk)]n[u(hk)][d(hk)]r[u(hk)][d(hk)]e[u(hk)]" Version="V5">
+                    <uix:NKeyboardShortcuts.VerifyOptions>
+                      <uix:VerifyExecutionOptions DisplayName="Destino de verificación" Mode="Appears">
+                        <uix:VerifyExecutionOptions.Retry>
+                          <InArgument x:TypeArguments="x:Boolean" />
+                        </uix:VerifyExecutionOptions.Retry>
+                        <uix:VerifyExecutionOptions.Target>
+                          <uix:TargetAnchorable ContentHash="mrLdzoZtIUOJdDN5HoSyPA" DesignTimeRectangle="8, 81, 764, 421" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;uia cls='NetUIScrollViewer' /&gt;" Guid="7af4b83f-e80a-45be-bd16-d7464fbc4d75" InformativeScreenshot="8a2192339922dda83baedd40170c213d.png" Reference="cBVRJg-10kSduseKBppc6w/4VbWxJx4bEmBu-Gt9f2zdg" ScopeSelectorArgument="&lt;wnd app='msaccess.exe' cls='NUIDialog' title='Obtener datos externos: Hoja de cálculo de Excel' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                        </uix:VerifyExecutionOptions.Target>
+                        <uix:VerifyExecutionOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionOptions.Timeout>
+                      </uix:VerifyExecutionOptions>
+                    </uix:NKeyboardShortcuts.VerifyOptions>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NKeyboardShortcuts>
+                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'Nombre de archivo'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="1090,242" sap2010:WorkflowViewState.IdRef="NTypeInto_2" ScopeIdentifier="5f8367d9-30e8-4d4d-aab9-52f49284f3d4" Text="[DIRECTORIOACCES]" Version="V4">
+                    <uix:NTypeInto.Target>
+                      <uix:TargetAnchorable CVScreenId="8c56263d-d00a-40b5-a993-038e9ce00ffd" ContentHash="5GfxZDxXn0SjlfKMzQISWw" CvElementArea="168, 126, 460, 22" CvType="InputBox" DesignTimeRectangle="171, 130, 455, 15" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;wnd aaname='Obtener datos externos: Hoja de cálculo de Excel' cls='NetUIHWND' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;wnd aaname='Nombre de archivo' cls='RICHEDIT60W' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="16df43ac-6ae0-4b86-8c66-c50e4fe5af1e" InformativeScreenshot="2f5f713ea842743ba7541a28f2969509.png" Reference="LLZatgZLB0Cd8vEqkc4KgA/WtVprqq62E-yZLppOTQDzQ" ScopeSelectorArgument="&lt;wnd app='msaccess.exe' cls='NUIDialog' title='Obtener datos externos: Hoja de cálculo de Excel' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="None">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                            <uix:Target CVScreenId="8c56263d-d00a-40b5-a993-038e9ce00ffd" CvTextArea="58, 128, 101, 11" CvTextArgument="Nombre de archivo:" CvType="Text" DesignTimeRectangle="58, 127, 102, 13" FuzzySelectorArgument="&lt;uia cls='NetUILabel' name='Nombre de archivo' role='Texto' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:fulltext='Nombre de archivo' /&gt;" Guid="23ef06ee-cb44-4d77-a07b-3dd83f1af398" SearchSteps="FuzzySelector, CV" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NTypeInto.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NTypeInto>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Cancelar'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="1090,190" sap2010:WorkflowViewState.IdRef="NClick_18" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="5f8367d9-30e8-4d4d-aab9-52f49284f3d4" Version="V4">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable CVScreenId="2745283a-fc09-4cd4-9d37-2daa748b335e" ContentHash="8vJU0NWkwUCmB5ck1KXOMw" CvElementArea="563, 509, 90, 26" CvTextArea="586, 516, 42, 13" CvTextArgument="Aceptar" CvType="Button" DesignTimeRectangle="563, 509, 90, 26" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;uia cls='NetUIButton' name='Aceptar' /&gt;" Guid="778b2521-1391-4715-a096-6686bcc977d0" InformativeScreenshot="9d85969f6ccd997383e79a7e32c85950.png" Reference="LLZatgZLB0Cd8vEqkc4KgA/BImsUVB-FEWUnmcW-Fym5A" ScopeSelectorArgument="&lt;wnd app='msaccess.exe' cls='NUIDialog' title='Obtener datos externos: Hoja de cálculo de Excel' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                            <uix:Target CVScreenId="2745283a-fc09-4cd4-9d37-2daa748b335e" CvElementArea="662, 509, 90, 26" CvTextArea="684, 516, 46, 11" CvTextArgument="Cancelar" CvType="Button" DesignTimeRectangle="662, 509, 90, 26" FuzzySelectorArgument="&lt;uia cls='NetUIButton' name='Cancelar' role='Botón' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:fulltext='Cancelar' /&gt;" Guid="29863f2b-73d3-4d42-a7ce-e4137aa1413c" SearchSteps="FuzzySelector, CV" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NClick.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NClick>
+                  <uix:NCheckState DisplayName="Comprobar el estado de la aplicación 'Asistente para importa'" EnableIfNotExists="False" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="1090,860" sap2010:WorkflowViewState.IdRef="NCheckState_3" ScopeIdentifier="5f8367d9-30e8-4d4d-aab9-52f49284f3d4" Timeout="25" Version="V4">
+                    <uix:NCheckState.IfExists>
+                      <Sequence DisplayName="El objetivo aparece." sap:VirtualizedContainerService.HintSize="1088,587" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <If Condition="[not String.IsNullOrWhiteSpace(HOJAINFO)]" sap:VirtualizedContainerService.HintSize="1054,57" sap2010:WorkflowViewState.IdRef="If_1">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <If.Then>
+                            <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="486,1044" sap2010:WorkflowViewState.IdRef="Sequence_11">
+                              <Sequence.Variables>
+                                <Variable x:TypeArguments="x:String" Name="selector_multiple" />
+                              </Sequence.Variables>
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <If Condition="[not HOJAINFO.Equals(&quot;Mail2World&quot;)]" DisplayName="SOLO EN CASO DE QUE NO VENGA MAIL 2 WORLD" sap:VirtualizedContainerService.HintSize="452,669" sap2010:WorkflowViewState.IdRef="If_3">
+                                <If.Then>
+                                  <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,432" sap2010:WorkflowViewState.IdRef="Sequence_25">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <Assign sap:VirtualizedContainerService.HintSize="416,179" sap2010:WorkflowViewState.IdRef="Assign_1">
+                                      <Assign.To>
+                                        <OutArgument x:TypeArguments="x:String">[selector_multiple]</OutArgument>
+                                      </Assign.To>
+                                      <Assign.Value>
+                                        <InArgument x:TypeArguments="x:String">[string.Format("&lt;wnd aaname='mx_FrmSelSheet' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' cls='OFormChild' /&gt;&lt;wnd aaname='Cuadrícula' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' cls='OGrid' /&gt;&lt;ctrl name='Cuadrícula' matching:name='fuzzy' fuzzylevel:name='0.0' role='table' /&gt;&lt;ctrl name='Fila 2' matching:name='fuzzy' fuzzylevel:name='0.0' role='row' /&gt;&lt;ctrl automationid='' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' name='Cuadro de edición' matching:name='fuzzy' fuzzylevel:name='0.0' role='editable text' text='{0}' /&gt;",HOJAINFO)]</InArgument>
+                                      </Assign.Value>
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </Assign>
+                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Asistente para importac…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,189" sap2010:WorkflowViewState.IdRef="NClick_9" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="5f8367d9-30e8-4d4d-aab9-52f49284f3d4" Version="V4">
+                                      <uix:NClick.Target>
+                                        <uix:TargetAnchorable CVScreenId="49eed8d0-b0e8-4b7d-b9a0-85c75ec9bb2e" ContentHash="p5TjmPpdnUKeDZZdVkwRRQ" CvTextArea="235, 116, 96, 11" CvTextArgument="[HOJAINFO]" CvType="Text" DesignTimeRectangle="233, 115, 341, 14" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="[selector_multiple]" Guid="db02b14e-8b82-4b51-aa2c-7baa4348e0f5" InformativeScreenshot="36891bb4fed57911a848308292957fd9.png" Reference="LLZatgZLB0Cd8vEqkc4KgA/GouAjl7aKESv_5lrH9o74g" ScopeSelectorArgument="&lt;wnd app='msaccess.exe' cls='OFormPopup' title='Asistente para importación de hojas de cálculo' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="None">
+                                          <uix:TargetAnchorable.Anchors>
+                                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                              <uix:Target CVScreenId="49eed8d0-b0e8-4b7d-b9a0-85c75ec9bb2e" CvTextArea="35, 9, 248, 15" CvTextArgument="Asistente para importación de hojas de cálculo" CvType="Text" DesignTimeRectangle="35, 9, 248, 15" ElementType="Text" Guid="fca3ba2f-f4f2-40ff-bfd1-8132556d93f0" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                                            </scg:List>
+                                          </uix:TargetAnchorable.Anchors>
+                                        </uix:TargetAnchorable>
+                                      </uix:NClick.Target>
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </uix:NClick>
+                                  </Sequence>
+                                </If.Then>
+                                <If.Else>
+                                  <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,94" sap2010:WorkflowViewState.IdRef="Sequence_26">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                  </Sequence>
+                                </If.Else>
+                              </If>
+                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'ReportFooter2 Sección, …'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,198" sap2010:WorkflowViewState.IdRef="NClick_10" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="5f8367d9-30e8-4d4d-aab9-52f49284f3d4" Version="V4">
+                                <uix:NClick.Target>
+                                  <uix:TargetAnchorable CVScreenId="5edfeb3c-9cb5-40ae-9b65-324ea47d58e1" ContentHash="5oSYgsjvaUWxZNv5jImzUQ" CvElementArea="577, 496, 89, 23" CvTextArea="589, 502, 60, 13" CvTextArgument="Siguiente &gt;" CvType="Button" DesignTimeRectangle="577, 497, 89, 23" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='ReportFooter2 Sección, Siguiente &amp;gt;' role='push button' /&gt;" Guid="d71778a1-bcf6-4a2c-b36e-2f076f51b7d0" InformativeScreenshot="0f37e8e1e03c49750ec95dd1bb318464.png" Reference="LLZatgZLB0Cd8vEqkc4KgA/f6rHlNvVuE2r4jV0zp8yfQ" ScopeSelectorArgument="&lt;wnd app='msaccess.exe' cls='OFormPopup' title='Asistente para importación de hojas de cálculo' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+                                    <uix:TargetAnchorable.Anchors>
+                                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                        <uix:Target CVScreenId="5edfeb3c-9cb5-40ae-9b65-324ea47d58e1" CvTextArea="35, 9, 249, 15" CvTextArgument="Asistente para importación de hojas de cálculo" CvType="Text" DesignTimeRectangle="35, 9, 248, 15" ElementType="Text" Guid="cdaa9e0e-ea6d-451b-8614-fc299658ecfa" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                                      </scg:List>
+                                    </uix:TargetAnchorable.Anchors>
+                                  </uix:TargetAnchorable>
+                                </uix:NClick.Target>
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </uix:NClick>
+                              <uix:NCheck Action="Check" DelayBefore="3" DisplayName="Check/Uncheck 'Primera fila contiene e…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,61" sap2010:WorkflowViewState.IdRef="NCheck_1" ScopeIdentifier="5f8367d9-30e8-4d4d-aab9-52f49284f3d4" Version="V4">
+                                <uix:NCheck.Target>
+                                  <uix:TargetAnchorable CVScreenId="5ab35537-c1eb-43aa-825f-b9ed740a78b1" ContentHash="tzFwKccqo0C03ONXCn0D-A" CvElementArea="36, 103, 15, 15" CvType="CheckBox" DesignTimeRectangle="38, 104, 15, 17" ElementType="CheckBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;ctrl name='Detail0 Sección, Primera fila contiene encabezados de columna' matching:name='fuzzy' fuzzylevel:name='0.0' role='check box' automationid='' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' text='checked' check:fulltext='Detail0 Sección, Primera fila contiene encabezados de columna' /&gt;" Guid="a24da894-b738-47c0-b5af-293a3d1ba490" InformativeScreenshot="dd8e875a2d5408ec04c641fd7e7fed87.png" Reference="LLZatgZLB0Cd8vEqkc4KgA/5TB99lpl9E-FOgSvBPnzjA" ScopeSelectorArgument="&lt;wnd app='msaccess.exe' cls='OFormPopup' title='Asistente para importación de hojas de cálculo' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="None">
+                                    <uix:TargetAnchorable.Anchors>
+                                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                        <uix:Target CVScreenId="5ab35537-c1eb-43aa-825f-b9ed740a78b1" CvElementArea="52, 99, 290, 24" CvType="InputBox" DesignTimeRectangle="53, 101, 287, 21" ElementType="Text" FuzzySelectorArgument="&lt;ctrl name='Primera fila contiene encabezados de columna' matching:name='fuzzy' fuzzylevel:name='0.0' role='text' automationid='' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Primera fila contiene encabezados de columna' /&gt;" Guid="3c272608-a2d3-4000-ad66-9ea139f10a12" SearchSteps="FuzzySelector, CV" />
+                                      </scg:List>
+                                    </uix:TargetAnchorable.Anchors>
+                                  </uix:TargetAnchorable>
+                                </uix:NCheck.Target>
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </uix:NCheck>
+                              <Parallel sap:VirtualizedContainerService.HintSize="452,52" sap2010:WorkflowViewState.IdRef="Parallel_2">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <uix:NCheckState DisplayName="Comprobar el estado de la aplicación 'La primera fila contien…'" EnableIfNotExists="False" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="497,634" sap2010:WorkflowViewState.IdRef="NCheckState_7" ScopeIdentifier="5f8367d9-30e8-4d4d-aab9-52f49284f3d4" Timeout="15" Version="V4">
+                                  <uix:NCheckState.IfExists>
+                                    <Sequence DisplayName="El objetivo aparece." sap:VirtualizedContainerService.HintSize="455,380" sap2010:WorkflowViewState.IdRef="Sequence_17">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                      <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="416,127" sap2010:WorkflowViewState.IdRef="WriteLine_5" Text="0001" />
+                                      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Asistente para importac…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,189" sap2010:WorkflowViewState.IdRef="NClick_13" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="5f8367d9-30e8-4d4d-aab9-52f49284f3d4" Version="V4">
+                                        <uix:NClick.Target>
+                                          <uix:TargetAnchorable CVScreenId="b26b2696-d504-43d7-9141-d064b6b00a05" ContentHash="R58WxSlv7kaFDkfGu0q87Q" CvElementArea="376, 154, 66, 27" CvTextArea="386, 161, 44, 15" CvTextArgument="Aceptar" CvType="Button" DesignTimeRectangle="377, 155, 64, 24" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;uia automationid='2' cls='NetUIButton' name='Aceptar' /&gt;" Guid="9b8a624a-d8bd-48b6-8fc2-2d371bbe5c5d" InformativeScreenshot="99130a7f91d2eec5e3f225816fa27f4f.png" Reference="LLZatgZLB0Cd8vEqkc4KgA/WPCdfQLs_kucxhX5dCSsuw" ScopeSelectorArgument="&lt;wnd app='msaccess.exe' cls='NUIDialog' title='Asistente para importación de hojas de cálculo' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+                                            <uix:TargetAnchorable.Anchors>
+                                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                <uix:Target CVScreenId="b26b2696-d504-43d7-9141-d064b6b00a05" CvTextArea="24, 36, 402, 17" CvTextArgument="Asistente para importación de hojas de cálculo" CvType="Text" DesignTimeRectangle="26, 31, 401, 26" FuzzySelectorArgument="&lt;uia cls='NetUILabel' name='Asistente para importación de hojas de cálculo' role='Texto' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:fulltext='Asistente para importación de hojas de cálculo' /&gt;" Guid="a83844e2-2fe4-4ce5-9306-068e0b9eff8c" SearchSteps="FuzzySelector, CV" />
+                                              </scg:List>
+                                            </uix:TargetAnchorable.Anchors>
+                                          </uix:TargetAnchorable>
+                                        </uix:NClick.Target>
+                                      </uix:NClick>
+                                    </Sequence>
+                                  </uix:NCheckState.IfExists>
+                                  <uix:NCheckState.IfNotExists>
+                                    <Sequence DisplayName="El objetivo no aparece." sap:VirtualizedContainerService.HintSize="450,92" sap2010:WorkflowViewState.IdRef="Sequence_18">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </Sequence>
+                                  </uix:NCheckState.IfNotExists>
+                                  <uix:NCheckState.Target>
+                                    <uix:TargetAnchorable CVScreenId="b26b2696-d504-43d7-9141-d064b6b00a05" ContentHash="YQQH8KEku0ug-xd6ePxsdA" CvTextArea="24, 36, 402, 17" CvTextArgument="Asistente para importación de hojas de cálculo" CvType="Text" DesignTimeRectangle="26, 31, 401, 26" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;uia cls='NetUILabel' name='Asistente para importación de hojas de cálculo' /&gt;" Guid="4dbe2692-439f-4694-8523-9badffb0276f" InformativeScreenshot="cc504ee7810b2b564de0091bdd6bbcbf.png" Reference="LLZatgZLB0Cd8vEqkc4KgA/SWcncMsHOEW-IkWXb4a5Mw" ScopeSelectorArgument="&lt;wnd app='msaccess.exe' cls='NUIDialog' title='Asistente para importación de hojas de cálculo' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+                                      <uix:TargetAnchorable.Anchors>
+                                        <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                          <uix:Target CVScreenId="b26b2696-d504-43d7-9141-d064b6b00a05" CvTextArea="66, 79, 359, 15" CvTextArgument="La primera fila contiene algunos datos que no se pueden usar como" CvType="Text" DesignTimeRectangle="66, 79, 359, 15" ElementType="Text" Guid="d83b9a6d-1cff-4a74-8386-6e9d45d5a9eb" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                                        </scg:List>
+                                      </uix:TargetAnchorable.Anchors>
+                                    </uix:TargetAnchorable>
+                                  </uix:NCheckState.Target>
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                </uix:NCheckState>
+                                <uix:NCheckState DisplayName="Comprobar el estado de la aplicación 'La primera fila contien…'" EnableIfNotExists="False" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="497,634" sap2010:WorkflowViewState.IdRef="NCheckState_5" ScopeIdentifier="5f8367d9-30e8-4d4d-aab9-52f49284f3d4" Timeout="15" Version="V4">
+                                  <uix:NCheckState.IfExists>
+                                    <Sequence DisplayName="El objetivo aparece." sap:VirtualizedContainerService.HintSize="455,380" sap2010:WorkflowViewState.IdRef="Sequence_13">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                      <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="416,127" sap2010:WorkflowViewState.IdRef="WriteLine_6" Text="0002" />
+                                      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Aceptar'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,189" sap2010:WorkflowViewState.IdRef="NClick_11" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="5f8367d9-30e8-4d4d-aab9-52f49284f3d4" Version="V4">
+                                        <uix:NClick.Target>
+                                          <uix:TargetAnchorable CVScreenId="6fbc827b-760b-438a-b938-dc03d3eb68c0" ContentHash="FjQsDeChR0W6saNOhZiIfA" CvElementArea="493, 85, 87, 23" CvTextArea="515, 91, 42, 13" CvTextArgument="Aceptar" CvType="Button" DesignTimeRectangle="493, 85, 87, 23" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlid='2' title='Aceptar' /&gt;" Guid="d5b77486-5635-47b5-ae58-83f4095cc88d" InformativeScreenshot="c66d24f21aae685106c432638e64ed60.png" Reference="LLZatgZLB0Cd8vEqkc4KgA/K7cQRG5zmkmD4tvoIpnyjQ" ScopeSelectorArgument="&lt;wnd app='msaccess.exe' cls='#32770' title='Asistente para importación de hojas de cálculo' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+                                            <uix:TargetAnchorable.Anchors>
+                                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                <uix:Target CVScreenId="6fbc827b-760b-438a-b938-dc03d3eb68c0" CvTextArea="72, 55, 979, 11" CvTextArgument="La primera fila contiene algunos datos que no se pueden usar como nombres de campo válidos para Access. En estos casos, el asistente asignará automáticamente nombres de campo válidos." CvType="Text" DesignTimeRectangle="73, 54, 980, 15" ElementType="Text" FuzzySelectorArgument="&lt;wnd ctrlid='4001' title='La primera fila contiene algunos datos que no se pueden usar com*' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' fuzzylevel:title='0.0' check:text='La primera fila contiene algunos datos que no se pueden usar como nombres de campo válidos para Access. En estos casos, el asistente asignará automáticamente nombres de campo válidos.' /&gt;" Guid="41099e38-fe98-42fa-88ad-2fa7a5af0389" SearchSteps="FuzzySelector, CV" />
+                                              </scg:List>
+                                            </uix:TargetAnchorable.Anchors>
+                                          </uix:TargetAnchorable>
+                                        </uix:NClick.Target>
+                                      </uix:NClick>
+                                    </Sequence>
+                                  </uix:NCheckState.IfExists>
+                                  <uix:NCheckState.IfNotExists>
+                                    <Sequence DisplayName="El objetivo no aparece." sap:VirtualizedContainerService.HintSize="450,92" sap2010:WorkflowViewState.IdRef="Sequence_14">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </Sequence>
+                                  </uix:NCheckState.IfNotExists>
+                                  <uix:NCheckState.Target>
+                                    <uix:TargetAnchorable CVScreenId="f0f0d6b0-3982-43e5-a2e5-9750c0747a0b" ContentHash="MsKc5wBdd0GrrNp3AwVm_w" CvTextArea="72, 55, 979, 11" CvTextArgument="La primera fila contiene algunos datos que no se pueden usar como nombres de campo válidos para Access. En estos casos, el asistente asignará automáticamente nombres de campo válidos." CvType="Text" DesignTimeRectangle="73, 54, 980, 15" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlid='4001' title='La primera fila contiene algunos datos que no se pueden usar com*' /&gt;" Guid="f0ea4321-8f8b-4b2b-a9fc-20e40e918900" InformativeScreenshot="a8453713ff78c7a3518b766e48544679.png" Reference="LLZatgZLB0Cd8vEqkc4KgA/f7y9bb5lwEiwlS-sbKU2rg" ScopeSelectorArgument="&lt;wnd app='msaccess.exe' cls='#32770' title='Asistente para importación de hojas de cálculo' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+                                      <uix:TargetAnchorable.Anchors>
+                                        <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                          <uix:Target CVScreenId="f0f0d6b0-3982-43e5-a2e5-9750c0747a0b" CvTextArea="14, 9, 248, 15" CvTextArgument="Asistente para importación de hojas de cálculo" CvType="Text" DesignTimeRectangle="14, 9, 248, 15" ElementType="Text" Guid="22cb824f-3e03-4bd3-89c2-63d99a905cea" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                                        </scg:List>
+                                      </uix:TargetAnchorable.Anchors>
+                                    </uix:TargetAnchorable>
+                                  </uix:NCheckState.Target>
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                </uix:NCheckState>
+                              </Parallel>
+                            </Sequence>
+                          </If.Then>
+                          <If.Else>
+                            <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="486,94" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                            </Sequence>
+                          </If.Else>
+                        </If>
+                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Siguiente '" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="1054,57" sap2010:WorkflowViewState.IdRef="NClick_6" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="5f8367d9-30e8-4d4d-aab9-52f49284f3d4" Version="V4">
+                          <uix:NClick.Target>
+                            <uix:TargetAnchorable CVScreenId="5109b1a4-2838-4ec8-a7e8-adcda4da29dd" ContentHash="9KTJzlC2lE6cuukCRE7b7g" CvElementArea="676, 496, 86, 23" CvTextArea="695, 502, 45, 12" CvTextArgument="Finalizar" CvType="Button" DesignTimeRectangle="677, 497, 85, 23" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Finalizar' role='push button' /&gt;" Guid="1e4f1f82-b595-4a07-9721-11089dfdbad4" InformativeScreenshot="90b715db9a9ffd2a5152472203f0564d.png" Reference="LLZatgZLB0Cd8vEqkc4KgA/11Jid_rjokmudjlPSqC0uw" ScopeSelectorArgument="&lt;wnd app='msaccess.exe' cls='OFormPopup' title='Asistente para importación de hojas de cálculo' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+                              <uix:TargetAnchorable.Anchors>
+                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                  <uix:Target CVScreenId="5109b1a4-2838-4ec8-a7e8-adcda4da29dd" CvElementArea="577, 496, 89, 23" CvTextArea="589, 502, 60, 13" CvTextArgument="Siguiente &gt;" CvType="Button" DesignTimeRectangle="577, 497, 89, 23" ElementType="Button" FuzzySelectorArgument="&lt;ctrl name='Siguiente &amp;gt;' role='push button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Siguiente &amp;gt;' /&gt;" Guid="1e791a78-8f1c-4fe8-bf2a-2962dc2fffdb" SearchSteps="FuzzySelector, CV" />
+                                </scg:List>
+                              </uix:TargetAnchorable.Anchors>
+                            </uix:TargetAnchorable>
+                          </uix:NClick.Target>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </uix:NClick>
+                        <Parallel sap:VirtualizedContainerService.HintSize="1054,119" sap2010:WorkflowViewState.IdRef="Parallel_1">
+                          <uix:NCheckState DisplayName="Comprobar el estado de la aplicación 'La primera fila contien…'" EnableIfNotExists="False" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="240,40" sap2010:WorkflowViewState.IdRef="NCheckState_8" ScopeIdentifier="5f8367d9-30e8-4d4d-aab9-52f49284f3d4" Timeout="20" Version="V4">
+                            <uix:NCheckState.IfExists>
+                              <Sequence DisplayName="El objetivo aparece." sap:VirtualizedContainerService.HintSize="450,364" sap2010:WorkflowViewState.IdRef="Sequence_19">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="416,123" sap2010:WorkflowViewState.IdRef="WriteLine_1" Text="1" />
+                                <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Asistente para importac…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,181" sap2010:WorkflowViewState.IdRef="NClick_14" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="5f8367d9-30e8-4d4d-aab9-52f49284f3d4" Version="V4">
+                                  <uix:NClick.Target>
+                                    <uix:TargetAnchorable CVScreenId="1eafdc5b-685d-47c9-b2e2-0c5245b0ff02" ContentHash="1B_A7EvZQUmHD5U4qyD5bg" CvElementArea="376, 154, 66, 27" CvTextArea="386, 161, 44, 15" CvTextArgument="Aceptar" CvType="Button" DesignTimeRectangle="377, 155, 64, 24" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;uia automationid='2' cls='NetUIButton' name='Aceptar' /&gt;" Guid="53fa94ed-69f3-48c5-a3b7-524c1e22d567" InformativeScreenshot="95431d7fd3abdc205dee7289033acab2.png" Reference="LLZatgZLB0Cd8vEqkc4KgA/gDTCiBgQdkyTPRIBY0PaFg" ScopeSelectorArgument="&lt;wnd app='msaccess.exe' cls='NUIDialog' title='Asistente para importación de hojas de cálculo' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+                                      <uix:TargetAnchorable.Anchors>
+                                        <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                          <uix:Target CVScreenId="1eafdc5b-685d-47c9-b2e2-0c5245b0ff02" CvTextArea="24, 36, 402, 17" CvTextArgument="Asistente para importación de hojas de cálculo" CvType="Text" DesignTimeRectangle="26, 31, 401, 26" FuzzySelectorArgument="&lt;uia cls='NetUILabel' name='Asistente para importación de hojas de cálculo' role='Texto' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:fulltext='Asistente para importación de hojas de cálculo' /&gt;" Guid="49ba02de-cd64-4673-91fe-81f820c46ebd" SearchSteps="FuzzySelector, CV" />
+                                        </scg:List>
+                                      </uix:TargetAnchorable.Anchors>
+                                    </uix:TargetAnchorable>
+                                  </uix:NClick.Target>
+                                </uix:NClick>
+                              </Sequence>
+                            </uix:NCheckState.IfExists>
+                            <uix:NCheckState.IfNotExists>
+                              <Sequence DisplayName="El objetivo no aparece." sap:VirtualizedContainerService.HintSize="450,92" sap2010:WorkflowViewState.IdRef="Sequence_20">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </Sequence>
+                            </uix:NCheckState.IfNotExists>
+                            <uix:NCheckState.Target>
+                              <uix:TargetAnchorable ContentHash="Ao-s4ONdgkSGqh_v6yBK1A" DesignTimeRectangle="67, 77, 359, 48" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;uia automationid='4001' cls='NetUILabel' name='La primera fila contiene algunos datos que no se pueden usar como nombres de campo válidos para Access. En estos casos, el asistente asignará automáticamente nombres de campo válidos.' /&gt;" Guid="5a388717-e0d8-4c11-a4ce-13f10a32c61e" InformativeScreenshot="06f64a069bf05f9da5916beec6c68cda.png" Reference="LLZatgZLB0Cd8vEqkc4KgA/Oxq5Y-6SJEKYm5hHSc9SBA" ScopeSelectorArgument="&lt;wnd app='msaccess.exe' cls='NUIDialog' title='Asistente para importación de hojas de cálculo' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None" />
+                            </uix:NCheckState.Target>
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                          </uix:NCheckState>
+                          <uix:NCheckState DisplayName="Comprobar el estado de la aplicación '¿Desea sobrescribir la …(1)'" EnableIfNotExists="False" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="240,40" sap2010:WorkflowViewState.IdRef="NCheckState_6" ScopeIdentifier="5f8367d9-30e8-4d4d-aab9-52f49284f3d4" Timeout="20" Version="V4">
+                            <uix:NCheckState.IfExists>
+                              <Sequence DisplayName="El objetivo aparece." sap:VirtualizedContainerService.HintSize="450,364" sap2010:WorkflowViewState.IdRef="Sequence_15">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="416,123" sap2010:WorkflowViewState.IdRef="WriteLine_2" Text="2" />
+                                <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click '&amp;Sí'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,181" sap2010:WorkflowViewState.IdRef="NClick_12" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="5f8367d9-30e8-4d4d-aab9-52f49284f3d4" Version="V4">
+                                  <uix:NClick.Target>
+                                    <uix:TargetAnchorable CVScreenId="5c517ce3-0dbd-4110-bd1b-c9c8537aa097" ContentHash="q8smmybatE2vJZ4vkEWcXw" CvElementArea="130, 85, 87, 23" CvTextArea="168, 90, 11, 12" CvTextArgument="Sí" CvType="Button" DesignTimeRectangle="130, 85, 87, 23" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlid='6' title='&amp;amp;Sí' /&gt;" Guid="9b761ea4-41b1-4495-92c5-39e0948eb672" InformativeScreenshot="b7f9bb07b4ab53c073e1eb029c887cfb.png" Reference="LLZatgZLB0Cd8vEqkc4KgA/mpFSPcHtY0iuiLO4sXGKHw" ScopeSelectorArgument="&lt;wnd app='msaccess.exe' cls='#32770' title='Asistente para importación de hojas de cálculo' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+                                      <uix:TargetAnchorable.Anchors>
+                                        <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                          <uix:Target CVScreenId="5c517ce3-0dbd-4110-bd1b-c9c8537aa097" CvTextArea="14, 9, 248, 15" CvTextArgument="Asistente para importación de hojas de cálculo" CvType="Text" DesignTimeRectangle="14, 9, 248, 15" ElementType="Text" Guid="1f105307-b812-4a9a-aae2-5f6984e081ca" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                                        </scg:List>
+                                      </uix:TargetAnchorable.Anchors>
+                                    </uix:TargetAnchorable>
+                                  </uix:NClick.Target>
+                                </uix:NClick>
+                              </Sequence>
+                            </uix:NCheckState.IfExists>
+                            <uix:NCheckState.IfNotExists>
+                              <Sequence DisplayName="El objetivo no aparece." sap:VirtualizedContainerService.HintSize="450,92" sap2010:WorkflowViewState.IdRef="Sequence_16">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </Sequence>
+                            </uix:NCheckState.IfNotExists>
+                            <uix:NCheckState.Target>
+                              <uix:TargetAnchorable CVScreenId="5c517ce3-0dbd-4110-bd1b-c9c8537aa097" ContentHash="fcSidL9YBUi-652dlPDvOQ" CvTextArea="72, 55, 359, 13" CvTextArgument="¿Desea sobrescribir la tabla o consulta existente &quot;Diseño -SW-FP-GB&quot;?" CvType="Text" DesignTimeRectangle="73, 54, 359, 15" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlid='4001' title='¿Desea sobrescribir la tabla o consulta existente *' /&gt;" Guid="45f6318b-29e5-4abb-84f8-95c89f3525f4" InformativeScreenshot="0baad05329edf447e33378291227aaa9.png" Reference="LLZatgZLB0Cd8vEqkc4KgA/nQakpqz-oE-WL0RO6houPQ" ScopeSelectorArgument="&lt;wnd app='msaccess.exe' cls='#32770' title='Asistente para importación de hojas de cálculo' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                    <uix:Target CVScreenId="5c517ce3-0dbd-4110-bd1b-c9c8537aa097" CvTextArea="14, 9, 248, 15" CvTextArgument="Asistente para importación de hojas de cálculo" CvType="Text" DesignTimeRectangle="14, 9, 248, 15" ElementType="Text" Guid="d0885183-2859-4e2c-86fe-0274c14e196c" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NCheckState.Target>
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                          </uix:NCheckState>
+                          <uix:NCheckState DisplayName="Comprobar el estado de la aplicación '¿Desea sobrescribir la …'" EnableIfNotExists="False" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="240,40" sap2010:WorkflowViewState.IdRef="NCheckState_4" ScopeIdentifier="5f8367d9-30e8-4d4d-aab9-52f49284f3d4" Timeout="20" Version="V4">
+                            <uix:NCheckState.IfExists>
+                              <Sequence DisplayName="El objetivo aparece." sap:VirtualizedContainerService.HintSize="450,364" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="416,123" sap2010:WorkflowViewState.IdRef="WriteLine_3" Text="3" />
+                                <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'No'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,181" sap2010:WorkflowViewState.IdRef="NClick_8" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="5f8367d9-30e8-4d4d-aab9-52f49284f3d4" Version="V4">
+                                  <uix:NClick.Target>
+                                    <uix:TargetAnchorable CVScreenId="7ecf4eb2-0c31-438f-9b02-b9a08850943a" ContentHash="Cfb_nUOePkmoegT-4s4pDA" CvElementArea="303, 138, 66, 26" CvTextArea="329, 145, 13, 13" CvTextArgument="Sí" CvType="Button" DesignTimeRectangle="304, 139, 64, 24" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;uia automationid='6' cls='NetUIButton' name='Sí' /&gt;" Guid="fa8fdc63-4bc6-4a28-833a-f4f763760012" InformativeScreenshot="f0f3d03dbaa287da3a6db098e66d7c9e.png" Reference="LLZatgZLB0Cd8vEqkc4KgA/xHrufmKJD0mZPi15Nbo4uw" ScopeSelectorArgument="&lt;wnd app='msaccess.exe' cls='NUIDialog' title='Asistente para importación de hojas de cálculo' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+                                      <uix:TargetAnchorable.Anchors>
+                                        <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                          <uix:Target CVScreenId="7ecf4eb2-0c31-438f-9b02-b9a08850943a" CvElementArea="376, 138, 65, 26" CvTextArea="400, 145, 17, 12" CvTextArgument="No" CvType="Button" DesignTimeRectangle="377, 139, 64, 24" FuzzySelectorArgument="&lt;uia automationid='2' cls='NetUIButton' name='No' role='Botón' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' matching:name='fuzzy' fuzzylevel:name='0.0' check:fulltext='No' /&gt;" Guid="33e27466-4fb0-4eca-b9f1-68f2a5bce9eb" SearchSteps="FuzzySelector, CV" />
+                                        </scg:List>
+                                      </uix:TargetAnchorable.Anchors>
+                                    </uix:TargetAnchorable>
+                                  </uix:NClick.Target>
+                                </uix:NClick>
+                              </Sequence>
+                            </uix:NCheckState.IfExists>
+                            <uix:NCheckState.IfNotExists>
+                              <Sequence DisplayName="El objetivo no aparece." sap:VirtualizedContainerService.HintSize="450,92" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </Sequence>
+                            </uix:NCheckState.IfNotExists>
+                            <uix:NCheckState.Target>
+                              <uix:TargetAnchorable ContentHash="db9NMUXbjEyb8_H5sRaEmQ" DesignTimeRectangle="67, 77, 250, 32" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;uia automationid='4001' cls='NetUILabel' name='¿Desea sobrescribir la tabla o consulta existente “*”?' /&gt;" Guid="49e4fb28-8501-44a3-8221-1c051b0e60d3" InformativeScreenshot="f0b561071d4609cf2d459f33c4ff8c59.png" Reference="LLZatgZLB0Cd8vEqkc4KgA/DSHtPFIax0u42HALZrxKKA" ScopeSelectorArgument="&lt;wnd app='msaccess.exe' cls='NUIDialog' title='Asistente para importación de hojas de cálculo' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None" />
+                            </uix:NCheckState.Target>
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                          </uix:NCheckState>
+                          <uix:NCheckState DisplayName="Comprobar el estado de la aplicación 'La primera fila contien…(4)'" EnableIfNotExists="False" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="240,40" sap2010:WorkflowViewState.IdRef="NCheckState_9" ScopeIdentifier="5f8367d9-30e8-4d4d-aab9-52f49284f3d4" Timeout="20" Version="V4">
+                            <uix:NCheckState.IfExists>
+                              <Sequence DisplayName="El objetivo aparece." sap:VirtualizedContainerService.HintSize="452,380" sap2010:WorkflowViewState.IdRef="Sequence_21">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="416,127" sap2010:WorkflowViewState.IdRef="WriteLine_7" Text="4" />
+                                <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Aceptar(2)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,189" sap2010:WorkflowViewState.IdRef="NClick_15" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="5f8367d9-30e8-4d4d-aab9-52f49284f3d4" Version="V4">
+                                  <uix:NClick.Target>
+                                    <uix:TargetAnchorable CVScreenId="667ccb49-96a5-4baa-8a53-55d36d946d2a" ContentHash="vgweHQiu1U6xdp8M64KFwQ" CvElementArea="493, 85, 87, 23" CvTextArea="515, 91, 42, 13" CvTextArgument="Aceptar" CvType="Button" DesignTimeRectangle="493, 85, 87, 23" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlid='2' title='Aceptar' /&gt;" Guid="3fe0b498-ecff-4c54-9b16-f69ce8d1cb64" InformativeScreenshot="dfdc094a2744a380333250b9dc585fbc.png" Reference="LLZatgZLB0Cd8vEqkc4KgA/cz71erEPJkuf0Z8Rju1Dvw" ScopeSelectorArgument="&lt;wnd app='msaccess.exe' cls='#32770' title='Asistente para importación de hojas de cálculo' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+                                      <uix:TargetAnchorable.Anchors>
+                                        <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                          <uix:Target CVScreenId="667ccb49-96a5-4baa-8a53-55d36d946d2a" CvTextArea="14, 9, 248, 15" CvTextArgument="Asistente para importación de hojas de cálculo" CvType="Text" DesignTimeRectangle="14, 9, 248, 15" ElementType="Text" Guid="4714e7e7-e1dd-4687-8b18-daff8afb618e" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                                        </scg:List>
+                                      </uix:TargetAnchorable.Anchors>
+                                    </uix:TargetAnchorable>
+                                  </uix:NClick.Target>
+                                </uix:NClick>
+                              </Sequence>
+                            </uix:NCheckState.IfExists>
+                            <uix:NCheckState.IfNotExists>
+                              <Sequence DisplayName="El objetivo no aparece." sap:VirtualizedContainerService.HintSize="450,92" sap2010:WorkflowViewState.IdRef="Sequence_22">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </Sequence>
+                            </uix:NCheckState.IfNotExists>
+                            <uix:NCheckState.Target>
+                              <uix:TargetAnchorable CVScreenId="667ccb49-96a5-4baa-8a53-55d36d946d2a" ContentHash="n9ntmNZXs0qs3dhFOVLUAQ" CvTextArea="72, 55, 979, 11" CvTextArgument="La primera fila contiene algunos datos que no se pueden usar como nombres de campo válidos para Access. En estos casos, el asistente asignará automáticamente nombres de campo válidos." CvType="Text" DesignTimeRectangle="73, 54, 980, 15" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlid='4001' title='La primera fila contiene algunos datos que no se pueden usar com*' /&gt;" Guid="bd2b65f6-5508-4317-aa1c-3c0401f862ea" InformativeScreenshot="7dfb2e62fd4adf3579af8c9fb9d65357.png" Reference="LLZatgZLB0Cd8vEqkc4KgA/a28VdfDizUec7CO9OYcVWQ" ScopeSelectorArgument="&lt;wnd app='msaccess.exe' cls='#32770' title='Asistente para importación de hojas de cálculo' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                    <uix:Target CVScreenId="667ccb49-96a5-4baa-8a53-55d36d946d2a" CvTextArea="14, 9, 248, 15" CvTextArgument="Asistente para importación de hojas de cálculo" CvType="Text" DesignTimeRectangle="14, 9, 248, 15" ElementType="Text" Guid="51c72c58-5902-49f1-b197-2b0737395b71" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NCheckState.Target>
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                          </uix:NCheckState>
+                        </Parallel>
+                        <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="1054,123" sap2010:WorkflowViewState.IdRef="WriteLine_4" Text="Exit Paralell" />
+                        <Delay Duration="00:00:10" sap:VirtualizedContainerService.HintSize="1054,123" sap2010:WorkflowViewState.IdRef="Delay_1" />
+                        <uix:NCheckState DisplayName="Comprobar el estado de la aplicación '¿Desea guardar estos pa…'" EnableIfNotExists="False" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="1054,48" sap2010:WorkflowViewState.IdRef="NCheckState_2" ScopeIdentifier="5f8367d9-30e8-4d4d-aab9-52f49284f3d4" Timeout="25" Version="V4">
+                          <uix:NCheckState.IfExists>
+                            <Sequence DisplayName="El objetivo aparece." sap:VirtualizedContainerService.HintSize="450,241" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Guardar pasos de import…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,181" sap2010:WorkflowViewState.IdRef="NClick_7" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="5f8367d9-30e8-4d4d-aab9-52f49284f3d4" Version="V4">
+                                <uix:NClick.Target>
+                                  <uix:TargetAnchorable CVScreenId="4e0f7226-5956-40e2-8d96-fbbf7246eb31" ContentHash="cyxapEPZd0mrItADhhAR7Q" CvElementArea="662, 509, 90, 25" CvTextArea="690, 516, 33, 11" CvTextArgument="Cerrar" CvType="Button" DesignTimeRectangle="662, 509, 90, 26" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;uia cls='NetUIButton' name='Cerrar' /&gt;" Guid="aab2d878-7532-4afe-812b-dad7e06a6655" InformativeScreenshot="52bdbd290fdbbc8b9406b1f6dddc3934.png" Reference="LLZatgZLB0Cd8vEqkc4KgA/SbWmp3jHOk6EEWEPXciUYA" ScopeSelectorArgument="&lt;wnd app='msaccess.exe' cls='NUIDialog' title='Obtener datos externos: Hoja de cálculo de Excel' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+                                    <uix:TargetAnchorable.Anchors>
+                                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                        <uix:Target CVScreenId="4e0f7226-5956-40e2-8d96-fbbf7246eb31" CvElementArea="57, 184, 15, 15" CvTextArea="77, 185, 158, 14" CvTextArgument="Guardar pasos de importación" CvType="CheckBox" DesignTimeRectangle="58, 184, 178, 16" FuzzySelectorArgument="&lt;uia cls='NetUICheckbox' name='Guardar pasos de importación' role='Casilla' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:fulltext='Guardar pasos de importación' /&gt;" Guid="5ff9de8b-8313-4b37-af2e-e58db0316246" SearchSteps="FuzzySelector, CV" />
+                                      </scg:List>
+                                    </uix:TargetAnchorable.Anchors>
+                                  </uix:TargetAnchorable>
+                                </uix:NClick.Target>
+                              </uix:NClick>
+                            </Sequence>
+                          </uix:NCheckState.IfExists>
+                          <uix:NCheckState.IfNotExists>
+                            <Sequence DisplayName="El objetivo no aparece." sap:VirtualizedContainerService.HintSize="450,92" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                            </Sequence>
+                          </uix:NCheckState.IfNotExists>
+                          <uix:NCheckState.Target>
+                            <uix:TargetAnchorable CVScreenId="4e0f7226-5956-40e2-8d96-fbbf7246eb31" ContentHash="t7J69wz51keKf80_1Ju5SQ" CvTextArea="33, 48, 242, 17" CvTextArgument="Guardar los pasos de la importación" CvType="Text" DesignTimeRectangle="33, 31, 242, 49" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;uia cls='NetUILabel' name='Guardar los pasos de la importación' role='Texto' /&gt;" Guid="d1e7f2bb-b966-4fa5-bd3c-8bd420b0ebf2" InformativeScreenshot="2ec26657ab388e1e26da444078f826bc.png" Reference="LLZatgZLB0Cd8vEqkc4KgA/5Ez0V5dRBkCxJHj7BGKaCg" ScopeSelectorArgument="&lt;wnd app='msaccess.exe' cls='NUIDialog' title='Obtener datos externos: Hoja de cálculo de Excel' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+                              <uix:TargetAnchorable.Anchors>
+                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                  <uix:Target CVScreenId="4e0f7226-5956-40e2-8d96-fbbf7246eb31" CvTextArea="33, 154, 608, 13" CvTextArgument="¿Desea guardar estos pasos de importación? Esto le permitirá repetir rápidamente la operación sin utilizar el asistente." CvType="Text" DesignTimeRectangle="33, 133, 609, 33" FuzzySelectorArgument="&lt;uia cls='NetUILabel' name='¿Desea guardar estos pasos de importación? Esto le permitirá repetir rápidamente la operación sin utilizar el asistente.' role='Texto' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:fulltext='¿Desea guardar estos pasos de importación? Esto le permitirá repetir rápidamente la operación sin utilizar el asistente.' /&gt;" Guid="66c42315-d792-46f4-8f44-72450f6c693a" SearchSteps="FuzzySelector, CV" />
+                                </scg:List>
+                              </uix:TargetAnchorable.Anchors>
+                            </uix:TargetAnchorable>
+                          </uix:NCheckState.Target>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </uix:NCheckState>
+                      </Sequence>
+                    </uix:NCheckState.IfExists>
+                    <uix:NCheckState.IfNotExists>
+                      <Sequence DisplayName="El objetivo no aparece." sap:VirtualizedContainerService.HintSize="450,92" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </Sequence>
+                    </uix:NCheckState.IfNotExists>
+                    <uix:NCheckState.Target>
+                      <uix:TargetAnchorable CVScreenId="86ce5c28-5f89-4db8-b85c-48cfb6aeeaa1" ContentHash="OhGT8Qfudkm2Mo2Yyq6WvQ" CvTextArea="35, 9, 248, 15" CvTextArgument="Asistente para importación de hojas de cálculo" CvType="Text" DesignTimeRectangle="35, 9, 248, 15" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="d7e79f71-5d23-4168-af81-958eaa917178" InformativeScreenshot="f9fb4f54db2d5612a3c57731604c2409.png" Reference="LLZatgZLB0Cd8vEqkc4KgA/XJbYLyUtVEizboYjJ88A4A" ScopeSelectorArgument="&lt;wnd app='msaccess.exe' cls='OFormPopup' title='Asistente para importación de hojas de cálculo' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="None">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                            <uix:Target CVScreenId="86ce5c28-5f89-4db8-b85c-48cfb6aeeaa1" CvElementArea="676, 496, 86, 24" CvTextArea="695, 502, 45, 12" CvTextArgument="Finalizar" CvType="Button" DesignTimeRectangle="677, 497, 85, 23" ElementType="Button" FuzzySelectorArgument="&lt;ctrl name='Finalizar' role='push button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Finalizar' /&gt;" Guid="721c4f7e-7474-40ae-9d13-aa1f111fd019" SearchSteps="FuzzySelector, CV" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NCheckState.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NCheckState>
+                </Sequence>
+              </TryCatch.Try>
+              <TryCatch.Catches>
+                <Catch x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="Catch`1_1">
+                  <ActivityAction x:TypeArguments="s:Exception">
+                    <ActivityAction.Argument>
+                      <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                    </ActivityAction.Argument>
+                    <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="1124,226" sap2010:WorkflowViewState.IdRef="Sequence_30">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="1090,166" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Warn" Message="[&quot;Error en subir archivo access : &quot;+ exception.Message]" />
+                    </Sequence>
+                  </ActivityAction>
+                </Catch>
+              </TryCatch.Catches>
+              <TryCatch.Finally>
+                <Sequence DisplayName="Finalmente" sap:VirtualizedContainerService.HintSize="1124,25" sap2010:WorkflowViewState.IdRef="Sequence_31">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </Sequence>
+              </TryCatch.Finally>
+            </TryCatch>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.OCREngine>
+        <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+          <ActivityFunc.Argument>
+            <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+          </ActivityFunc.Argument>
+        </ActivityFunc>
+      </uix:NApplicationCard.OCREngine>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-8, -8, 1936, 1056" ContentHash="BwXc0EaAxUSpQGOAJpg_ag" FilePath="C:\Program Files\Microsoft Office\root\Office16\msaccess.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJhSURBVFhH3ZdPSFRRGMVnK4TaIFH5b0IosBrJFkKgEIJRkYH0Z4gWr8ASJMGaCAaSqUUYUq6ilU2LhKiFIAa50AmUTFAGhFJCsZDatKnATZuvey73xZ2Z7/revLlD1IEfc3nzne+c+cPoC/1T+pR8FBE4gmFBWrAuIA8wg1l44I2odf6ljBkBFxAE7HLU+q0lBlOa0TYpFWMWY7KKijFrue8Oa7QBdqsYs+ZPO7R0KU6rt4bYJUHALuzEbhVj1qtj58jl9amLNBXroTdOP832JGiuL0nzN+7R4s37bBBYSzykj/FB+tA7IEMXzl6VwS6hscihjICC8KyhmZKHW2U5fWkhoAC73C/xaMt/WmDp7hC5Wh0ZZWdAyQpsbnxR8STP3AwoSYHpE7E/wb9+/JTnmVh33hwopkC6tZMvgLccwuPnl+PyjEduNkiB2Y7zNNncLv1sAf1Vv7vSL8+4xs16FXh7/ALNtJ+h6SMnZej43pYsf14BLtAttBgfyJoF3eEaGqk9kHfdL3kFvk6mZRgnPJc7b7XARLRNRRF9f79C3+YWJDi7wozusVoAbzGU+3nrxfD7oD9ntYD7SrlvvPvRYEa/bv07UCjFFHhas//vFHheF6XHu/bRYNUeWSDwn2MEexV4Ud9Eo7UH6Ul1owx9sKNBBruofzvMaiurIBNHyyqpa1sVJcJ1WUsLQcWYdbl8J3lxO1zPLveDijHrWuVu2orr26vZxX5RMWZxJpuoGLPEUCrXZBHvGxNIDDqCjGYsFuzyd2umS5giMAqGBWnBuoAL0MEMZuGBt/Cb09IpFPoN/k5bVmsvGi8AAAAASUVORK5CYII=" InformativeScreenshot="81ef2ce5964766f8151dd1415328560d.png" Reference="LLZatgZLB0Cd8vEqkc4KgA/5c0U7gVHEE-gqp7FyIvZBQ" Selector="&lt;wnd app='msaccess.exe' cls='OMain' title='Access - ID24 : Base de datos- C:\Users\uirobot\Documents\I*' /&gt;" Version="V2">
+          <uix:TargetApp.Arguments>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.Arguments>
+          <uix:TargetApp.WorkingDirectory>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.WorkingDirectory>
+        </uix:TargetApp>
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>
